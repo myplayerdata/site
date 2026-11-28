@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Sat Nov 28, 2:50 PM CT
+Updated: Sat Nov 28, 3:07 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #99 Buffalo Regals (Rainey) | Holiday Rinks
@@ -10,7 +10,7 @@ Sat 5:15 PM | #67 Ottawa Myers Automotive v #19 Upper Canada Cyclones | Sportspl
 Sun 9:30 AM | #11 Buffalo Jr Sabres v #130 Rochester Saints | Bud Bakewell Ice Rink
 Sun 2:30 PM | #21 Sun County Panthers v #4 Huron-Perth Lakers | Essex (Shaheen)
 Sun 3:30 PM | #47 Ottawa Valley Titans v #22 Eastern Ontario Wild | Cavanagh Sensplex
-Sun 5:00 PM | #24 Ottawa Jr 67's v #67 Ottawa Myers Automotive | RSP (Canadian Tire)
+Sun 5:00 PM | #25 Ottawa Jr 67's v #67 Ottawa Myers Automotive | RSP (Canadian Tire)
 Sat 9:40 AM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | North Buffalo Ice Rink, Buffalo, NY
 Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice Rink, Buffalo, NY
 
@@ -41,8 +41,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 21. Sun County Panthers (Canada #8) 96.11
 22. Eastern Ontario Wild (Canada #9) 96.09
 23. North Jersey Avalanche (USA #14) 96.06
-24. Ottawa Jr 67's (Canada #10) 96.05
-25. Toronto Nationals (Canada #11) 96.05
+24. Toronto Nationals (Canada #10) 96.05
+25. Ottawa Jr 67's (Canada #11) 96.05
 26. Boston Jr Terriers (Elite) (USA #15) 95.88
 27. South Fraser Alliance U13 AA (Canada #12) 95.81
 28. Florida Surf (USA #16) 95.80
@@ -86,16 +86,16 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 66. Oakland Jr Grizzlies (USA #39) 93.35
 67. Ottawa Myers Automotive (Canada #28) 93.33
 68. New York City Hockey Club (USA #40) 93.31
-69. Chicago Phantoms (USA #41) 93.26
-70. Niagara North Stars (Canada #29) 93.26
+69. Niagara North Stars (Canada #29) 93.26
+70. Chicago Phantoms (USA #41) 93.26
 71. Philadelphia Little Flyers (USA #42) 93.18
 72. NY Dynamo (USA #43) 93.13
 73. Colorado Extreme (Black) 12U AA (USA #44) 93.13
 74. Mississauga Senators (Canada #30) 93.09
 75. Burlington Eagles (Canada #31) 93.08
 76. Kitchener Jr Rangers (Canada #32) 93.05
-77. Minuteman Flames (Elite) (USA #45) 92.99
-78. Markham Majors (Canada #33) 92.99
+77. Markham Majors (Canada #33) 92.99
+78. Minuteman Flames (Elite) (USA #45) 92.99
 79. CarShield (USA #46) 92.98
 80. Oakville Rangers (Canada #34) 92.89
 81. Pittsburgh Predators (USA #47) 92.86
@@ -109,8 +109,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 89. Milwaukee Jr Admirals (USA #52) 92.75
 90. North Shore Hockey Academy (USA #53) 92.72
 91. Mid-Fairfield Hockey Club (T1) (USA #54) 92.67
-92. New Jersey Colonials (USA #55) 92.65
-93. Waterloo Wolves (Canada #38) 92.65
+92. Waterloo Wolves (Canada #38) 92.65
+93. New Jersey Colonials (USA #55) 92.65
 94. Ajax Pickering Raiders (Canada #39) 92.60
 95. Pittsburgh Penguins Elite (Snyder) (USA #56) 92.40
 96. Peterborough Jr Petes (Canada #40) 92.39
@@ -128,8 +128,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 108. Toronto Reps (Canada #46) 91.98
 109. Texas Tigers 12U AA (USA #63) 91.93
 110. California Bears (#1) 12U AA (USA #64) 91.90
-111. Philadelphia Jr Flyers (USA #65) 91.88
-112. Kingston Jr Gaels (Canada #47) 91.88
+111. Kingston Jr Gaels (Canada #47) 91.88
+112. Philadelphia Jr Flyers (USA #65) 91.88
 113. Boston Jr Falcons (USA #66) 91.85
 114. Saskatoon Mission U13 AA (Canada #48) 91.84
 115. Cambridge Hawks (Canada #49) 91.81
@@ -138,8 +138,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 118. Anaheim Jr Ducks (#1) 12U AA (USA #68) 91.77
 119. Syracuse Nationals (USA #69) 91.69
 120. Madison Capitols (USA #70) 91.67
-121. Great Lakes HC 12U AA (USA #71) 91.56
-122. Belle Tire 12U AA (USA #72) 91.56
+121. Belle Tire 12U AA (USA #71) 91.56
+122. Great Lakes HC 12U AA (USA #72) 91.56
 123. Houston Jr Aeros 12U AA (USA #73) 91.52
 124. Danbury Jr Hat Tricks (USA #74) 91.46
 125. Hartland Huskies (Black) 12U AA (USA #75) 91.45
@@ -156,7 +156,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 136. Assabet Valley Patriots (Elite) (USA #83) 90.98
 137. Southeast Blades (USA #84) 90.91
 138. Thunder Bay Kings (Canada #54) 90.87
-139. East Coast Wizards (Elite) (USA #85) 90.71
+139. East Coast Wizards (Elite) (USA #85) 90.72
 140. Amherst Knights (USA #86) 90.70
 141. Soo Jr Greyhounds (Canada #55) 90.66
 142. Philadelphia Revolution (USA #87) 90.66
@@ -258,7 +258,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 238. Boston Jr Terriers (Barravecchio) (USA #172) 86.59
 239. Walpole Express (Elite) (USA #173) 86.53
 240. Vermont Jr Catamounts (Select) (USA #174) 86.40
-241. Philadelphia Flyers Elite (USA #175) 86.30
+241. Philadelphia Flyers Elite (USA #175) 86.31
 242. Northern Cyclones Academy (T1-Upper) (USA #176) 86.15
 243. Hartford Jr Wolfpack (USA #177) 86.10
 244. Long Island Arrows (USA #178) 86.10

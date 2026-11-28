@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Nov 28, 2:50 PM CT
+Updated: Sat Nov 28, 3:07 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 12:30 PM | #88 Sudbury Wolves v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
@@ -18,7 +18,7 @@ Fri 8:35 AM | #14 South Shore Kings (Elite) v #2 Toronto Jr Canadiens | Fieldgat
 Fri 9:30 AM | #11 Top Gun (Elite) v #19 Chicago Fury | Thornhill Community Centre (West), Markham
 Fri 9:50 AM | #13 Chicago Mission v #37 Toronto Nationals | McKinney Centre, Rink 1, Whitby
 Fri 9:50 AM | #5 Don Mills Flyers v #20 Elgin Middlesex Canucks | Fieldgate Sports Complex, Rink 1
-Fri 10:05 AM | #38 Buffalo Jr Sabres v #74 Upper Canada Cyclones | Iroquois Park Sports Centre, Rink 5, Whitby
+Fri 10:05 AM | #38 Buffalo Jr Sabres v #72 Upper Canada Cyclones | Iroquois Park Sports Centre, Rink 5, Whitby
 Fri 10:05 AM | #1 Little Caesars v #47 Niagara North Stars | McKinney Centre, Rink 2, Whitby
 Fri 12:00 PM | #17 Florida Surf v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 2, Whitby
 Fri 12:20 PM | #21 Cleveland Barons v #3 Pittsburgh Penguins Elite (Mueller) | Canlan Ice Sports, Rink 1, Oshawa
@@ -31,14 +31,14 @@ Fri 3:10 PM | #11 Top Gun (Elite) v #62 Middlesex Islanders East (Elite) | McKin
 Fri 3:30 PM | #13 Chicago Mission v #58 Quinte Red Devils | Iroquois Park Sports Centre, Rink 4, Whitby
 Fri 4:10 PM | #9 Boston Jr Eagles (Elite) v #7 Toronto Marlboros | McKinney Centre, Rink 1, Whitby
 Fri 4:45 PM | #19 Chicago Fury v #20 Elgin Middlesex Canucks | Iroquois Park Sports Centre, Rink 4, Whitby
-Fri 4:50 PM | #23 Kitchener Jr Rangers v #74 Upper Canada Cyclones | Iroquois Park Sports Centre, Rink 6, Whitby
+Fri 4:50 PM | #23 Kitchener Jr Rangers v #72 Upper Canada Cyclones | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 5:25 PM | #37 Toronto Nationals v #4 Worcester Shamrocks | Iroquois Park Sports Centre, Rink 5, Whitby
 Fri 6:30 PM | #6 Mid-Fairfield Hockey Club (Elite) v #3 Pittsburgh Penguins Elite (Mueller) | Fieldgate Sports Complex, Rink 2
 Fri 6:40 PM | #17 Florida Surf v #88 Sudbury Wolves | McKinney Centre, Rink 1, Whitby
 Fri 6:55 PM | #49 Oakville Rangers v #67 York Simcoe Express | McKinney Centre, Rink 2, Whitby
 Sat 7:15 AM | #6 Mid-Fairfield Hockey Club (Elite) v #18 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
 Sat 8:15 AM | #19 Chicago Fury v #5 Don Mills Flyers | Fieldgate Sports Complex, Rink 2
-Sat 8:15 AM | #47 Niagara North Stars v #74 Upper Canada Cyclones | McKinney Centre, Rink 1, Whitby
+Sat 8:15 AM | #47 Niagara North Stars v #72 Upper Canada Cyclones | McKinney Centre, Rink 1, Whitby
 Sat 8:30 AM | #1 Little Caesars v #23 Kitchener Jr Rangers | Canlan Ice Sports, Rink 1, Oshawa
 Sat 9:00 AM | #17 Florida Surf v #42 Oakland Jr Grizzlies | Iroquois Park Sports Centre, Rink 4, Whitby
 Sat 9:30 AM | #49 Oakville Rangers v #2 Toronto Jr Canadiens | McKinney Centre, Rink 1, Whitby
@@ -53,7 +53,7 @@ Sat 11:20 AM | #58 Quinte Red Devils v #4 Worcester Shamrocks | Iroquois Park Sp
 Sat 11:35 AM | #3 Pittsburgh Penguins Elite (Mueller) v #18 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
 Sat 1:20 PM | #19 Chicago Fury v #62 Middlesex Islanders East (Elite) | McKinney Centre, Rink 1, Whitby
 Sat 1:30 PM | #38 Buffalo Jr Sabres v #47 Niagara North Stars | Canlan Ice Sports, Rink 1, Oshawa
-Sat 1:45 PM | #1 Little Caesars v #74 Upper Canada Cyclones | Fieldgate Sports Complex, Rink 1
+Sat 1:45 PM | #1 Little Caesars v #72 Upper Canada Cyclones | Fieldgate Sports Complex, Rink 1
 Sat 2:00 PM | #28 Grey Bruce Highlanders v #57 Southern Tier Admirals | Chesley (Chesley)
 Sat 3:00 PM | #42 Oakland Jr Grizzlies v #7 Toronto Marlboros | Fieldgate Sports Complex, Rink 1
 Sat 4:00 PM | #16 Providence Capitals (Elite) v #37 Toronto Nationals | Fieldgate Sports Complex, Rink 2
@@ -117,30 +117,31 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 2026-11-28 | Pittsburgh Penguins Elite (Mueller) 5, Whitby Wildcats 2
 2026-11-28 | Middlesex Islanders East (Elite) 1, Chicago Fury 4
 2026-11-28 | Buffalo Jr Sabres 2, Niagara North Stars 1
+2026-11-28 | Little Caesars 6, Upper Canada Cyclones 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
-1. Little Caesars (USA #1) 95.33
+1. Little Caesars (USA #1) 95.29
 2. Toronto Jr Canadiens (Canada #1) 95.23
-3. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.39
+3. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.38
 4. Worcester Shamrocks (USA #3) 94.30
 5. Don Mills Flyers (Canada #2) 94.18
-6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.90
+6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.89
 7. Toronto Marlboros (Canada #3) 93.66
 8. Lovell Winter Club (Elite) (USA #5) 93.64
 9. Boston Jr Eagles (Elite) (USA #6) 93.58
 10. Dallas Stars Elite (USA #7) 93.10
 11. Top Gun (Elite) (USA #8) 92.92
 12. St Louis Blues (USA #9) 92.81
-13. Chicago Mission (USA #10) 92.71
-14. South Shore Kings (Elite) (USA #11) 92.67
-15. Biggby Coffee (USA #12) 92.43
+13. Chicago Mission (USA #10) 92.70
+14. South Shore Kings (Elite) (USA #11) 92.66
+15. Biggby Coffee (USA #12) 92.42
 16. Providence Capitals (Elite) (USA #13) 92.42
 17. Florida Surf (USA #14) 92.29
 18. Whitby Wildcats (Canada #4) 92.27
 19. Chicago Fury (USA #15) 91.94
 20. Elgin Middlesex Canucks (Canada #5) 91.93
-21. Cleveland Barons (USA #16) 91.91
+21. Cleveland Barons (USA #16) 91.90
 22. Bay State Breakers (Elite) (USA #17) 91.84
 23. Kitchener Jr Rangers (Canada #6) 91.60
 24. Toronto Titans (Canada #7) 91.55
@@ -152,7 +153,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 30. Guelph Gryphons (Canada #11) 90.80
 31. Philadelphia Little Flyers (USA #20) 90.79
 32. Chicago Reapers (USA #21) 90.75
-33. North Jersey Avalanche (USA #22) 90.74
+33. North Jersey Avalanche (USA #22) 90.73
 34. Philadelphia Hockey Club (USA #23) 90.70
 35. Florida Alliance (USA #24) 90.59
 36. Vegas Jr Golden Knights (USA #25) 90.58
@@ -191,9 +192,9 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 69. Battle Creek Bombers 11U A (USA #42) 89.13
 70. Mississauga Rebels (Canada #28) 89.12
 71. Windsor Jr Spitfires (Canada #29) 89.09
-72. Team Illinois (USA #43) 89.07
-73. North Shore Whitecaps (Canada #30) 89.04
-74. Upper Canada Cyclones (Canada #31) 89.03
+72. Upper Canada Cyclones (Canada #30) 89.07
+73. Team Illinois (USA #43) 89.06
+74. North Shore Whitecaps (Canada #31) 89.04
 75. Ottawa Myers Automotive (Canada #32) 89.02
 76. Toronto Red Wings (Canada #33) 89.01
 77. East Coast Wizards (Elite) (USA #44) 88.97
@@ -253,8 +254,8 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 131. New Jersey Colonials (USA #82) 85.57
 132. PAL Jr Islanders (Orange) (USA #83) 85.55
 133. Minuteman Flames (T1-Platinum) (USA #84) 85.53
-134. Belle Tire (USA #85) 85.48
-135. Team Maryland (USA #86) 85.48
+134. Team Maryland (USA #85) 85.48
+135. Belle Tire (USA #86) 85.47
 136. Boston Jr Eagles (T1) (USA #87) 85.47
 137. Pittsburgh Predators (USA #88) 85.46
 138. Boston Jr Terriers (T1-Platinum-White) (USA #89) 85.42
@@ -266,6 +267,6 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 144. Fox Motors (USA #94) 84.53
 145. Northern CT Nor'Easter (USA #95) 84.41
 146. Nepean Raiders U12 AA (Canada #51) 84.38
-147. Soo Jr Greyhounds U12 AA (Canada #52) 84.11
+147. Soo Jr Greyhounds U12 AA (Canada #52) 84.10
 148. Tecumseh Shoreline Eagles U12 A (Canada #53) 80.80
 149. Burlington Raiders U12 A (Canada #54) 77.85
