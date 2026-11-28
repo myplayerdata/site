@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Sat Nov 28, 12:04 PM CT
+Updated: Sat Nov 28, 12:20 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #99 Buffalo Regals (Rainey) | Holiday Rinks
@@ -156,7 +156,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 136. Assabet Valley Patriots (Elite) (USA #83) 90.98
 137. Southeast Blades (USA #84) 90.91
 138. Thunder Bay Kings (Canada #54) 90.87
-139. East Coast Wizards (Elite) (USA #85) 90.72
+139. East Coast Wizards (Elite) (USA #85) 90.71
 140. Amherst Knights (USA #86) 90.70
 141. Soo Jr Greyhounds (Canada #55) 90.66
 142. Philadelphia Revolution (USA #87) 90.66
@@ -168,15 +168,15 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 148. South Shore Kings (T1-Platinum) (USA #91) 90.33
 149. Team Illinois (USA #92) 90.27
 150. Palm Beach Hawks 12U AA (USA #93) 90.27
-151. Nicolas Gatineau Polyvalente M13 D1 (Canada #58) 90.27
+151. Nicolas Gatineau Polyvalente M13 D1 (Canada #58) 90.25
 152. Wilmette Jr Trevians (CSDHL) 12U AA (USA #94) 90.19
 153. Chatham-Kent Cyclones (Canada #59) 90.09
 154. Long Island Gulls (USA #95) 90.09
 155. Gulf Coast Flames 12U AA (USA #96) 90.06
 156. North Bay Trappers (Canada #60) 90.05
 157. Crimson HC (White) (USA #97) 90.05
-158. Casco Bay Mariners (USA #98) 90.02
-159. New Jersey Rockets (USA #99) 90.02
+158. New Jersey Rockets (USA #98) 90.02
+159. Casco Bay Mariners (USA #99) 90.02
 160. Allegheny Badgers (#1) 12U AA (USA #100) 90.00
 161. Pittsburgh Vengeance (USA #101) 89.95
 162. Detroit Bulldogs 12U AA (USA #102) 89.89
@@ -218,8 +218,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 198. California Heat 12U AA (USA #136) 88.22
 199. Cranford Hockey Club 12U AA (USA #137) 88.16
 200. Troy Albany Titans (USA #138) 88.07
-201. Assabet Valley Patriots (Select) (USA #139) 88.06
-202. Adirondack Thunder 12U AA (USA #140) 88.06
+201. Adirondack Thunder 12U AA (USA #139) 88.06
+202. Assabet Valley Patriots (Select) (USA #140) 88.06
 203. Boston Advantage (Select #1) (USA #141) 88.04
 204. Las Vegas Storm 12U AA (USA #142) 88.00
 205. Northern CT Nor'Easter (USA #143) 87.93
@@ -237,7 +237,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 217. Buffalo Regals (Montalbo) (USA #154) 87.61
 218. Boston Jr Eagles (T1) (USA #155) 87.61
 219. Vegas Jr Golden Knights 12U AA (USA #156) 87.60
-220. New York Saints (USA #157) 87.59
+220. New York Saints (USA #157) 87.58
 221. Pittsburgh (PHA) Icemen 12U AA (USA #158) 87.51
 222. Chicago Hawks (CSDHL) 12U AA (USA #159) 87.40
 223. South Shore Dynamos (USA #160) 87.40
