@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Nov 28, 9:30 AM CT
+Updated: Sat Nov 28, 9:49 AM CT
 
 == GAMES THIS WEEKEND ==
 Thu 12:30 PM | #85 Sudbury Wolves v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
@@ -105,10 +105,11 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 2026-11-28 | Whitby Wildcats 3, Mid-Fairfield Hockey Club (Elite) 1
 2026-11-28 | Upper Canada Cyclones 2, Niagara North Stars 1
 2026-11-28 | Chicago Fury 1, Don Mills Flyers 2
+2026-11-28 | Kitchener Jr Rangers 2, Little Caesars 6
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
-1. Little Caesars (USA #1) 95.31
+1. Little Caesars (USA #1) 95.32
 2. Toronto Jr Canadiens (Canada #1) 95.30
 3. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.36
 4. Worcester Shamrocks (USA #3) 94.23
@@ -116,7 +117,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.89
 7. Toronto Marlboros (Canada #3) 93.66
 8. Lovell Winter Club (Elite) (USA #5) 93.63
-9. Boston Jr Eagles (Elite) (USA #6) 93.53
+9. Boston Jr Eagles (Elite) (USA #6) 93.54
 10. Dallas Stars Elite (USA #7) 93.10
 11. Top Gun (Elite) (USA #8) 93.01
 12. St Louis Blues (USA #9) 92.81
@@ -125,12 +126,12 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 15. Biggby Coffee (USA #12) 92.43
 16. Providence Capitals (Elite) (USA #13) 92.38
 17. Whitby Wildcats (Canada #4) 92.30
-18. Florida Surf (USA #14) 92.25
+18. Florida Surf (USA #14) 92.26
 19. Chicago Fury (USA #15) 91.92
 20. Cleveland Barons (USA #16) 91.92
 21. Elgin Middlesex Canucks (Canada #5) 91.85
 22. Bay State Breakers (Elite) (USA #17) 91.84
-23. Kitchener Jr Rangers (Canada #6) 91.61
+23. Kitchener Jr Rangers (Canada #6) 91.60
 24. Toronto Titans (Canada #7) 91.55
 25. London Jr Knights (Canada #8) 91.21
 26. PAL Jr Islanders (Blue) (USA #18) 91.17
@@ -178,7 +179,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 68. Eastern Ontario Wild (Canada #27) 89.14
 69. Battle Creek Bombers 11U A (USA #42) 89.13
 70. Mississauga Rebels (Canada #28) 89.12
-71. Windsor Jr Spitfires (Canada #29) 89.10
+71. Windsor Jr Spitfires (Canada #29) 89.09
 72. Team Illinois (USA #43) 89.07
 73. North Shore Whitecaps (Canada #30) 89.04
 74. Upper Canada Cyclones (Canada #31) 89.03
@@ -241,8 +242,8 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 131. New Jersey Colonials (USA #82) 85.57
 132. PAL Jr Islanders (Orange) (USA #83) 85.55
 133. Minuteman Flames (T1-Platinum) (USA #84) 85.53
-134. Team Maryland (USA #85) 85.48
-135. Belle Tire (USA #86) 85.48
+134. Belle Tire (USA #85) 85.48
+135. Team Maryland (USA #86) 85.48
 136. Boston Jr Eagles (T1) (USA #87) 85.47
 137. Pittsburgh Predators (USA #88) 85.47
 138. Boston Jr Terriers (T1-Platinum-White) (USA #89) 85.42
@@ -254,6 +255,6 @@ Sun 4:00 PM | #30 Guelph Gryphons v #28 Grey Bruce Highlanders | WERC (1) / West
 144. Fox Motors (USA #94) 84.53
 145. Northern CT Nor'Easter (USA #95) 84.41
 146. Nepean Raiders U12 AA (Canada #51) 84.38
-147. Soo Jr Greyhounds U12 AA (Canada #52) 84.10
+147. Soo Jr Greyhounds U12 AA (Canada #52) 84.11
 148. Tecumseh Shoreline Eagles U12 A (Canada #53) 80.80
 149. Burlington Raiders U12 A (Canada #54) 77.85
