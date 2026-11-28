@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Nov 28, 4:40 PM CT
+Updated: Sat Nov 28, 4:43 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -124,6 +124,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-28 | Halton Hurricanes 3, Mississauga Rebels 5
 2026-11-28 | Chicago Mission 6, Ottawa Valley Titans 1
 2026-11-28 | Ottawa Myers Automotive 2, York Simcoe Express 1
+2026-11-28 | Toronto Marlboros 2, North Shore Whitecaps 5
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -133,7 +134,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 4. Bishop Kearney Selects (USA #3) 95.63
 5. Toronto Jr Canadiens (Canada #2) 95.42
 6. Shattuck St Mary's (USA #4) 95.20
-7. Toronto Marlboros (Canada #3) 94.70
+7. Toronto Marlboros (Canada #3) 94.55
 8. Halton Hurricanes (Canada #4) 94.51
 9. Chicago Reapers (USA #5) 94.34
 10. Hamilton Steel (Canada #5) 94.31
@@ -148,7 +149,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 19. Toronto Nationals (Canada #9) 93.22
 20. Central Ontario Wolves (Canada #10) 93.21
 21. Middlesex Islanders East (Prep) (USA #11) 93.08
-22. North Shore Whitecaps (Canada #11) 92.91
+22. North Shore Whitecaps (Canada #11) 93.06
 23. St Louis Blues (USA #12) 92.88
 24. Peterborough Jr Petes (Canada #12) 92.65
 25. Philadelphia Jr Flyers (USA #13) 92.53
