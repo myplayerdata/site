@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Nov 28, 3:36 PM CT
+Updated: Sat Nov 28, 3:54 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #17 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -9,18 +9,18 @@ Thu 4:20 PM | #11 Little Caesars v #27 Palmyra Black Knights | Iroquois Park Spo
 Thu 5:20 PM | #10 Hamilton Steel v #34 Mississauga Senators | Iroquois Park Sports Centre, Rink 2, Whitby
 Thu 5:40 PM | #19 Toronto Nationals v #16 Waterloo Wolves | Iroquois Park Sports Centre, Rink 6, Whitby
 Thu 5:45 PM | #13 Chicago Mission v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 1, Whitby
-Thu 5:45 PM | #29 Pittsburgh Vengeance v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 4, Whitby
+Thu 5:45 PM | #31 Pittsburgh Vengeance v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 4, Whitby
 Thu 7:05 PM | #8 Halton Hurricanes v #1 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 2, Whitby
 Thu 7:25 PM | #69 Windy City Storm v #57 Soo Jr Greyhounds | Iroquois Park Sports Centre, Rink 3, Whitby
 Thu 7:30 PM | #12 Oakland Jr Grizzlies v #28 Ottawa Jr 67's | Iroquois Park Sports Centre, Rink 1, Whitby
 Thu 7:30 PM | #4 Bishop Kearney Selects v #5 Toronto Jr Canadiens | Iroquois Park Sports Centre, Rink 4, Whitby
-Fri 7:00 AM | #32 Elgin Middlesex Canucks v #29 Pittsburgh Vengeance | Iroquois Park Sports Centre, Rink 3, Whitby
-Fri 7:00 AM | #22 North Shore Whitecaps v #74 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 1, Whitby
+Fri 7:00 AM | #32 Elgin Middlesex Canucks v #31 Pittsburgh Vengeance | Iroquois Park Sports Centre, Rink 3, Whitby
+Fri 7:00 AM | #22 North Shore Whitecaps v #71 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 7:15 AM | #43 Ottawa Valley Titans v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 7:15 AM | #37 Kingston Jr Gaels v #17 Mississauga Rebels | Iroquois Park Sports Centre, Rink 4, Whitby
 Fri 8:20 AM | #13 Chicago Mission v #34 Mississauga Senators | Iroquois Park Sports Centre, Rink 5, Whitby
-Fri 8:30 AM | #31 Ottawa Myers Automotive v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 2, Whitby
-Fri 8:45 AM | #59 Chatham-Kent Cyclones v #12 Oakland Jr Grizzlies | Iroquois Park Sports Centre, Rink 3, Whitby
+Fri 8:30 AM | #30 Ottawa Myers Automotive v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 2, Whitby
+Fri 8:45 AM | #58 Chatham-Kent Cyclones v #12 Oakland Jr Grizzlies | Iroquois Park Sports Centre, Rink 3, Whitby
 Fri 9:00 AM | #20 Central Ontario Wolves v #1 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 4, Whitby
 Fri 9:00 AM | #11 Little Caesars v #19 Toronto Nationals | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 10:15 AM | #27 Palmyra Black Knights v Upper Canada College | Iroquois Park Sports Centre, Rink 2, Whitby
@@ -28,15 +28,15 @@ Fri 10:45 AM | #28 Ottawa Jr 67's v #5 Toronto Jr Canadiens | Iroquois Park Spor
 Fri 11:25 AM | #69 Windy City Storm v #15 York Simcoe Express | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 11:50 AM | #10 Hamilton Steel v #43 Ottawa Valley Titans | Iroquois Park Sports Centre, Rink 3, Whitby
 Fri 12:30 PM | #8 Halton Hurricanes v #37 Kingston Jr Gaels | Iroquois Park Sports Centre, Rink 4, Whitby
-Fri 1:10 PM | #59 Chatham-Kent Cyclones v #4 Bishop Kearney Selects | Iroquois Park Sports Centre, Rink 1, Whitby
-Fri 1:20 PM | #74 Thunder Bay Kings v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
+Fri 1:10 PM | #58 Chatham-Kent Cyclones v #4 Bishop Kearney Selects | Iroquois Park Sports Centre, Rink 1, Whitby
+Fri 1:20 PM | #71 Thunder Bay Kings v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 1:55 PM | #57 Soo Jr Greyhounds v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 5, Whitby
 Fri 2:40 PM | #34 Mississauga Senators v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
-Fri 2:55 PM | #22 North Shore Whitecaps v #29 Pittsburgh Vengeance | Iroquois Park Sports Centre, Rink 1, Whitby
+Fri 2:55 PM | #22 North Shore Whitecaps v #31 Pittsburgh Vengeance | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 3:05 PM | #11 Little Caesars v #16 Waterloo Wolves | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 3:40 PM | #12 Oakland Jr Grizzlies v #5 Toronto Jr Canadiens | Iroquois Park Sports Centre, Rink 5, Whitby
 Fri 4:25 PM | #17 Mississauga Rebels v #1 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 2, Whitby
-Fri 5:25 PM | #69 Windy City Storm v #31 Ottawa Myers Automotive | Iroquois Park Sports Centre, Rink 3, Whitby
+Fri 5:25 PM | #69 Windy City Storm v #30 Ottawa Myers Automotive | Iroquois Park Sports Centre, Rink 3, Whitby
 Fri 5:55 PM | #32 Elgin Middlesex Canucks v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 6:00 PM | #13 Chicago Mission v #10 Hamilton Steel | Iroquois Park Sports Centre, Rink 4, Whitby
 Fri 6:40 PM | #19 Toronto Nationals v Upper Canada College | Iroquois Park Sports Centre, Rink 5, Whitby
@@ -44,22 +44,22 @@ Fri 7:10 PM | #28 Ottawa Jr 67's v #4 Bishop Kearney Selects | Iroquois Park Spo
 Fri 7:30 PM | #20 Central Ontario Wolves v #8 Halton Hurricanes | Iroquois Park Sports Centre, Rink 2, Whitby
 Fri 7:40 PM | #27 Palmyra Black Knights v #16 Waterloo Wolves | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 7:45 PM | #57 Soo Jr Greyhounds v #15 York Simcoe Express | Iroquois Park Sports Centre, Rink 4, Whitby
-Sat 7:00 AM | #59 Chatham-Kent Cyclones v #28 Ottawa Jr 67's | Iroquois Park Sports Centre, Rink 3, Whitby
+Sat 7:00 AM | #58 Chatham-Kent Cyclones v #28 Ottawa Jr 67's | Iroquois Park Sports Centre, Rink 3, Whitby
 Sat 7:15 AM | #20 Central Ontario Wolves v #37 Kingston Jr Gaels | Iroquois Park Sports Centre, Rink 4, Whitby
 Sat 8:10 AM | #34 Mississauga Senators v #43 Ottawa Valley Titans | Iroquois Park Sports Centre, Rink 1, Whitby
 Sat 8:15 AM | #11 Little Caesars v Upper Canada College | Iroquois Park Sports Centre, Rink 2, Whitby
-Sat 8:30 AM | #32 Elgin Middlesex Canucks v #74 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 6, Whitby
-Sat 9:55 AM | #31 Ottawa Myers Automotive v #57 Soo Jr Greyhounds | Iroquois Park Sports Centre, Rink 1, Whitby
+Sat 8:30 AM | #32 Elgin Middlesex Canucks v #71 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 6, Whitby
+Sat 9:55 AM | #30 Ottawa Myers Automotive v #57 Soo Jr Greyhounds | Iroquois Park Sports Centre, Rink 1, Whitby
 Sat 12:05 PM | #69 Windy City Storm v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 5, Whitby
 Sat 12:35 PM | #12 Oakland Jr Grizzlies v #4 Bishop Kearney Selects | Iroquois Park Sports Centre, Rink 3, Whitby
 Sat 12:40 PM | #10 Hamilton Steel v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
 Sat 12:50 PM | #27 Palmyra Black Knights v #19 Toronto Nationals | Iroquois Park Sports Centre, Rink 4, Whitby
 Sat 1:00 PM | #37 Kingston Jr Gaels v #1 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 1, Whitby
 Sat 1:00 PM | Upper Canada College v #16 Waterloo Wolves | Iroquois Park Sports Centre, Rink 6, Whitby
-Sat 1:50 PM | #29 Pittsburgh Vengeance v #74 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 5, Whitby
-Sat 2:20 PM | #59 Chatham-Kent Cyclones v #5 Toronto Jr Canadiens | Iroquois Park Sports Centre, Rink 3, Whitby
+Sat 1:50 PM | #31 Pittsburgh Vengeance v #71 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 5, Whitby
+Sat 2:20 PM | #58 Chatham-Kent Cyclones v #5 Toronto Jr Canadiens | Iroquois Park Sports Centre, Rink 3, Whitby
 Sat 2:25 PM | #8 Halton Hurricanes v #17 Mississauga Rebels | Iroquois Park Sports Centre, Rink 2, Whitby
-Sat 2:35 PM | #31 Ottawa Myers Automotive v #15 York Simcoe Express | Iroquois Park Sports Centre, Rink 4, Whitby
+Sat 2:35 PM | #30 Ottawa Myers Automotive v #15 York Simcoe Express | Iroquois Park Sports Centre, Rink 4, Whitby
 Sat 2:45 PM | #13 Chicago Mission v #43 Ottawa Valley Titans | Iroquois Park Sports Centre, Rink 1, Whitby
 Sat 2:45 PM | #22 North Shore Whitecaps v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
 Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Planet (Sign-A-Field)
@@ -119,6 +119,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-28 | Kingston Jr Gaels 1, Pittsburgh Penguins Elite 5
 2026-11-28 | Bishop Kearney Selects 3, Oakland Jr Grizzlies 5
 2026-11-28 | Upper Canada College 4, Waterloo Wolves 1
+2026-11-28 | Thunder Bay Kings 4, Pittsburgh Vengeance 2
+2026-11-28 | Chatham-Kent Cyclones 1, Toronto Jr Canadiens 5
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -126,7 +128,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2. Vaughan Kings (Canada #1) 95.98
 3. Mount St Charles Hockey Academy (USA #2) 95.71
 4. Bishop Kearney Selects (USA #3) 95.63
-5. Toronto Jr Canadiens (Canada #2) 95.44
+5. Toronto Jr Canadiens (Canada #2) 95.42
 6. Shattuck St Mary's (USA #4) 95.20
 7. Toronto Marlboros (Canada #3) 94.70
 8. Halton Hurricanes (Canada #4) 94.60
@@ -150,9 +152,9 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 26. Boston Jr Eagles (USA #14) 92.42
 27. Palmyra Black Knights (USA #15) 92.37
 28. Ottawa Jr 67's (Canada #13) 92.35
-29. Pittsburgh Vengeance (USA #16) 92.33
-30. Seacoast Performance Academy (USA #17) 92.28
-31. Ottawa Myers Automotive (Canada #14) 92.19
+29. Seacoast Performance Academy (USA #16) 92.28
+30. Ottawa Myers Automotive (Canada #14) 92.19
+31. Pittsburgh Vengeance (USA #17) 92.16
 32. Elgin Middlesex Canucks (Canada #15) 92.13
 33. Team Wisconsin (USA #18) 92.09
 34. Mississauga Senators (Canada #16) 91.99
@@ -179,8 +181,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 55. Milwaukee Jr Admirals (USA #34) 90.56
 56. Upper Canada Cyclones (Canada #22) 90.55
 57. Soo Jr Greyhounds (Canada #23) 90.50
-58. Fox Motors (USA #35) 90.48
-59. Chatham-Kent Cyclones (Canada #24) 90.47
+58. Chatham-Kent Cyclones (Canada #24) 90.50
+59. Fox Motors (USA #35) 90.48
 60. Markham Waxers (Canada #25) 90.45
 61. Windsor Jr Spitfires (Canada #26) 90.42
 62. Oakville Rangers (Canada #27) 90.34
@@ -192,10 +194,10 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 68. Markham Majors (Canada #31) 89.83
 69. Windy City Storm (USA #38) 89.79
 70. Northern CT Nor'Easter (USA #39) 89.76
-71. Niagara North Stars (Canada #32) 89.69
-72. Pittsburgh Predators (USA #40) 89.64
-73. New Jersey Colonials (USA #41) 89.62
-74. Thunder Bay Kings (Canada #33) 89.57
+71. Thunder Bay Kings (Canada #32) 89.75
+72. Niagara North Stars (Canada #33) 89.69
+73. Pittsburgh Predators (USA #40) 89.64
+74. New Jersey Colonials (USA #41) 89.62
 75. Colorado Thunderbirds (USA #42) 89.53
 76. Long Island Arrows (USA #43) 89.53
 77. Pittsburgh Stars (USA #44) 89.53
