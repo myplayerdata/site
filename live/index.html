@@ -63,7 +63,7 @@ setInterval(function(){if(document.visibilityState!=="visible"||i>=marks.length)
 (function(){try{if(localStorage.getItem("mpd_notrack")||navigator.webdriver)return;var SB="https://nhojjvbgmyafckejcnbj.supabase.co",K="sb_publishable_1mANzeeTvpb5YYMJ-_W5yA_N3i3cIi0",src=sessionStorage.getItem("mpd_s")||"direct",vid=sessionStorage.getItem("mpd_v")||"",seen={},n=0,last=0;
 function hook(){try{var d=document.getElementById("fr").contentDocument;if(!d||d.__mpdO)return;d.__mpdO=1;
 ["pointerdown","keydown"].forEach(function(ev){d.addEventListener(ev,function(){last=Date.now()},true)});
-d.addEventListener("toggle",function(e){try{var t=e.target;if(!t||t.tagName!=="DETAILS"||!t.open||Date.now()-last>1500||n>=25)return;var q=t.querySelector("summary");var lab=(q?q.textContent:"").replace(/\s+/g," ").replace(/[|]/g,"").replace(/ . tap to open/,"").trim().slice(0,40);if(!lab||seen[lab])return;seen[lab]=1;n++;
+d.addEventListener("toggle",function(e){try{var t=e.target;if(!t||t.tagName!=="DETAILS"||!t.open||Date.now()-last>1500||n>=25)return;var q=t.querySelector("summary");var lab=(q?q.textContent:"").replace(/\s+/g," ").replace(/[|]/g,"").replace(/ . tap to open/,"").trim().slice(0,28);if(!lab||seen[lab])return;seen[lab]=1;n++;
 fetch(SB+"/rest/v1/site_events",{method:"POST",keepalive:true,headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({kind:"live_open",src:src,vid:vid,detail:"d:"+__did+"|o:"+lab+__ctx()})}).catch(function(){})}catch(x){}},true)}catch(e){}}
 setInterval(hook,1500)}catch(e){}})();
 // Locked player tap (owner said yes Nov 23, 2026): a tap on anything that leads to the player database logs 'live-locked' as before. With the panel switched on
