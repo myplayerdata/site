@@ -1,9 +1,9 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Sat Nov 28, 5:00 PM CT
+Updated: Sat Nov 28, 5:16 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #99 Buffalo Regals (Rainey) | Holiday Rinks
-Sat 10:30 AM | #153 Chatham-Kent Cyclones v #4 Huron-Perth Lakers | Blenheim (Blenheim)
+Sat 10:30 AM | #154 Chatham-Kent Cyclones v #4 Huron-Perth Lakers | Blenheim (Blenheim)
 Sat 2:30 PM | #21 Sun County Panthers v #40 Brantford 99ers | Essex (Libro)
 Sat 4:30 PM | #48 Windsor Jr Spitfires v #4 Huron-Perth Lakers | Central Park (North)
 Sat 5:15 PM | #67 Ottawa Myers Automotive v #19 Upper Canada Cyclones | Sportsplex (2)
@@ -158,8 +158,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 138. Thunder Bay Kings (Canada #54) 90.87
 139. East Coast Wizards (Elite) (USA #85) 90.72
 140. Amherst Knights (USA #86) 90.70
-141. Soo Jr Greyhounds (Canada #55) 90.66
-142. Philadelphia Revolution (USA #87) 90.66
+141. Philadelphia Revolution (USA #87) 90.66
+142. Soo Jr Greyhounds (Canada #55) 90.66
 143. Valley Jr Warriors (Elite) (USA #88) 90.58
 144. Utica Jr Comets (USA #89) 90.53
 145. North Toronto U13 AA (Canada #56) 90.45
@@ -170,8 +170,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 150. Palm Beach Hawks 12U AA (USA #93) 90.27
 151. Nicolas Gatineau Polyvalente M13 D1 (Canada #58) 90.25
 152. Wilmette Jr Trevians (CSDHL) 12U AA (USA #94) 90.19
-153. Chatham-Kent Cyclones (Canada #59) 90.09
-154. Long Island Gulls (USA #95) 90.09
+153. Long Island Gulls (USA #95) 90.09
+154. Chatham-Kent Cyclones (Canada #59) 90.09
 155. Gulf Coast Flames 12U AA (USA #96) 90.06
 156. North Bay Trappers (Canada #60) 90.05
 157. Crimson HC (White) (USA #97) 90.05
@@ -225,7 +225,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 205. Northern CT Nor'Easter (USA #143) 87.93
 206. Providence Capitals North (Batista) (USA #144) 87.91
 207. Cleveland Barons 12U AA (USA #145) 87.90
-208. Vermont Flames (Elite) (USA #146) 87.89
+208. Vermont Flames (Elite) (USA #146) 87.90
 209. Darien Youth 12U AA (USA #147) 87.84
 210. Chicago Blues (CSDHL) 12U AA (USA #148) 87.80
 211. Long Island Rebels (Major) 12U AA (USA #149) 87.79
@@ -266,8 +266,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 246. Lovell Winter Club (Select #1) (USA #180) 85.66
 247. Westchester Express (USA #181) 85.59
 248. 95 Giants (Elite) (USA #182) 85.56
-249. Middlesex Islanders East (Brooks) (USA #183) 85.34
-250. Forest Hill Force U13 A (Canada #67) 85.34
+249. Forest Hill Force U13 A (Canada #67) 85.34
+250. Middlesex Islanders East (Brooks) (USA #183) 85.34
 251. New England Knights (Elite) (USA #184) 85.30
 252. Walpole Express (Select) (USA #185) 85.24
 253. Talbot Trail Blazers U13 A (Canada #68) 85.07
