@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Nov 28, 8:05 AM CT
+Updated: Sat Nov 28, 8:21 AM CT
 
 == GAMES THIS WEEKEND ==
 Thu 1:15 PM | #66 Credit River Capitals v #11 Toronto Nationals | Iroquois Park Sports Centre, Rink 3, Whitby
@@ -97,6 +97,8 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 2026-11-27 | Middlesex Islanders 3, Quinte Red Devils 2
 2026-11-27 | Niagara North Stars 3, Little Caesars 1
 2026-11-27 | Barrie Colts 2, Ottawa Jr 67's 2
+2026-11-28 | Quinte Red Devils 0, Toronto Nationals 0
+2026-11-28 | Nor'easters 5, Sudbury Wolves 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -110,10 +112,10 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 8. Toronto Jr Canadiens (Canada #2) 92.99
 9. Vaughan Kings (Canada #3) 92.72
 10. Syracuse Nationals (USA #7) 92.52
-11. Toronto Nationals (Canada #4) 92.42
+11. Toronto Nationals (Canada #4) 92.39
 12. Cleveland Barons (USA #8) 92.13
 13. Waterloo Wolves (Canada #5) 91.82
-14. Quinte Red Devils (Canada #6) 91.53
+14. Quinte Red Devils (Canada #6) 91.56
 15. Chicago Mission (USA #9) 91.27
 16. Nor'easters (USA #10) 91.20
 17. MN Moose (USA #11) 91.16
@@ -123,22 +125,22 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 21. MN Grey Ducks (USA #14) 90.97
 22. Middlesex Islanders (USA #15) 90.89
 23. Pittsburgh Penguins Elite (USA #16) 90.88
-24. Toronto Red Wings (Canada #8) 90.71
+24. Toronto Red Wings (Canada #8) 90.70
 25. Colorado Thunderbirds (USA #17) 90.57
 26. Niagara North Stars (Canada #9) 90.41
 27. MN Walleye (USA #18) 90.37
 28. Ottawa Myers Automotive (Canada #10) 90.36
 29. Milwaukee Jr Admirals (USA #19) 90.29
-30. Ohio Jr Bluejackets (USA #20) 90.20
+30. Ohio Jr Bluejackets (USA #20) 90.19
 31. Toronto Titans (Canada #11) 90.14
-32. Philadelphia Hockey Club (USA #21) 90.00
+32. Philadelphia Hockey Club (USA #21) 89.99
 33. HB Detroit (USA #22) 89.93
 34. MN Loons (USA #23) 89.92
 35. Philadelphia Jr Flyers (USA #24) 89.82
 36. Windy City Storm (USA #25) 89.78
 37. St. Louis Blues (USA #26) 89.75
 38. Team North Dakota (USA #27) 89.71
-39. Elgin Middlesex Canucks (Canada #12) 89.69
+39. Elgin Middlesex Canucks (Canada #12) 89.70
 40. Ottawa Valley Titans (Canada #13) 89.60
 41. Music City Marauders (USA #28) 89.44
 42. York Simcoe Express (Canada #14) 89.35
@@ -153,7 +155,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 51. Buffalo Jr Sabres (USA #31) 88.80
 52. Long Island Royals (USA #32) 88.75
 53. Markham Majors (Canada #21) 88.74
-54. Upper Canada Cyclones (Canada #22) 88.67
+54. Upper Canada Cyclones (Canada #22) 88.68
 55. Compuware (USA #33) 88.67
 56. Phoenix Jr Coyotes (USA #34) 88.63
 57. NJ Rockets (USA #35) 88.55
@@ -176,7 +178,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 74. Barrie Colts (Canada #32) 87.77
 75. Vegas Jr Golden Knights (USA #43) 87.74
 76. MN Blue Ox (USA #44) 87.67
-77. Rochester Saints (USA #45) 87.64
+77. Rochester Saints (USA #45) 87.63
 78. Grey Bruce Highlanders (Canada #33) 87.56
 79. Minuteman Flames (USA #46) 87.55
 80. Springfield Jr Thunderbirds (Elite #1) (USA #47) 87.52
@@ -246,8 +248,8 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 144. Northern CT Nor'Easter (Showcase) (USA #95) 84.40
 145. Cambridge Hawks (Canada #50) 84.39
 146. Greater Boston Jr Bruins (USA #96) 84.33
-147. MN Voyageurs (USA #97) 84.32
-148. Philadelphia Revolution (USA #98) 84.32
+147. Philadelphia Revolution (USA #97) 84.32
+148. MN Voyageurs (USA #98) 84.32
 149. Chatham-Kent Cyclones (Canada #51) 84.25
 150. Southern Tier Admirals (Canada #52) 84.19
 151. Nashville Jr. Predators (USA #99) 84.17
