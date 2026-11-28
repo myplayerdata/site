@@ -255,5 +255,4 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 </script>
 <script src="ratings/live.js"></script>
 <script>(function(){function f(){var b=document.getElementById('tabLive'),L=window.MPD_LIVE||[],n=Date.now();if(!b)return;var on=L[0]&&L[1]&&n>=Date.parse(L[0])&&n<=Date.parse(L[1]);b.textContent=on?'\uD83D\uDEA8 Game Day \uD83D\uDEA8':'Game Day'}f();setInterval(f,60000)})();</script>
-<script>(function(){try{var L=localStorage,K="mpd_nt_taps";function note(m){var d=document.createElement("div");d.textContent=m;d.style.cssText="position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#b01030;color:#fff;padding:12px 18px;border-radius:10px;font:700 15px system-ui;z-index:99999;white-space:nowrap";document.body.appendChild(d);setTimeout(function(){d.remove()},6000)}
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#tabLive");if(!a)return;var n=Date.now(),t=[];try{t=JSON.parse(L.getItem(K)||"[]")}catch(x){}t=t.filter(function(v){return n-v<180000});t.push(n);if(t.length>=5){L.removeItem(K);if(!L.getItem("mpd_notrack")){L.setItem("mpd_notrack","1");note("This device is no longer counted.")}else note("This device is already not counted.")}else L.setItem(K,JSON.stringify(t))},true)}catch(e){}})();</script></body></html>
+</body></html>
