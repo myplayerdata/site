@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sun Nov 29, 5:36 PM CT
+Updated: Sun Nov 29, 5:38 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 1:15 PM | #66 Credit River Capitals v #11 Toronto Nationals | Iroquois Park Sports Centre, Rink 3, Whitby
@@ -146,13 +146,14 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 2026-11-29 | Oakville Rangers 4, Southern Tier Admirals 2
 2026-11-29 | North Central Predators 2, Ajax Pickering Raiders 2
 2026-11-29 | Boston Jr Terriers (Elite) 1, Boston Jr Eagles 3
+2026-11-29 | Toronto Marlboros 4, Huron-Perth Lakers 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. MN Lakers (USA #1) 94.74
 2. Chicago Reapers (USA #2) 94.38
 3. Anaheim Jr Ducks (USA #3) 94.09
-4. Toronto Marlboros (Canada #1) 94.03
+4. Toronto Marlboros (Canada #1) 94.04
 5. Mid-Fairfield (USA #4) 93.46
 6. Little Caesars (USA #5) 93.25
 7. Woodbridge Wolfpack (USA #6) 93.09
@@ -164,7 +165,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 13. Waterloo Wolves (Canada #5) 91.73
 14. Quinte Red Devils (Canada #6) 91.53
 15. Chicago Mission (USA #9) 91.41
-16. Huron-Perth Lakers (Canada #7) 91.38
+16. Huron-Perth Lakers (Canada #7) 91.37
 17. Nor'easters (USA #10) 91.26
 18. MN Moose (USA #11) 91.19
 19. Dallas Stars (USA #12) 91.17
@@ -231,7 +232,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 80. Springfield Jr Thunderbirds (Elite #1) (USA #47) 87.55
 81. Team Illinois (USA #48) 87.51
 82. London Jr Knights (Canada #34) 87.47
-83. Florida Surf (USA #49) 87.46
+83. Florida Surf (USA #49) 87.47
 84. Pittsburgh Predators (USA #50) 87.40
 85. Chicago Fury (USA #51) 87.39
 86. Providence Capitals (USA #52) 87.34
