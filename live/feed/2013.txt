@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sun Nov 29, 12:07 AM CT
+Updated: Sun Nov 29, 12:12 AM CT
 
 == GAMES THIS WEEKEND ==
 Thu 1:15 PM | #66 Credit River Capitals v #11 Toronto Nationals | Iroquois Park Sports Centre, Rink 3, Whitby
@@ -134,6 +134,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 2026-11-28 | Windsor Jr Spitfires 4, Sarnia-Lambton Jr Sting 1
 2026-11-27 | Toronto Red Wings 2, Toronto Reps 1
 2026-11-28 | Mississauga Senators 3, North York Rangers 3
+2026-11-28 | Boston Jr Eagles 3, Bay State Breakers 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -156,7 +157,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 17. Huron-Perth Lakers (Canada #7) 91.27
 18. MN Moose (USA #11) 91.17
 19. Dallas Stars (USA #12) 91.14
-20. Boston Jr Eagles (USA #13) 91.06
+20. Boston Jr Eagles (USA #13) 91.00
 21. Middlesex Islanders (USA #14) 90.99
 22. MN Grey Ducks (USA #15) 90.98
 23. Pittsburgh Penguins Elite (USA #16) 90.88
@@ -182,8 +183,8 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 43. Toronto Reps (Canada #15) 89.26
 44. Windsor Jr Spitfires (Canada #16) 89.23
 45. MN Green Giants (USA #29) 89.19
-46. Sun County Panthers (Canada #17) 89.08
-47. Bay State Breakers (USA #30) 89.07
+46. Bay State Breakers (USA #30) 89.14
+47. Sun County Panthers (Canada #17) 89.08
 48. Eastern Ontario Wild (Canada #18) 89.02
 49. North Shore Whitecaps (Canada #19) 88.90
 50. Sarnia-Lambton Jr Sting (Canada #20) 88.86
@@ -192,7 +193,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 53. Buffalo Jr Sabres (USA #32) 88.74
 54. Compuware (USA #33) 88.68
 55. Upper Canada Cyclones (Canada #22) 88.64
-56. Phoenix Jr Coyotes (USA #34) 88.64
+56. Phoenix Jr Coyotes (USA #34) 88.63
 57. NJ Rockets (USA #35) 88.58
 58. LA Jr Kings (USA #36) 88.54
 59. Team Maryland (USA #37) 88.52
@@ -226,8 +227,8 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 87. Victory Honda (USA #53) 87.27
 88. Boston Jr Terriers (Elite) (USA #54) 87.25
 89. Sudbury Wolves (Canada #35) 87.18
-90. South Shore Kings (Elite) (USA #55) 87.17
-91. Kingston Jr Gaels (Canada #36) 87.16
+90. Kingston Jr Gaels (Canada #36) 87.16
+91. South Shore Kings (Elite) (USA #55) 87.16
 92. CarShield (USA #56) 87.12
 93. Mercer Chiefs (USA #57) 87.07
 94. Guelph Gryphons (Canada #37) 87.06
@@ -251,13 +252,13 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 112. Rocky Mountain RoughRiders (USA #71) 86.03
 113. Philadelphia Little Flyers (USA #72) 85.94
 114. Wilkes Barre Scranton Knights (USA #73) 85.93
-115. North Jersey Avalanche (USA #74) 85.89
+115. North Jersey Avalanche (USA #74) 85.88
 116. Omaha Mastery (USA #75) 85.87
 117. Brantford 99ers (Canada #42) 85.85
 118. North York Rangers (Canada #43) 85.81
 119. Mississauga Rebels (Canada #44) 85.73
 120. Valley Forge Minutemen (USA #76) 85.72
-121. Chicago Phantoms (USA #77) 85.67
+121. Chicago Phantoms (USA #77) 85.66
 122. Westchester Express (Elite) (USA #78) 85.60
 123. Okanagan (USA #79) 85.57
 124. Markham Waxers (Canada #45) 85.46
@@ -266,7 +267,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 127. Cheektowaga Warriors (Red) (USA #81) 85.19
 128. Saginaw Jr Spirit (USA #82) 85.10
 129. Florida Alliance (USA #83) 85.09
-130. Top Gun (Elite) (USA #84) 85.05
+130. Top Gun (Elite) (USA #84) 85.06
 131. Buffalo Regals (Elliott) (USA #85) 84.99
 132. Kitchener Jr Rangers (Canada #47) 84.98
 133. Team Dallas (USA #86) 84.89
