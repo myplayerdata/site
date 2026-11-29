@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sun Nov 29, 12:14 PM CT
+Updated: Sun Nov 29, 12:22 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 12:30 PM | #88 Sudbury Wolves v #9 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
@@ -150,12 +150,13 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 2026-11-29 | Kitchener Jr Rangers 3, Pittsburgh Penguins Elite (Mueller) 2
 2026-11-29 | Boston Jr Eagles (Elite) 1, Don Mills Flyers 4
 2026-11-29 | Toronto Jr Canadiens 6, Little Caesars 3
+2026-11-29 | Kitchener Jr Rangers 1, Don Mills Flyers 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Toronto Jr Canadiens (Canada #1) 95.38
 2. Little Caesars (USA #1) 95.21
-3. Don Mills Flyers (Canada #2) 94.35
+3. Don Mills Flyers (Canada #2) 94.37
 4. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.27
 5. Worcester Shamrocks (USA #3) 94.22
 6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.79
@@ -173,9 +174,9 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 18. Florida Surf (USA #14) 92.25
 19. Cleveland Barons (USA #15) 92.00
 20. Chicago Fury (USA #16) 91.91
-21. Elgin Middlesex Canucks (Canada #5) 91.89
+21. Elgin Middlesex Canucks (Canada #5) 91.90
 22. Bay State Breakers (Elite) (USA #17) 91.82
-23. Kitchener Jr Rangers (Canada #6) 91.80
+23. Kitchener Jr Rangers (Canada #6) 91.79
 24. Toronto Titans (Canada #7) 91.61
 25. London Jr Knights (Canada #8) 91.39
 26. PAL Jr Islanders (Blue) (USA #18) 91.16
@@ -223,7 +224,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 68. Battle Creek Bombers 11U A (USA #42) 89.14
 69. York Simcoe Express (Canada #27) 89.11
 70. Toronto Red Wings (Canada #28) 89.09
-71. Upper Canada Cyclones (Canada #29) 89.09
+71. Upper Canada Cyclones (Canada #29) 89.08
 72. Mississauga Rebels (Canada #30) 89.07
 73. Team Illinois (USA #43) 89.07
 74. Ottawa Myers Automotive (Canada #31) 89.03
