@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sun Nov 29, 4:38 PM CT
+Updated: Sun Nov 29, 4:39 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 5:00 PM | #20 Windsor Jr Spitfires v #54 Chatham-Kent Cyclones | Central Park Athletics
@@ -47,6 +47,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 2026-11-29 | York Simcoe Express 7, Markham Waxers 1
 2026-11-29 | Kitchener Jr Rangers 5, Brantford 99ers 2
 2026-11-29 | Quinte Red Devils 6, North Central Predators 1
+2026-11-29 | Boston Jr Eagles (Elite) 4, Minuteman Flames (Elite) 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -84,7 +85,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 32. Chicago Mission (USA #18) 94.90
 33. Burlington Eagles (Canada #15) 94.90
 34. Huron-Perth Lakers (Canada #16) 94.77
-35. Minuteman Flames (Elite) (USA #19) 94.72
+35. Minuteman Flames (Elite) (USA #19) 94.71
 36. York Simcoe Express (Canada #17) 94.64
 37. Biggby Coffee (USA #20) 94.60
 38. Woodbridge Wolfpack (USA #21) 94.60
@@ -102,7 +103,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 50. Barrie Colts (Canada #22) 93.80
 51. Toronto Reps (Canada #23) 93.70
 52. Cleveland Barons (USA #29) 93.60
-53. Boston Jr Terriers (Elite) (USA #30) 93.58
+53. Boston Jr Terriers (Elite) (USA #30) 93.59
 54. Chatham-Kent Cyclones (Canada #24) 93.54
 55. Providence Capitals (Elite) (USA #31) 93.51
 56. Mississauga Rebels (Canada #25) 93.50
