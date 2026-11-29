@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Nov 29, 12:05 AM CT
+Updated: Sun Nov 29, 12:07 AM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -136,6 +136,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-27 | Guelph Gryphons 6, Niagara North Stars 1
 2026-11-26 | Burlington Eagles 3, Niagara North Stars 1
 2026-11-28 | Huron-Perth Lakers 2, Kitchener Jr Rangers 2
+2026-11-27 | Toronto Titans 1, Toronto Red Wings 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -219,8 +220,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 78. Niagara North Stars (Canada #33) 89.51
 79. Huron-Perth Lakers (Canada #34) 89.43
 80. San Jose Jr Sharks (USA #46) 89.41
-81. Toronto Red Wings (Canada #35) 89.40
-82. Philadelphia Hockey Club (USA #47) 89.39
+81. Philadelphia Hockey Club (USA #47) 89.39
+82. Toronto Red Wings (Canada #35) 89.39
 83. Guelph Gryphons (Canada #36) 89.38
 84. Ohio Blue Jackets (USA #48) 89.38
 85. Whitby Wildcats (Canada #37) 89.36
@@ -235,7 +236,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 94. MN Moose (USA #55) 89.10
 95. East Coast Militia (National) (USA #56) 89.03
 96. Boston Americans (USA #57) 88.97
-97. Toronto Titans (Canada #40) 88.90
+97. Toronto Titans (Canada #40) 88.93
 98. MN Walleye (USA #58) 88.84
 99. Rochester Coalition (USA #59) 88.73
 100. Phoenix Jr Coyotes (USA #60) 88.66
