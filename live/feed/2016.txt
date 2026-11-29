@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sun Nov 29, 4:23 PM CT
+Updated: Sun Nov 29, 4:32 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 5:00 PM | #20 Windsor Jr Spitfires v #54 Chatham-Kent Cyclones | Central Park Athletics
@@ -46,6 +46,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 2026-11-29 | Whitby Wildcats 8, Peterborough Jr Petes 0
 2026-11-29 | York Simcoe Express 7, Markham Waxers 1
 2026-11-29 | Kitchener Jr Rangers 5, Brantford 99ers 2
+2026-11-29 | Quinte Red Devils 6, North Central Predators 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -91,7 +92,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 40. New Jersey Rockets (USA #23) 94.50
 41. Toronto Red Wings (Canada #18) 94.29
 42. Boston Advantage (Elite) (USA #24) 94.20
-43. Quinte Red Devils (Canada #19) 94.11
+43. Quinte Red Devils (Canada #19) 94.12
 44. Tampa Bay Jr Lightning (USA #25) 94.10
 45. Ohio Blue Jackets (USA #26) 94.10
 46. Waterloo Wolves (Canada #20) 94.06
@@ -113,9 +114,9 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 62. Gloucester Rangers AA (Canada #30) 93.20
 63. North York Rangers (Canada #31) 93.14
 64. Mississauga Senators (Canada #32) 93.00
-65. Kingston Jr Gaels (Canada #33) 92.90
-66. Philadelphia Hockey Club (USA #33) 92.90
-67. Littleton Hawks (Black) 10U AA (USA #34) 92.90
+65. Philadelphia Hockey Club (USA #33) 92.90
+66. Littleton Hawks (Black) 10U AA (USA #34) 92.90
+67. Kingston Jr Gaels (Canada #33) 92.90
 68. Oakland Jr Grizzlies (USA #35) 92.80
 69. Peterborough Jr Petes (Canada #34) 92.72
 70. St Louis Knights 10U AA (USA #36) 92.70
@@ -183,7 +184,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 132. Northwest Chargers (CSDHL) 10U AA (USA #83) 89.70
 133. New England Bulldogs (USA #84) 89.50
 134. Allegheny Badgers (#1) 10U AA (USA #85) 89.50
-135. North Central Predators (Canada #50) 89.41
+135. North Central Predators (Canada #50) 89.39
 136. Worcester Jr Railers (Elite) (USA #86) 89.30
 137. Midland Northstars 10U AA (USA #87) 89.10
 138. Anaheim Jr Ducks (#1) 10U A (USA #88) 89.00
