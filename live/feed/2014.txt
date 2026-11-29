@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Sat Nov 28, 6:59 PM CT
+Updated: Sat Nov 28, 7:12 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #99 Buffalo Regals (Rainey) | Holiday Rinks
@@ -168,7 +168,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 148. South Shore Kings (T1-Platinum) (USA #91) 90.33
 149. Team Illinois (USA #92) 90.27
 150. Palm Beach Hawks 12U AA (USA #93) 90.27
-151. Nicolas Gatineau Polyvalente M13 D1 (Canada #58) 90.26
+151. Nicolas Gatineau Polyvalente M13 D1 (Canada #58) 90.27
 152. Wilmette Jr Trevians (CSDHL) 12U AA (USA #94) 90.19
 153. Long Island Gulls (USA #95) 90.09
 154. Chatham-Kent Cyclones (Canada #59) 90.09
@@ -225,7 +225,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 205. Northern CT Nor'Easter (USA #143) 87.93
 206. Providence Capitals North (Batista) (USA #144) 87.91
 207. Cleveland Barons 12U AA (USA #145) 87.90
-208. Vermont Flames (Elite) (USA #146) 87.89
+208. Vermont Flames (Elite) (USA #146) 87.90
 209. Darien Youth 12U AA (USA #147) 87.84
 210. Chicago Blues (CSDHL) 12U AA (USA #148) 87.80
 211. Long Island Rebels (Major) 12U AA (USA #149) 87.79
@@ -237,7 +237,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 217. Boston Jr Eagles (T1) (USA #154) 87.61
 218. Buffalo Regals (Montalbo) (USA #155) 87.61
 219. Vegas Jr Golden Knights 12U AA (USA #156) 87.60
-220. New York Saints (USA #157) 87.58
+220. New York Saints (USA #157) 87.59
 221. Pittsburgh (PHA) Icemen 12U AA (USA #158) 87.51
 222. Chicago Hawks (CSDHL) 12U AA (USA #159) 87.40
 223. South Shore Dynamos (USA #160) 87.40
@@ -266,8 +266,8 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 246. Lovell Winter Club (Select #1) (USA #180) 85.66
 247. Westchester Express (USA #181) 85.59
 248. 95 Giants (Elite) (USA #182) 85.56
-249. Middlesex Islanders East (Brooks) (USA #183) 85.34
-250. Forest Hill Force U13 A (Canada #67) 85.34
+249. Forest Hill Force U13 A (Canada #67) 85.34
+250. Middlesex Islanders East (Brooks) (USA #183) 85.34
 251. New England Knights (Elite) (USA #184) 85.30
 252. Walpole Express (Select) (USA #185) 85.24
 253. Talbot Trail Blazers U13 A (Canada #68) 85.07
