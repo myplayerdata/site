@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Sun Nov 29, 8:11 AM CT
+Updated: Sun Nov 29, 8:21 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #99 Buffalo Regals (Rainey) | Holiday Rinks
@@ -44,6 +44,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 2026-11-28 | Bay State Breakers (Elite) 2, Boston Jr Eagles (Elite) 2
 2026-11-28 | Top Gun (Elite) 8, Minuteman Flames (Elite) 1
 2026-11-28 | South Shore Kings (Elite) 4, Providence Capitals (Elite) 1
+2026-11-28 | Upper Canada Cyclones 6, Ottawa Myers Automotive 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -64,7 +65,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 15. Pittsburgh Penguins Elite (Mueller) (USA #10) 96.58
 16. St Louis Blues (USA #11) 96.50
 17. Victory Honda (USA #12) 96.21
-18. Upper Canada Cyclones (Canada #6) 96.16
+18. Upper Canada Cyclones (Canada #6) 96.17
 19. South Shore Kings (Elite) (USA #13) 96.14
 20. Eastern Ontario Wild (Canada #7) 96.10
 21. North Jersey Avalanche (USA #14) 96.07
