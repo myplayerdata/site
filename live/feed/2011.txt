@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Nov 28, 10:49 PM CT
+Updated: Sun Nov 29, 12:05 AM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -8,7 +8,7 @@ Thu 2:45 PM | #2 Vaughan Kings v #16 York Simcoe Express | Iroquois Park Sports 
 Thu 4:20 PM | #10 Little Caesars v #27 Palmyra Black Knights | Iroquois Park Sports Centre, Rink 3, Whitby
 Thu 5:20 PM | #11 Hamilton Steel v #34 Mississauga Senators | Iroquois Park Sports Centre, Rink 2, Whitby
 Thu 5:40 PM | #18 Toronto Nationals v #17 Waterloo Wolves | Iroquois Park Sports Centre, Rink 6, Whitby
-Thu 5:45 PM | #13 Chicago Mission v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 1, Whitby
+Thu 5:45 PM | #13 Chicago Mission v #85 Whitby Wildcats | Iroquois Park Sports Centre, Rink 1, Whitby
 Thu 5:45 PM | #30 Pittsburgh Vengeance v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 4, Whitby
 Thu 7:05 PM | #8 Halton Hurricanes v #1 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 2, Whitby
 Thu 7:25 PM | #69 Windy City Storm v #58 Soo Jr Greyhounds | Iroquois Park Sports Centre, Rink 3, Whitby
@@ -16,7 +16,7 @@ Thu 7:30 PM | #12 Oakland Jr Grizzlies v #28 Ottawa Jr 67's | Iroquois Park Spor
 Thu 7:30 PM | #4 Bishop Kearney Selects v #5 Toronto Jr Canadiens | Iroquois Park Sports Centre, Rink 4, Whitby
 Fri 7:00 AM | #32 Elgin Middlesex Canucks v #30 Pittsburgh Vengeance | Iroquois Park Sports Centre, Rink 3, Whitby
 Fri 7:00 AM | #21 North Shore Whitecaps v #70 Thunder Bay Kings | Iroquois Park Sports Centre, Rink 1, Whitby
-Fri 7:15 AM | #44 Ottawa Valley Titans v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
+Fri 7:15 AM | #44 Ottawa Valley Titans v #85 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 7:15 AM | #37 Kingston Jr Gaels v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 4, Whitby
 Fri 8:20 AM | #13 Chicago Mission v #34 Mississauga Senators | Iroquois Park Sports Centre, Rink 5, Whitby
 Fri 8:30 AM | #31 Ottawa Myers Automotive v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 2, Whitby
@@ -31,7 +31,7 @@ Fri 12:30 PM | #8 Halton Hurricanes v #37 Kingston Jr Gaels | Iroquois Park Spor
 Fri 1:10 PM | #57 Chatham-Kent Cyclones v #4 Bishop Kearney Selects | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 1:20 PM | #70 Thunder Bay Kings v #7 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 1:55 PM | #58 Soo Jr Greyhounds v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 5, Whitby
-Fri 2:40 PM | #34 Mississauga Senators v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
+Fri 2:40 PM | #34 Mississauga Senators v #85 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
 Fri 2:55 PM | #21 North Shore Whitecaps v #30 Pittsburgh Vengeance | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 3:05 PM | #10 Little Caesars v #17 Waterloo Wolves | Iroquois Park Sports Centre, Rink 6, Whitby
 Fri 3:40 PM | #12 Oakland Jr Grizzlies v #5 Toronto Jr Canadiens | Iroquois Park Sports Centre, Rink 5, Whitby
@@ -52,7 +52,7 @@ Sat 8:30 AM | #32 Elgin Middlesex Canucks v #70 Thunder Bay Kings | Iroquois Par
 Sat 9:55 AM | #31 Ottawa Myers Automotive v #58 Soo Jr Greyhounds | Iroquois Park Sports Centre, Rink 1, Whitby
 Sat 12:05 PM | #69 Windy City Storm v #2 Vaughan Kings | Iroquois Park Sports Centre, Rink 5, Whitby
 Sat 12:35 PM | #12 Oakland Jr Grizzlies v #4 Bishop Kearney Selects | Iroquois Park Sports Centre, Rink 3, Whitby
-Sat 12:40 PM | #11 Hamilton Steel v #84 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
+Sat 12:40 PM | #11 Hamilton Steel v #85 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
 Sat 12:50 PM | #27 Palmyra Black Knights v #18 Toronto Nationals | Iroquois Park Sports Centre, Rink 4, Whitby
 Sat 1:00 PM | #37 Kingston Jr Gaels v #1 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 1, Whitby
 Sat 1:00 PM | Upper Canada College v #17 Waterloo Wolves | Iroquois Park Sports Centre, Rink 6, Whitby
@@ -129,6 +129,13 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-28 | Chicago Mission 7, Ottawa Myers Automotive 2
 2026-11-28 | Halton Hurricanes 3, Little Caesars 6
 2026-11-28 | Pittsburgh Penguins Elite 2, North Shore Whitecaps 1
+2026-11-28 | Ajax Pickering Raiders 3, North Central Predators 0
+2026-11-28 | Southern Tier Admirals 7, Grey Bruce Highlanders 1
+2026-11-28 | Barrie Colts 5, Quinte Red Devils 2
+2026-11-28 | Oakville Rangers 5, Credit River Capitals 3
+2026-11-27 | Guelph Gryphons 6, Niagara North Stars 1
+2026-11-26 | Burlington Eagles 3, Niagara North Stars 1
+2026-11-28 | Huron-Perth Lakers 2, Kitchener Jr Rangers 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -182,8 +189,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 48. Indiana Elite (USA #28) 91.08
 49. Mid-Fairfield Hockey Club (National) (USA #29) 90.98
 50. Okanagan Hockey Colorado (USA #30) 90.98
-51. Omaha Mastery (USA #31) 90.87
-52. Southern Tier Admirals (Canada #21) 90.86
+51. Southern Tier Admirals (Canada #21) 90.88
+52. Omaha Mastery (USA #31) 90.87
 53. MN Blue Ox (USA #32) 90.68
 54. Sioux Falls Power (USA #33) 90.65
 55. Milwaukee Jr Admirals (USA #34) 90.64
@@ -193,9 +200,9 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 59. Fox Motors (USA #35) 90.56
 60. Markham Waxers (Canada #25) 90.53
 61. Windsor Jr Spitfires (Canada #26) 90.50
-62. Oakville Rangers (Canada #27) 90.42
+62. Oakville Rangers (Canada #27) 90.43
 63. Eastern Ontario Wild (Canada #28) 90.41
-64. Burlington Eagles (Canada #29) 90.31
+64. Burlington Eagles (Canada #29) 90.37
 65. CarShield (USA #36) 90.30
 66. Dallas Stars Elite (USA #37) 90.18
 67. Don Mills Flyers (Canada #30) 90.15
@@ -203,26 +210,26 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 69. Windy City Storm (USA #38) 89.87
 70. Thunder Bay Kings (Canada #32) 89.84
 71. Northern CT Nor'Easter (USA #39) 89.84
-72. Niagara North Stars (Canada #33) 89.77
-73. Pittsburgh Predators (USA #40) 89.72
-74. New Jersey Colonials (USA #41) 89.70
-75. Colorado Thunderbirds (USA #42) 89.61
-76. Long Island Arrows (USA #43) 89.61
-77. Pittsburgh Stars (USA #44) 89.61
-78. Team North Dakota (USA #45) 89.61
-79. Huron-Perth Lakers (Canada #34) 89.47
+72. Pittsburgh Predators (USA #40) 89.72
+73. New Jersey Colonials (USA #41) 89.70
+74. Colorado Thunderbirds (USA #42) 89.61
+75. Long Island Arrows (USA #43) 89.61
+76. Pittsburgh Stars (USA #44) 89.61
+77. Team North Dakota (USA #45) 89.61
+78. Niagara North Stars (Canada #33) 89.51
+79. Huron-Perth Lakers (Canada #34) 89.43
 80. San Jose Jr Sharks (USA #46) 89.41
 81. Toronto Red Wings (Canada #35) 89.40
 82. Philadelphia Hockey Club (USA #47) 89.39
-83. Ohio Blue Jackets (USA #48) 89.38
-84. Whitby Wildcats (Canada #36) 89.36
-85. Anaheim Jr Ducks (USA #49) 89.34
-86. Brantford 99ers (Canada #37) 89.26
-87. LA Jr Kings (USA #50) 89.25
-88. PAL Jr Islanders (USA #51) 89.23
-89. MN Lakers (USA #52) 89.21
-90. Tampa Bay Jr Lightning (USA #53) 89.18
-91. Guelph Gryphons (Canada #38) 89.15
+83. Guelph Gryphons (Canada #36) 89.38
+84. Ohio Blue Jackets (USA #48) 89.38
+85. Whitby Wildcats (Canada #37) 89.36
+86. Anaheim Jr Ducks (USA #49) 89.34
+87. Brantford 99ers (Canada #38) 89.26
+88. LA Jr Kings (USA #50) 89.25
+89. PAL Jr Islanders (USA #51) 89.23
+90. MN Lakers (USA #52) 89.21
+91. Tampa Bay Jr Lightning (USA #53) 89.18
 92. Team Illinois (USA #54) 89.13
 93. Toronto Reps (Canada #39) 89.12
 94. MN Moose (USA #55) 89.10
@@ -235,14 +242,14 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 101. Queen City Royals (USA #61) 88.51
 102. North Bay Trappers (Canada #41) 88.50
 103. New Jersey Devils (USA #62) 88.46
-104. North Central Predators (Canada #42) 88.43
-105. Credit River Capitals (Canada #43) 88.42
-106. Rocky Mountain RoughRiders (USA #63) 88.37
-107. Kitchener Jr Rangers (Canada #44) 88.16
+104. Credit River Capitals (Canada #42) 88.43
+105. Rocky Mountain RoughRiders (USA #63) 88.37
+106. North Central Predators (Canada #43) 88.31
+107. Kitchener Jr Rangers (Canada #44) 88.21
 108. Belle Tire (USA #64) 88.10
-109. MN Polars (USA #65) 88.07
-110. Nashville Jr Predators (USA #66) 87.95
-111. Ajax Pickering Raiders (Canada #45) 87.95
+109. Ajax Pickering Raiders (Canada #45) 88.10
+110. MN Polars (USA #65) 88.07
+111. Nashville Jr Predators (USA #66) 87.95
 112. Red Bank Generals (USA #67) 87.93
 113. Compuware (USA #68) 87.91
 114. Madison Capitols (USA #69) 87.80
@@ -261,9 +268,9 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 127. Bay State Breakers (USA #81) 86.74
 128. Westchester Express (USA #82) 86.69
 129. Top Gun (National) (USA #83) 86.65
-130. New York Saints (USA #84) 86.64
-131. Sarnia-Lambton Jr Sting (Canada #47) 86.61
-132. Barrie Colts (Canada #48) 86.58
+130. Barrie Colts (Canada #47) 86.64
+131. New York Saints (USA #84) 86.64
+132. Sarnia-Lambton Jr Sting (Canada #48) 86.61
 133. Jersey Hitmen (USA #85) 86.49
 134. Chicago Fury (USA #86) 86.47
 135. Philadelphia Revolution (USA #87) 86.46
@@ -284,7 +291,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 150. Assabet Valley Patriots (USA #100) 85.18
 151. Tri-State Spartans (USA #101) 85.10
 152. Vermont Jr Catamounts (USA #102) 85.01
-153. Quinte Red Devils (Canada #51) 85.01
+153. Quinte Red Devils (Canada #51) 84.96
 154. Boston Hockey Academy (USA #103) 84.94
 155. New York City Hockey Club (USA #104) 84.67
 156. New Hampshire Avalanche (Gold) (USA #105) 84.61
