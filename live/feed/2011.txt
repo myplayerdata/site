@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Nov 29, 4:06 PM CT
+Updated: Sun Nov 29, 4:13 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -140,6 +140,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-29 | Pittsburgh Penguins Elite 3, Toronto Jr Canadiens 4
 2026-11-29 | Chicago Mission 4, Little Caesars 2
 2026-11-29 | Chicago Mission 0, Toronto Jr Canadiens 4
+2026-11-29 | Huron-Perth Lakers 3, Cambridge Hawks 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -221,7 +222,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 76. Pittsburgh Stars (USA #44) 89.66
 77. Team North Dakota (USA #45) 89.66
 78. Niagara North Stars (Canada #33) 89.57
-79. Huron-Perth Lakers (Canada #34) 89.48
+79. Huron-Perth Lakers (Canada #34) 89.49
 80. San Jose Jr Sharks (USA #46) 89.46
 81. Philadelphia Hockey Club (USA #47) 89.44
 82. Toronto Red Wings (Canada #35) 89.44
@@ -278,8 +279,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 133. Jersey Hitmen (USA #85) 86.54
 134. Chicago Fury (USA #86) 86.52
 135. Philadelphia Revolution (USA #87) 86.51
-136. MN Voyageurs (USA #88) 86.46
-137. Cambridge Hawks (Canada #49) 86.45
+136. Cambridge Hawks (Canada #49) 86.46
+137. MN Voyageurs (USA #88) 86.46
 138. Mercer Chiefs (USA #89) 86.42
 139. Cleveland Barons (USA #90) 86.39
 140. Colorado Rampage (USA #91) 86.17

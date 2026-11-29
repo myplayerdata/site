@@ -1,18 +1,18 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sun Nov 29, 4:06 PM CT
+Updated: Sun Nov 29, 4:13 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 5:00 PM | #20 Windsor Jr Spitfires v #54 Chatham-Kent Cyclones | Central Park Athletics
 Fri 5:45 PM | #106 North Shore Whitecaps v #2 Whitby Wildcats | Delpark Homes (4)
 Sat 9:40 AM | #16 Chicago Fury v #7 Team Illinois | Arctic Ice Arena, 10700 W 160th St, Orland Park IL
-Sat 10:40 AM | #22 Boston Jr Eagles (Elite) v #53 Boston Jr Terriers (Elite) | Canton Sportsplex
+Sat 10:40 AM | #21 Boston Jr Eagles (Elite) v #53 Boston Jr Terriers (Elite) | Canton Sportsplex
 Sat 11:15 AM | #13 Elgin Middlesex Canucks v #57 Sarnia-Lambton Jr Sting | Middlesex Wellness Centre
 Sat 1:25 PM | #28 Oakville Rangers v #81 Southern Tier Admirals | Joshua Creek (Red)
 Sat 3:00 PM | #20 Windsor Jr Spitfires v #80 Cambridge Hawks | Central Park Athletics
-Sat 3:15 PM | #21 Kitchener Jr Rangers v #34 Huron-Perth Lakers | Activa (Tom Graham)
+Sat 3:15 PM | #22 Kitchener Jr Rangers v #34 Huron-Perth Lakers | Activa (Tom Graham)
 Sun 9:40 AM | #16 Chicago Fury v #7 Team Illinois | Arctic Ice Arena, Orland Park IL
 Sun 11:15 AM | #13 Elgin Middlesex Canucks v #20 Windsor Jr Spitfires | Middlesex Wellness Centre
-Sun 1:45 PM | #21 Kitchener Jr Rangers v #98 Brantford 99ers | Activa (Tom Graham)
+Sun 1:45 PM | #22 Kitchener Jr Rangers v #98 Brantford 99ers | Activa (Tom Graham)
 Sun 1:45 PM | #69 Peterborough Jr Petes v #2 Whitby Wildcats | Healthy Planet (Sign-A-Field)
 Sun 7:00 PM | #18 Bay State Breakers (Elite) v #53 Boston Jr Terriers (Elite) | Canton Sportsplex
 Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Beachburg Arena, Beachburg, ON
@@ -43,11 +43,14 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 2026-11-29 | Kingston Jr Gaels 4, Ajax Pickering Raiders 2
 2026-11-29 | Central Ontario Wolves 6, North Shore Whitecaps 3
 2026-11-29 | Sarnia-Lambton Jr Sting 3, Chatham-Kent Cyclones 3
+2026-11-29 | Whitby Wildcats 8, Peterborough Jr Petes 0
+2026-11-29 | York Simcoe Express 7, Markham Waxers 1
+2026-11-29 | Kitchener Jr Rangers 5, Brantford 99ers 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Little Caesars (USA #1) 99.90
-2. Whitby Wildcats (Canada #1) 98.86
+2. Whitby Wildcats (Canada #1) 98.89
 3. Toronto Jr Canadiens (Canada #2) 98.25
 4. Toronto Marlboros (Canada #3) 98.23
 5. Buffalo Jr Sabres (USA #2) 98.20
@@ -66,8 +69,8 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 18. Bay State Breakers (Elite) (USA #11) 96.09
 19. HB Detroit (USA #12) 95.90
 20. Windsor Jr Spitfires (Canada #8) 95.73
-21. Kitchener Jr Rangers (Canada #9) 95.67
-22. Boston Jr Eagles (Elite) (USA #13) 95.64
+21. Boston Jr Eagles (Elite) (USA #13) 95.64
+22. Kitchener Jr Rangers (Canada #9) 95.63
 23. Don Mills Flyers (Canada #10) 95.60
 24. North Jersey Avalanche (USA #14) 95.50
 25. London Jr Knights (Canada #11) 95.50
@@ -114,7 +117,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 66. Philadelphia Hockey Club (USA #33) 92.90
 67. Littleton Hawks (Black) 10U AA (USA #34) 92.90
 68. Oakland Jr Grizzlies (USA #35) 92.80
-69. Peterborough Jr Petes (Canada #34) 92.75
+69. Peterborough Jr Petes (Canada #34) 92.72
 70. St Louis Knights 10U AA (USA #36) 92.70
 71. Markham Majors (Canada #35) 92.50
 72. Rideau St Lawrence Kings AA (Canada #36) 92.50
@@ -143,7 +146,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 95. Dallas Stars Elite (USA #57) 91.40
 96. Belle Tire (USA #58) 91.40
 97. Nepean Raiders AA (Canada #39) 91.40
-98. Brantford 99ers (Canada #40) 91.31
+98. Brantford 99ers (Canada #40) 91.37
 99. Crystal Lake Yellowjackets (CSDHL) 10U AA (USA #59) 91.30
 100. Credit River Capitals (Canada #41) 91.20
 101. Kanata Blazers AA (Canada #42) 91.10

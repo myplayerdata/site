@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sun Nov 29, 4:06 PM CT
+Updated: Sun Nov 29, 4:13 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 12:30 PM | #88 Sudbury Wolves v #9 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
@@ -153,6 +153,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 2026-11-29 | Kitchener Jr Rangers 1, Don Mills Flyers 4
 2026-11-29 | Windsor Jr Spitfires 4, Brantford 99ers 2
 2026-11-29 | Don Mills Flyers 5, Toronto Jr Canadiens 1
+2026-11-29 | Markham Waxers 2, North Central Predators 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -164,15 +165,15 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.79
 7. Lovell Winter Club (Elite) (USA #5) 93.62
 8. Boston Jr Eagles (Elite) (USA #6) 93.51
-9. Toronto Marlboros (Canada #3) 93.38
+9. Toronto Marlboros (Canada #3) 93.37
 10. Dallas Stars Elite (USA #7) 93.11
 11. Top Gun (Elite) (USA #8) 92.85
 12. St Louis Blues (USA #9) 92.80
 13. South Shore Kings (Elite) (USA #10) 92.72
-14. Chicago Mission (USA #11) 92.70
+14. Chicago Mission (USA #11) 92.69
 15. Biggby Coffee (USA #12) 92.46
 16. Providence Capitals (Elite) (USA #13) 92.40
-17. Whitby Wildcats (Canada #4) 92.28
+17. Whitby Wildcats (Canada #4) 92.27
 18. Florida Surf (USA #14) 92.25
 19. Cleveland Barons (USA #15) 92.01
 20. Chicago Fury (USA #16) 91.92
@@ -199,7 +200,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 41. Mid-Fairfield Hockey Club (T1) (USA #29) 90.39
 42. Barrie Colts (Canada #13) 90.39
 43. Toronto Reps (Canada #14) 90.34
-44. Rochester Saints (USA #30) 90.34
+44. Rochester Saints (USA #30) 90.33
 45. Burlington Eagles (Canada #15) 90.28
 46. Indiana Elite (USA #31) 90.22
 47. Niagara North Stars (Canada #16) 90.12
@@ -217,7 +218,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 59. Peterborough Jr Petes (Canada #23) 89.49
 60. Kingston Jr Gaels (Canada #24) 89.44
 61. Middlesex Islanders East (Elite) (USA #37) 89.41
-62. Madison Capitols (USA #38) 89.41
+62. Madison Capitols (USA #38) 89.40
 63. Connecticut Jr Rangers (USA #39) 89.38
 64. Soo Jr Greyhounds (Canada #25) 89.24
 65. West Seneca Wings (Gold) 11U AA (USA #40) 89.21
@@ -235,7 +236,7 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 77. Windsor Jr Spitfires (Canada #33) 88.91
 78. Waterloo Wolves (Canada #34) 88.91
 79. Sarnia-Lambton Jr Sting (Canada #35) 88.77
-80. Markham Waxers (Canada #36) 88.74
+80. Markham Waxers (Canada #36) 88.71
 81. Mount St Charles Jr Mounties (USA #45) 88.62
 82. Ottawa Jr 67's (Canada #37) 88.61
 83. HB Detroit (USA #46) 88.48
@@ -246,8 +247,8 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 88. Sudbury Wolves (Canada #42) 88.20
 89. Toledo Cherokee 11U A (USA #47) 88.16
 90. Woodbridge Wolfpack (USA #48) 88.14
-91. Buffalo Regals (USA #49) 87.90
-92. North Bay Trappers (Canada #43) 87.90
+91. North Bay Trappers (Canada #43) 87.90
+92. Buffalo Regals (USA #49) 87.90
 93. Utica Jr Comets (USA #50) 87.78
 94. Windy City Storm (USA #51) 87.73
 95. Texas Tigers 11U AA (USA #52) 87.70
@@ -259,21 +260,21 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 101. Syracuse Nationals (USA #55) 87.34
 102. Long Island Royals (USA #56) 87.29
 103. Valley Forge Minutemen (USA #57) 87.15
-104. Philadelphia Jr Flyers (USA #58) 87.07
-105. CarShield (USA #59) 87.05
-106. New York City Hockey Club (USA #60) 87.04
-107. North Central Predators (Canada #47) 87.03
+104. Philadelphia Jr Flyers (USA #58) 87.06
+105. North Central Predators (Canada #47) 87.06
+106. CarShield (USA #59) 87.05
+107. New York City Hockey Club (USA #60) 87.04
 108. Brantford 99ers (Canada #48) 87.02
 109. Minuteman Flames (Elite) (USA #61) 87.01
 110. New Jersey Devils (USA #62) 87.00
 111. Bay State Breakers (T1-Platinum) (USA #63) 86.96
 112. Ajax Pickering Raiders (Canada #49) 86.91
-113. Carolina Junior Canes (USA #64) 86.84
+113. Carolina Junior Canes (USA #64) 86.83
 114. New England Bulldogs (USA #65) 86.81
 115. Boston Advantage (Elite) (USA #66) 86.63
 116. Queen City Royals (USA #67) 86.59
 117. Casco Bay Mariners (USA #68) 86.48
-118. Compuware (USA #69) 86.45
+118. Compuware (USA #69) 86.44
 119. Mercer Chiefs (USA #70) 86.41
 120. Boston Jr Terriers (T1-Platinum-Red) (USA #71) 86.40
 121. Boston Junior Rangers (USA #72) 86.40
@@ -294,10 +295,10 @@ Sun 4:00 PM | #30 Guelph Gryphons v #27 Grey Bruce Highlanders | WERC (1) / West
 136. Boston Jr Eagles (T1) (USA #87) 85.48
 137. Pittsburgh Predators (USA #88) 85.48
 138. Boston Jr Terriers (T1-Platinum-White) (USA #89) 85.43
-139. Milwaukee Jr Admirals (USA #90) 85.41
+139. Milwaukee Jr Admirals (USA #90) 85.40
 140. Greater Boston Jr Bruins (USA #91) 85.34
 141. Palmyra Black Knights (USA #92) 85.10
-142. Sun County Panthers (Canada #50) 84.84
+142. Sun County Panthers (Canada #50) 84.83
 143. Top Gun (McGuirk) (USA #93) 84.67
 144. Fox Motors (USA #94) 84.55
 145. Northern CT Nor'Easter (USA #95) 84.42
