@@ -1,11 +1,11 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sun Nov 29, 1:53 PM CT
+Updated: Sun Nov 29, 2:02 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 1:15 PM | #66 Credit River Capitals v #11 Toronto Nationals | Iroquois Park Sports Centre, Rink 3, Whitby
 Thu 2:15 PM | #71 Hamilton Steel v #89 Sudbury Wolves | Iroquois Park Sports Centre, Rink 5, Whitby
 Thu 2:45 PM | #8 Toronto Jr Canadiens v #13 Waterloo Wolves | Iroquois Park Sports Centre, Rink 2, Whitby
-Thu 3:00 PM | #52 Buffalo Jr Sabres v #9 Vaughan Kings | Iroquois Park Sports Centre, Rink 6, Whitby
+Thu 3:00 PM | #53 Buffalo Jr Sabres v #9 Vaughan Kings | Iroquois Park Sports Centre, Rink 6, Whitby
 Thu 4:00 PM | #39 Elgin Middlesex Canucks v #23 Pittsburgh Penguins Elite | Iroquois Park Sports Centre, Rink 1, Whitby
 Thu 4:20 PM | #79 Minuteman Flames v #42 York Simcoe Express | Iroquois Park Sports Centre, Rink 6, Whitby
 Thu 4:45 PM | #6 Little Caesars v #40 Ottawa Valley Titans | McKinney Centre, Rink 1, Whitby
@@ -21,7 +21,7 @@ Fri 9:30 AM | #77 Rochester Saints v #9 Vaughan Kings | Fieldgate Sports Complex
 Fri 10:05 AM | #8 Toronto Jr Canadiens v #42 York Simcoe Express | Iroquois Park Sports Centre, Rink 1, Whitby
 Fri 10:30 AM | #10 Syracuse Nationals v #4 Toronto Marlboros | Iroquois Park Sports Centre, Rink 3, Whitby
 Fri 10:45 AM | #2 Chicago Reapers v #74 Ottawa Jr 67's | Iroquois Park Sports Centre, Rink 6, Whitby
-Fri 11:05 AM | #52 Buffalo Jr Sabres v #16 Huron-Perth Lakers | Fieldgate Sports Complex, Rink 1
+Fri 11:05 AM | #53 Buffalo Jr Sabres v #16 Huron-Perth Lakers | Fieldgate Sports Complex, Rink 1
 Fri 11:20 AM | #15 Chicago Mission v #11 Toronto Nationals | McKinney Centre, Rink 2, Whitby
 Fri 11:20 AM | #66 Credit River Capitals v #21 Middlesex Islanders | Iroquois Park Sports Centre, Rink 5, Whitby
 Fri 12:25 PM | #6 Little Caesars v #23 Pittsburgh Penguins Elite | Fieldgate Sports Complex, Rink 1
@@ -37,7 +37,7 @@ Fri 6:10 PM | #6 Little Caesars v #26 Niagara North Stars | Iroquois Park Sports
 Fri 7:25 PM | #73 Barrie Colts v #74 Ottawa Jr 67's | Iroquois Park Sports Centre, Rink 6, Whitby
 Sat 6:55 AM | #14 Quinte Red Devils v #11 Toronto Nationals | Fieldgate Sports Complex, Rink 2
 Sat 7:15 AM | #17 Nor'easters v #89 Sudbury Wolves | Fieldgate Sports Complex, Rink 1
-Sat 8:15 AM | #52 Buffalo Jr Sabres v #77 Rochester Saints | Iroquois Park Sports Centre, Rink 5, Whitby
+Sat 8:15 AM | #53 Buffalo Jr Sabres v #77 Rochester Saints | Iroquois Park Sports Centre, Rink 5, Whitby
 Sat 8:35 AM | #79 Minuteman Flames v #13 Waterloo Wolves | McKinney Centre, Rink 2, Whitby
 Sat 8:35 AM | #71 Hamilton Steel v #10 Syracuse Nationals | Fieldgate Sports Complex, Rink 1
 Sat 8:45 AM | #26 Niagara North Stars v #40 Ottawa Valley Titans | Iroquois Park Sports Centre, Rink 3, Whitby
@@ -50,7 +50,7 @@ Sat 11:20 AM | #66 Credit River Capitals v #14 Quinte Red Devils | Iroquois Park
 Sat 12:00 PM | #17 Nor'easters v #4 Toronto Marlboros | McKinney Centre, Rink 1, Whitby
 Sat 12:25 PM | #6 Little Caesars v #39 Elgin Middlesex Canucks | Fieldgate Sports Complex, Rink 1
 Sat 1:25 PM | #89 Sudbury Wolves v #10 Syracuse Nationals | Fieldgate Sports Complex, Rink 2
-Sat 1:45 PM | #52 Buffalo Jr Sabres v #29 Ottawa Myers Automotive | McKinney Centre, Rink 2, Whitby
+Sat 1:45 PM | #53 Buffalo Jr Sabres v #29 Ottawa Myers Automotive | McKinney Centre, Rink 2, Whitby
 Sat 2:35 PM | #79 Minuteman Flames v #8 Toronto Jr Canadiens | McKinney Centre, Rink 1, Whitby
 Sat 3:55 PM | #26 Niagara North Stars v #23 Pittsburgh Penguins Elite | McKinney Centre, Rink 1, Whitby
 Sat 4:10 PM | #13 Waterloo Wolves v #42 York Simcoe Express | Iroquois Park Sports Centre, Rink 2, Whitby
@@ -140,14 +140,15 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 2026-11-29 | Toronto Jr Canadiens 0, Mid-Fairfield 4
 2026-11-29 | Chicago Mission 2, Toronto Marlboros 5
 2026-11-29 | Niagara North Stars 1, Huron-Perth Lakers 3
+2026-11-29 | Toronto Marlboros 4, Mid-Fairfield 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. MN Lakers (USA #1) 94.72
 2. Chicago Reapers (USA #2) 94.36
 3. Anaheim Jr Ducks (USA #3) 94.06
-4. Toronto Marlboros (Canada #1) 94.00
-5. Mid-Fairfield (USA #4) 93.45
+4. Toronto Marlboros (Canada #1) 94.01
+5. Mid-Fairfield (USA #4) 93.44
 6. Little Caesars (USA #5) 93.22
 7. Woodbridge Wolfpack (USA #6) 93.07
 8. Toronto Jr Canadiens (Canada #2) 92.94
@@ -155,7 +156,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 10. Syracuse Nationals (USA #7) 92.58
 11. Toronto Nationals (Canada #4) 92.19
 12. Cleveland Barons (USA #8) 92.15
-13. Waterloo Wolves (Canada #5) 91.70
+13. Waterloo Wolves (Canada #5) 91.71
 14. Quinte Red Devils (Canada #6) 91.50
 15. Chicago Mission (USA #9) 91.39
 16. Huron-Perth Lakers (Canada #7) 91.36
@@ -194,14 +195,14 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 49. North Shore Whitecaps (Canada #19) 88.90
 50. Sarnia-Lambton Jr Sting (Canada #20) 88.86
 51. Long Island Royals (USA #31) 88.76
-52. Buffalo Jr Sabres (USA #32) 88.75
-53. Markham Majors (Canada #21) 88.75
+52. Markham Majors (Canada #21) 88.75
+53. Buffalo Jr Sabres (USA #32) 88.75
 54. Compuware (USA #33) 88.68
 55. Upper Canada Cyclones (Canada #22) 88.65
-56. Phoenix Jr Coyotes (USA #34) 88.64
+56. Phoenix Jr Coyotes (USA #34) 88.63
 57. NJ Rockets (USA #35) 88.58
 58. LA Jr Kings (USA #36) 88.54
-59. Team Maryland (USA #37) 88.53
+59. Team Maryland (USA #37) 88.52
 60. Oakville Rangers (Canada #23) 88.48
 61. Halton Hurricanes (Canada #24) 88.44
 62. San Jose Jr Sharks (USA #38) 88.40
@@ -267,7 +268,7 @@ Sat 7:00 PM | #15 Chicago Mission v #66 Credit River Capitals | Iroquois Park Sp
 122. Westchester Express (Elite) (USA #78) 85.60
 123. Okanagan (USA #79) 85.57
 124. Markham Waxers (Canada #45) 85.46
-125. Mississauga Senators (Canada #46) 85.28
+125. Mississauga Senators (Canada #46) 85.29
 126. Pittsburgh Stars (USA #80) 85.20
 127. Cheektowaga Warriors (Red) (USA #81) 85.19
 128. Saginaw Jr Spirit (USA #82) 85.10
