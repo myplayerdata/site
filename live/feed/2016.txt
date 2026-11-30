@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sun Nov 29, 11:48 PM CT
+Updated: Sun Nov 29, 11:54 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 5:00 PM | #20 Windsor Jr Spitfires v #54 Chatham-Kent Cyclones | Central Park Athletics
@@ -59,6 +59,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 2026-11-29 | Hamilton Steel 2, Halton Hurricanes 2
 2026-11-29 | Middlesex Islanders East (Elite) 10, South Shore Kings (Elite) 0
 2026-11-29 | Top Gun (Elite) 8, Providence Capitals (Elite) 3
+2026-11-29 | Don Mills Flyers 2, Toronto Reps 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -84,7 +85,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 20. Windsor Jr Spitfires (Canada #8) 95.73
 21. Boston Jr Eagles (Elite) (USA #13) 95.64
 22. Kitchener Jr Rangers (Canada #9) 95.63
-23. Don Mills Flyers (Canada #10) 95.60
+23. Don Mills Flyers (Canada #10) 95.61
 24. North Jersey Avalanche (USA #14) 95.50
 25. London Jr Knights (Canada #11) 95.50
 26. Niagara North Stars (Canada #12) 95.30
