@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Nov 29, 7:20 PM CT
+Updated: Sun Nov 29, 7:48 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -142,6 +142,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-29 | Chicago Mission 0, Toronto Jr Canadiens 4
 2026-11-29 | Huron-Perth Lakers 3, Cambridge Hawks 0
 2026-11-29 | Peterborough Jr Petes 8, Quinte Red Devils 1
+2026-11-28 | New Jersey Rockets (Premier) 3, PAL Jr Islanders 2
+2026-11-25 | North York Rangers 4, Toronto Reps 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -180,7 +182,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 33. Team Wisconsin (USA #18) 92.22
 34. Mississauga Senators (Canada #16) 92.15
 35. Notre Dame Hockey Academy (USA #19) 92.11
-36. North York Rangers (Canada #17) 92.11
+36. North York Rangers (Canada #17) 92.09
 37. Kingston Jr Gaels (Canada #18) 92.05
 38. London Jr Knights (Canada #19) 92.00
 39. Buffalo Jr Sabres (USA #20) 91.86
@@ -190,8 +192,8 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 43. HB Detroit (USA #24) 91.35
 44. Ottawa Valley Titans (Canada #20) 91.32
 45. Northeast Generals (USA #25) 91.23
-46. New Jersey Rockets (Premier) (USA #26) 91.18
-47. Neponset Valley River Rats (USA #27) 91.18
+46. Neponset Valley River Rats (USA #26) 91.18
+47. New Jersey Rockets (Premier) (USA #27) 91.16
 48. Indiana Elite (USA #28) 91.13
 49. Mid-Fairfield Hockey Club (National) (USA #29) 91.03
 50. Okanagan Hockey Colorado (USA #30) 91.03
@@ -231,13 +233,13 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 84. Ohio Blue Jackets (USA #48) 89.43
 85. Whitby Wildcats (Canada #37) 89.43
 86. Anaheim Jr Ducks (USA #49) 89.39
-87. Brantford 99ers (Canada #38) 89.31
-88. LA Jr Kings (USA #50) 89.30
-89. PAL Jr Islanders (USA #51) 89.28
+87. PAL Jr Islanders (USA #50) 89.32
+88. Brantford 99ers (Canada #38) 89.31
+89. LA Jr Kings (USA #51) 89.30
 90. MN Lakers (USA #52) 89.26
 91. Tampa Bay Jr Lightning (USA #53) 89.23
-92. Team Illinois (USA #54) 89.18
-93. Toronto Reps (Canada #39) 89.17
+92. Toronto Reps (Canada #39) 89.22
+93. Team Illinois (USA #54) 89.18
 94. MN Moose (USA #55) 89.15
 95. East Coast Militia (National) (USA #56) 89.08
 96. Boston Americans (USA #57) 89.02

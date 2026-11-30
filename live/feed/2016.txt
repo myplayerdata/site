@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sun Nov 29, 7:20 PM CT
+Updated: Sun Nov 29, 7:48 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 5:00 PM | #20 Windsor Jr Spitfires v #54 Chatham-Kent Cyclones | Central Park Athletics
@@ -49,6 +49,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 2026-11-29 | Quinte Red Devils 6, North Central Predators 1
 2026-11-29 | Boston Jr Eagles (Elite) 4, Minuteman Flames (Elite) 3
 2026-11-29 | Ottawa Valley Silver Seven AA 10, Upper Ottawa Valley Aces 2
+2026-11-28 | Cleveland Barons 8, Windy City Storm 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -103,7 +104,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 49. Washington Little Capitals (USA #28) 93.80
 50. Barrie Colts (Canada #22) 93.80
 51. Toronto Reps (Canada #23) 93.70
-52. Cleveland Barons (USA #29) 93.60
+52. Cleveland Barons (USA #29) 93.66
 53. Boston Jr Terriers (Elite) (USA #30) 93.59
 54. Chatham-Kent Cyclones (Canada #24) 93.54
 55. Providence Capitals (Elite) (USA #31) 93.51
@@ -216,8 +217,8 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 162. Joliet Jaguars (CSDHL) 10U AA (USA #110) 88.30
 163. Canton Steel 10U AA (USA #111) 88.20
 164. Lovell Winter Club (Elite) (USA #112) 88.20
-165. Windy City Storm (USA #113) 88.20
-166. Team Maryland (USA #114) 88.20
+165. Team Maryland (USA #113) 88.20
+166. Windy City Storm (USA #114) 88.15
 167. Columbus Cannons (Olsgard) 10U AA (USA #115) 88.10
 168. Florida Jr Everblades 10U AA (USA #116) 88.10
 169. Canton Bulldogs 10U A (USA #117) 88.00
