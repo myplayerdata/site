@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Mon Nov 30, 1:29 AM CT
+Updated: Mon Nov 30, 9:21 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #99 Buffalo Regals (Rainey) | Holiday Rinks
@@ -9,7 +9,7 @@ Sat 4:30 PM | #44 Windsor Jr Spitfires v #4 Huron-Perth Lakers | Central Park (N
 Sat 5:15 PM | #66 Ottawa Myers Automotive v #20 Upper Canada Cyclones | Sportsplex (2)
 Sun 9:30 AM | #11 Buffalo Jr Sabres v #130 Rochester Saints | Bud Bakewell Ice Rink
 Sun 2:30 PM | #25 Sun County Panthers v #4 Huron-Perth Lakers | Essex (Shaheen)
-Sun 3:30 PM | #50 Ottawa Valley Titans v #19 Eastern Ontario Wild | Cavanagh Sensplex
+Sun 3:30 PM | #50 Ottawa Valley Titans v #17 Eastern Ontario Wild | Cavanagh Sensplex
 Sun 5:00 PM | #23 Ottawa Jr 67's v #66 Ottawa Myers Automotive | RSP (Canadian Tire)
 Sat 9:40 AM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | North Buffalo Ice Rink, Buffalo, NY
 Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice Rink, Buffalo, NY
@@ -86,19 +86,19 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 11. Buffalo Jr Sabres (USA #8) 97.32
 12. Don Mills Flyers (Canada #4) 96.93
 13. Kuper Academy M13 D1 (Canada #5) 96.71
-14. Mid-Fairfield Hockey Club (Elite) (USA #9) 96.70
-15. Pittsburgh Penguins Elite (Mueller) (USA #10) 96.56
+14. Mid-Fairfield Hockey Club (Elite) (USA #9) 96.71
+15. Pittsburgh Penguins Elite (Mueller) (USA #10) 96.57
 16. St Louis Blues (USA #11) 96.50
-17. South Shore Kings (Elite) (USA #12) 96.25
-18. Victory Honda (USA #13) 96.21
-19. Eastern Ontario Wild (Canada #6) 96.19
-20. Upper Canada Cyclones (Canada #7) 96.15
+17. Eastern Ontario Wild (Canada #6) 96.29
+18. South Shore Kings (Elite) (USA #12) 96.26
+19. Victory Honda (USA #13) 96.21
+20. Upper Canada Cyclones (Canada #7) 96.07
 21. North Jersey Avalanche (USA #14) 96.05
 22. Vaughan Kings (Canada #8) 96.04
 23. Ottawa Jr 67's (Canada #9) 96.01
 24. Toronto Nationals (Canada #10) 95.99
 25. Sun County Panthers (Canada #11) 95.92
-26. South Fraser Alliance U13 AA (Canada #12) 95.81
+26. South Fraser Alliance U13 AA (Canada #12) 95.82
 27. Florida Surf (USA #15) 95.79
 28. Vegas Jr Golden Knights (USA #16) 95.74
 29. Chicago Reapers (USA #17) 95.73
@@ -115,7 +115,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 40. Whitby Wildcats (Canada #17) 94.65
 41. South East Tigers (Canada #18) 94.60
 42. Woodbridge Wolfpack (USA #24) 94.47
-43. Barrie Colts (Canada #19) 94.41
+43. Barrie Colts (Canada #19) 94.40
 44. Windsor Jr Spitfires (Canada #20) 94.40
 45. Guelph Gryphons (Canada #21) 94.33
 46. Chicago Mission (USA #25) 94.31
@@ -147,7 +147,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 72. Philadelphia Little Flyers (USA #42) 93.16
 73. Colorado Extreme (Black) 12U AA (USA #43) 93.15
 74. NY Dynamo (USA #44) 93.12
-75. Markham Majors (Canada #31) 93.09
+75. Markham Majors (Canada #31) 93.08
 76. Burlington Eagles (Canada #32) 93.08
 77. Kitchener Jr Rangers (Canada #33) 92.98
 78. CarShield (USA #45) 92.98
@@ -161,7 +161,7 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 86. Sudbury Wolves (Canada #36) 92.79
 87. Vermont Jr Catamounts (Elite) (USA #51) 92.76
 88. Calgary NWCAA Flames (Black) (Canada #37) 92.76
-89. Halton Hurricanes (Canada #38) 92.76
+89. Halton Hurricanes (Canada #38) 92.75
 90. Milwaukee Jr Admirals (USA #52) 92.75
 91. North Shore Hockey Academy (USA #53) 92.72
 92. Waterloo Wolves (Canada #39) 92.71
@@ -172,12 +172,12 @@ Sat 4:00 PM | #119 Syracuse Nationals v #51 Buffalo Bisons 12U AA | Nichols Ice 
 97. Pittsburgh Penguins Elite (Snyder) (USA #56) 92.40
 98. Tri-Valley Blue Devils (#1) 12U AA (USA #57) 92.34
 99. Buffalo Regals (Rainey) (USA #58) 92.30
-100. Grey Bruce Highlanders (Canada #42) 92.29
-101. Compuware (USA #59) 92.29
+100. Compuware (USA #59) 92.29
+101. Grey Bruce Highlanders (Canada #42) 92.29
 102. Palmyra Black Knights (USA #60) 92.21
 103. LA Jr Kings (USA #61) 92.15
 104. Southern Tier Admirals (Canada #43) 92.14
-105. Toronto Reps (Canada #44) 92.12
+105. Toronto Reps (Canada #44) 92.11
 106. Elgin Middlesex Canucks (Canada #45) 92.08
 107. Springfield Jr Thunderbirds (Elite) (USA #62) 92.07
 108. Texas Tigers 12U AA (USA #63) 91.94
