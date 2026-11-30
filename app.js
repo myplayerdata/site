@@ -6,6 +6,22 @@
 var L=localStorage,p=location.pathname,sa=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
 if(sa){try{L.setItem("mpd_app","1")}catch(e){}if(/^\/live\/?$/.test(p)&&L.getItem("mpd_m")&&!/[?&]stay=1/.test(location.search)){location.replace("/members/");}return}
 var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua),and=/Android/.test(ua);
+/* Nov 30 2026 (owner 1:20 PM: "people need to know they can turn it into an app from their browser"). The one-time bar below is easy to miss and is never shown
+   inside Instagram or Facebook, where most visitors arrive. ADDED (the bar is unchanged): a "Get the app" link at the end of the tab row on every phone browser,
+   always there until the app is installed; it opens a short how-to. Inside Instagram/Facebook the how-to first says to open the page in the phone's own browser. */
+(function(){if(!(ios||and))return;var inapp=/FBAN|FBAV|Instagram/.test(ua);
+function how(){try{if(typeof mpdLog==="function")mpdLog("a2hs_how",inapp?"inapp":ios?"ios":"android")}catch(e){}
+ var o=document.createElement("div");o.style.cssText="position:fixed;inset:0;background:rgba(8,18,26,.62);z-index:70;display:flex;align-items:flex-end;justify-content:center";
+ var s=[];if(inapp)s.push("Tap the <b>three dots</b> at the top right of this screen, then <b>Open in "+(ios?"Safari":"Chrome")+"</b> (it may say Open in external browser).");
+ if(ios){s.push("In Safari, tap the <b>Share</b> icon (the square with an arrow pointing up).");s.push("Scroll down and tap <b>Add to Home Screen</b>.");s.push("Tap <b>Add</b>. The My Player Data icon is now on your phone.")}
+ else{s.push("In Chrome, tap the <b>three dots</b> at the top right.");s.push("Tap <b>Add to Home screen</b> (it may say Install app).");s.push("Tap <b>Add</b>. The My Player Data icon is now on your phone.")}
+ o.innerHTML='<div style="background:#fff;color:#14212b;width:100%;max-width:460px;border-radius:18px 18px 0 0;padding:20px 20px 24px;box-sizing:border-box;font:15px/1.45 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif"><div style="font-size:12px;font-weight:800;letter-spacing:.08em;color:#c8102e">FREE</div><h2 style="margin:4px 0 6px;font-size:21px">Put My Player Data on your phone</h2><p style="margin:0 0 10px;color:#5b6b78">One tap to live scores and ratings, like any other app. Nothing to download.</p><ol style="margin:0 0 16px;padding-left:20px">'+s.map(function(x){return '<li style="margin:0 0 8px">'+x+"</li>"}).join("")+'</ol><button type="button" style="display:block;width:100%;background:#f4d35e;color:#0c1a24;font:800 16px inherit;border:0;border-radius:10px;padding:13px;cursor:pointer">Got it</button></div>';
+ o.addEventListener("click",function(e){if(e.target===o||e.target.tagName==="BUTTON")o.remove()});document.body.appendChild(o)}
+window.mpdAppHow=how;
+function link(){try{var t=document.querySelector(".top .tabs");if(!t||document.getElementById("getapp"))return;var a=document.createElement("a");a.id="getapp";a.href="#";a.textContent="Get the app";
+ a.style.cssText="margin-left:auto;color:#f4d35e;border-bottom:3px solid transparent;padding:8px 4px 8px 10px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap";
+ a.addEventListener("click",function(e){e.preventDefault();how()});t.appendChild(a)}catch(e){}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",link);else link()})();
 if(!(ios||and)||L.getItem("mpd_a2hs"))return;
 var mem=/^\/members\/?$/.test(p),live=/^\/live\/?$/.test(p);
 if(!(mem&&L.getItem("mpd_m"))&&!(live&&L.getItem("mpd_app_seen")))  {try{if(live)L.setItem("mpd_app_seen","1")}catch(e){}return}
