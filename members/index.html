@@ -45,7 +45,7 @@ html:has(body.app),body.app{overflow:hidden;overscroll-behavior:none}body.app{po
 <body>
 <div class="top"><div class="in"><div class="brand">My Player <span>Data</span></div>
 <div class="tabs" id="tabs" hidden><button data-tab="ratings" data-m="gd" aria-selected="true" id="tabLive">Game Day</button><button data-tab="ratings" data-m="rt" aria-selected="false">Ratings</button><button data-tab="players" aria-selected="false">Players</button></div>
-<div class="who" id="who" hidden><span id="who-email"></span><button id="b-account" hidden>Billing</button><button id="signout">Sign out</button></div></div></div>
+<div class="who" id="who" hidden><span id="who-email"></span><button id="b-share" type="button" aria-label="Share this page" style="line-height:0;padding:5px 8px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button><button id="b-account" hidden>Billing</button><button id="signout">Sign out</button></div></div></div>
 <main>
 <div class="card" id="v-load"><p class="muted" style="margin:0">Loading…</p></div>
 
@@ -252,6 +252,21 @@ sb.auth.onAuthStateChange((ev)=>{if(ev==="SIGNED_IN"&&location.hash.includes("ac
 check();
 timer=setInterval(()=>{if(access&&access.signed_in&&document.visibilityState==="visible"){check();if(appOpen)logEv("beat",tab)}},60000);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&access&&access.signed_in)check()});
+</script>
+<script>
+/* Nov 30 2026 (owner 1:18 PM, then 1:46 PM "It's not there": he is a signed-in member, the button had only been put on the free page).
+   Share button for members: the phone's share sheet with a link to the FREE page showing the same year, tab, team or game
+   (a member's friend is usually not a member; the player database is members-only, so from the Players tab the link is the home page). */
+(function(){function link(){var st="",ti="Live scores and team ratings",pl=false;try{var sel=document.querySelector('#tabs button[aria-selected="true"]');pl=!!(sel&&sel.getAttribute("data-tab")==="players")}catch(e){}
+ if(pl)return {url:location.origin+"/",title:"My Player Data"};
+ try{var w=document.getElementById("fr-ratings").contentWindow;var y=w.eval("typeof div!=='undefined'?String(div):''"),v=w.eval("typeof view!=='undefined'?String(view):''"),k=w.eval("typeof WK_SEL!=='undefined'&&WK_SEL?String(WK_SEL):''"),tm=w.eval("typeof selTeam!=='undefined'&&selTeam?String(selTeam):''");
+ if(/^201[1-6]$/.test(y)){if(v==="wk"&&k.slice(0,2)==="t:"){st="wkteam="+y+"|"+k.slice(2);ti=k.slice(2)+" ("+y+")"}else if(v==="wk"&&k){st="game="+y+"|"+k;ti="Game report ("+y+")"}else if(v==="team"&&tm){st="team="+y+"|"+tm;ti=tm+" ("+y+")"}else if(v==="wk"){st="wk="+y;ti="Game Day, "+y+" birth year"}else{st="div="+y;ti="Team ratings, "+y+" birth year"}}}catch(e){}
+ return {url:location.origin+"/live/"+(st?"?h="+encodeURIComponent(st):""),title:ti+" · My Player Data"}}
+ window.mpdMemberShareLink=link;
+ function toast(x){var m=document.createElement("div");m.textContent=x;m.style.cssText="position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#0c1a24;color:#fff;padding:10px 16px;border-radius:999px;font:700 14px system-ui,sans-serif;z-index:60;box-shadow:0 4px 16px rgba(0,0,0,.3)";document.body.appendChild(m);setTimeout(function(){m.remove()},2200)}
+ var b=document.getElementById("b-share");if(!b)return;b.addEventListener("click",function(){var s=link();try{logEv("share",(s.url.split("?h=")[1]||"home").slice(0,60))}catch(e){}
+  if(navigator.share){navigator.share({title:s.title,url:s.url}).catch(function(){});return}
+  try{navigator.clipboard.writeText(s.url).then(function(){toast("Link copied")},function(){prompt("Copy this link",s.url)})}catch(e){prompt("Copy this link",s.url)}})})();
 </script>
 <script src="ratings/live.js"></script>
 <script>(function(){function f(){var b=document.getElementById('tabLive'),L=window.MPD_LIVE||[],n=Date.now();if(!b)return;var on=L[0]&&L[1]&&n>=Date.parse(L[0])&&n<=Date.parse(L[1]);b.textContent=on?'\uD83D\uDEA8 Game Day \uD83D\uDEA8':'Game Day'}f();setInterval(f,60000)})();</script>
