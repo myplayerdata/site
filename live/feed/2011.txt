@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Nov 29, 7:06 PM CT
+Updated: Sun Nov 29, 7:20 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -141,6 +141,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-29 | Chicago Mission 4, Little Caesars 2
 2026-11-29 | Chicago Mission 0, Toronto Jr Canadiens 4
 2026-11-29 | Huron-Perth Lakers 3, Cambridge Hawks 0
+2026-11-29 | Peterborough Jr Petes 8, Quinte Red Devils 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -167,7 +168,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 21. North Shore Whitecaps (Canada #11) 93.30
 22. Middlesex Islanders East (Prep) (USA #11) 93.21
 23. St Louis Blues (USA #12) 93.01
-24. Peterborough Jr Petes (Canada #12) 92.78
+24. Peterborough Jr Petes (Canada #12) 92.76
 25. Philadelphia Jr Flyers (USA #13) 92.66
 26. Boston Jr Eagles (USA #14) 92.55
 27. Ottawa Jr 67's (Canada #13) 92.51
@@ -296,7 +297,7 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 150. Assabet Valley Patriots (USA #100) 85.23
 151. Tri-State Spartans (USA #101) 85.15
 152. Vermont Jr Catamounts (USA #102) 85.06
-153. Quinte Red Devils (Canada #51) 85.01
+153. Quinte Red Devils (Canada #51) 85.05
 154. Boston Hockey Academy (USA #103) 84.99
 155. New York City Hockey Club (USA #104) 84.72
 156. New Hampshire Avalanche (Gold) (USA #105) 84.66
