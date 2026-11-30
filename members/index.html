@@ -176,7 +176,7 @@ function watermark(email){const t=(email||"member").replace(/[<>&"]/g,"");
   $("wm").style.backgroundImage='url("data:image/svg+xml,'+encodeURIComponent(svg)+'")'}
 function openApp(email){if(appOpen)return;appOpen=true;document.body.classList.add("app");
   document.documentElement.style.setProperty("--top",document.querySelector(".top").offsetHeight+"px");
-  $("tabs").hidden=false;$("app").hidden=false;watermark(email);try{localStorage.setItem("mpd_m","1")}catch(e){}logEv("open",DEVICE);go(tab)}
+  $("tabs").hidden=false;$("app").hidden=false;/* watermark off: owner, Nov 30 2026 5:44 PM ("You can get rid of that"). The function is kept below in case it is wanted again. */try{localStorage.setItem("mpd_m","1")}catch(e){}logEv("open",DEVICE);go(tab)}
 function closeApp(){if(!appOpen)return;appOpen=false;document.body.classList.remove("app");$("tabs").hidden=true;$("app").hidden=true;
   for(const id of ["fr-ratings","fr-players"]){const f=$(id);f.removeAttribute("src");f.hidden=true;try{f.contentWindow.location.replace("about:blank")}catch(e){}}
   if(playersUrl){URL.revokeObjectURL(playersUrl);playersUrl=null}playersLoading=null;if(ratingsUrl&&ratingsUrl.startsWith("blob:")){URL.revokeObjectURL(ratingsUrl)}ratingsUrl=null}
