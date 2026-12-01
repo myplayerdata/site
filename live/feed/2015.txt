@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Mon Nov 30, 6:17 PM CT
+Updated: Mon Nov 30, 6:25 PM CT
 
 == GAMES THIS WEEKEND ==
 Thu 12:30 PM | #87 Sudbury Wolves v #9 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
@@ -180,11 +180,11 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 7. Lovell Winter Club (Elite) (USA #5) 93.65
 8. Boston Jr Eagles (Elite) (USA #6) 93.54
 9. Toronto Marlboros (Canada #3) 93.38
-10. Dallas Stars Elite (USA #7) 93.11
+10. Dallas Stars Elite (USA #7) 93.10
 11. Top Gun (Elite) (USA #8) 92.88
 12. St Louis Blues (USA #9) 92.81
 13. Chicago Mission (USA #10) 92.74
-14. South Shore Kings (Elite) (USA #11) 92.73
+14. South Shore Kings (Elite) (USA #11) 92.72
 15. Biggby Coffee (USA #12) 92.47
 16. Providence Capitals (Elite) (USA #13) 92.41
 17. Florida Surf (USA #14) 92.28
@@ -194,7 +194,7 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 21. Elgin Middlesex Canucks (Canada #5) 91.89
 22. Bay State Breakers (Elite) (USA #17) 91.84
 23. Kitchener Jr Rangers (Canada #6) 91.79
-24. Toronto Titans (Canada #7) 91.62
+24. Toronto Titans (Canada #7) 91.63
 25. London Jr Knights (Canada #8) 91.37
 26. Grey Bruce Highlanders (Canada #9) 91.23
 27. PAL Jr Islanders (Blue) (USA #18) 91.16
@@ -225,7 +225,7 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 52. Ohio Blue Jackets (USA #34) 89.83
 53. Mississauga Senators (Canada #19) 89.76
 54. Philadelphia Flyers Elite (USA #35) 89.74
-55. Halton Hurricanes (Canada #20) 89.72
+55. Halton Hurricanes (Canada #20) 89.73
 56. Kingston Jr Gaels (Canada #21) 89.66
 57. Southern Tier Admirals (Canada #22) 89.63
 58. Quinte Red Devils (Canada #23) 89.60
@@ -241,7 +241,7 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 68. York Simcoe Express (Canada #26) 89.09
 69. Eastern Ontario Wild (Canada #27) 89.08
 70. Toronto Red Wings (Canada #28) 89.08
-71. Upper Canada Cyclones (Canada #29) 89.07
+71. Upper Canada Cyclones (Canada #29) 89.08
 72. Team Illinois (USA #43) 89.05
 73. Ottawa Myers Automotive (Canada #30) 89.02
 74. Mississauga Rebels (Canada #31) 89.00
@@ -252,9 +252,9 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 79. Sarnia-Lambton Jr Sting (Canada #35) 88.71
 80. Markham Waxers (Canada #36) 88.71
 81. Mount St Charles Jr Mounties (USA #45) 88.62
-82. Ottawa Jr 67's (Canada #37) 88.60
+82. Ottawa Jr 67's (Canada #37) 88.61
 83. HB Detroit (USA #46) 88.48
-84. Huron-Perth Lakers (Canada #38) 88.36
+84. Huron-Perth Lakers (Canada #38) 88.37
 85. Ottawa Valley Titans (Canada #39) 88.36
 86. Hamilton Steel (Canada #40) 88.24
 87. Sudbury Wolves (Canada #41) 88.19
@@ -268,7 +268,7 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 95. Markham Majors (Canada #43) 87.55
 96. London Jr Knights (Green) U12 AA (Canada #44) 87.51
 97. North York Rangers (Canada #45) 87.50
-98. NY Dynamo (USA #53) 87.48
+98. NY Dynamo (USA #53) 87.49
 99. Credit River Capitals (Canada #46) 87.40
 100. Jersey Hitmen (USA #54) 87.39
 101. Crystal Lake Yellowjackets (CSDHL) 11U AA (USA #55) 87.30
@@ -278,8 +278,8 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 105. Minuteman Flames (Elite) (USA #59) 87.13
 106. Bay State Breakers (T1-Platinum) (USA #60) 87.10
 107. Philadelphia Jr Flyers (USA #61) 87.07
-108. New England Bulldogs (USA #62) 87.05
-109. North Central Predators (Canada #47) 87.05
+108. North Central Predators (Canada #47) 87.05
+109. New England Bulldogs (USA #62) 87.05
 110. New York City Hockey Club (USA #63) 87.02
 111. Brantford 99ers (Canada #48) 87.00
 112. New Jersey Devils (USA #64) 87.00
@@ -319,6 +319,6 @@ Sun 4:00 PM | #36 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West
 146. Fox Motors (USA #96) 84.52
 147. Northern CT Nor'Easter (USA #97) 84.43
 148. Nepean Raiders U12 AA (Canada #51) 84.38
-149. Soo Jr Greyhounds U12 AA (Canada #52) 84.09
+149. Soo Jr Greyhounds U12 AA (Canada #52) 84.10
 150. Tecumseh Shoreline Eagles U12 A (Canada #53) 80.75
-151. Burlington Raiders U12 A (Canada #54) 78.69
+151. Burlington Raiders U12 A (Canada #54) 78.68
