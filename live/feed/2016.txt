@@ -1,20 +1,20 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Tue Dec 1, 1:45 AM CT
+Updated: Tue Dec 1, 5:01 AM CT
 
 == GAMES THIS WEEKEND ==
-Thu 5:00 PM | #23 Windsor Jr Spitfires v #52 Chatham-Kent Cyclones | Central Park Athletics
+Thu 5:00 PM | #20 Windsor Jr Spitfires v #53 Chatham-Kent Cyclones | Central Park Athletics
 Fri 5:45 PM | #106 North Shore Whitecaps v #2 Whitby Wildcats | Delpark Homes (4)
 Sat 9:40 AM | #17 Chicago Fury v #7 Team Illinois | Arctic Ice Arena, 10700 W 160th St, Orland Park IL
-Sat 10:40 AM | #19 Boston Jr Eagles (Elite) v #51 Boston Jr Terriers (Elite) | Canton Sportsplex
+Sat 10:40 AM | #21 Boston Jr Eagles (Elite) v #52 Boston Jr Terriers (Elite) | Canton Sportsplex
 Sat 11:15 AM | #13 Elgin Middlesex Canucks v #57 Sarnia-Lambton Jr Sting | Middlesex Wellness Centre
 Sat 1:25 PM | #28 Oakville Rangers v #81 Southern Tier Admirals | Joshua Creek (Red)
-Sat 3:00 PM | #23 Windsor Jr Spitfires v #80 Cambridge Hawks | Central Park Athletics
-Sat 3:15 PM | #20 Kitchener Jr Rangers v #34 Huron-Perth Lakers | Activa (Tom Graham)
+Sat 3:00 PM | #20 Windsor Jr Spitfires v #80 Cambridge Hawks | Central Park Athletics
+Sat 3:15 PM | #22 Kitchener Jr Rangers v #34 Huron-Perth Lakers | Activa (Tom Graham)
 Sun 9:40 AM | #17 Chicago Fury v #7 Team Illinois | Arctic Ice Arena, Orland Park IL
-Sun 11:15 AM | #13 Elgin Middlesex Canucks v #23 Windsor Jr Spitfires | Middlesex Wellness Centre
-Sun 1:45 PM | #20 Kitchener Jr Rangers v #98 Brantford 99ers | Activa (Tom Graham)
+Sun 11:15 AM | #13 Elgin Middlesex Canucks v #20 Windsor Jr Spitfires | Middlesex Wellness Centre
+Sun 1:45 PM | #22 Kitchener Jr Rangers v #98 Brantford 99ers | Activa (Tom Graham)
 Sun 1:45 PM | #69 Peterborough Jr Petes v #2 Whitby Wildcats | Healthy Planet (Sign-A-Field)
-Sun 7:00 PM | #15 Bay State Breakers (Elite) v #51 Boston Jr Terriers (Elite) | Canton Sportsplex
+Sun 7:00 PM | #15 Bay State Breakers (Elite) v #52 Boston Jr Terriers (Elite) | Canton Sportsplex
 Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Beachburg Arena, Beachburg, ON
 
 == FINAL SCORES, LAST 4 DAYS ==
@@ -95,11 +95,11 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 16. Pittsburgh Penguins Elite (MacKinnon) (USA #10) 96.10
 17. Chicago Fury (USA #11) 96.10
 18. Toronto Nationals (Canada #7) 96.10
-19. Boston Jr Eagles (Elite) (USA #12) 95.64
-20. Kitchener Jr Rangers (Canada #8) 95.63
-21. Don Mills Flyers (Canada #9) 95.61
-22. HB Detroit (USA #13) 95.52
-23. Windsor Jr Spitfires (Canada #10) 95.51
+19. HB Detroit (USA #12) 95.90
+20. Windsor Jr Spitfires (Canada #8) 95.73
+21. Boston Jr Eagles (Elite) (USA #13) 95.64
+22. Kitchener Jr Rangers (Canada #9) 95.63
+23. Don Mills Flyers (Canada #10) 95.61
 24. North Jersey Avalanche (USA #14) 95.50
 25. London Jr Knights (Canada #11) 95.50
 26. Niagara North Stars (Canada #12) 95.30
@@ -126,12 +126,12 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 47. Ajax Pickering Raiders (Canada #21) 93.98
 48. Carshield (USA #27) 93.90
 49. Washington Little Capitals (USA #28) 93.80
-50. Toronto Reps (Canada #22) 93.70
-51. Boston Jr Terriers (Elite) (USA #29) 93.56
-52. Chatham-Kent Cyclones (Canada #23) 93.53
-53. Mississauga Rebels (Canada #24) 93.50
-54. Providence Capitals (Elite) (USA #30) 93.48
-55. Cleveland Barons (USA #31) 93.47
+50. Cleveland Barons (USA #29) 93.71
+51. Toronto Reps (Canada #22) 93.70
+52. Boston Jr Terriers (Elite) (USA #30) 93.56
+53. Chatham-Kent Cyclones (Canada #23) 93.54
+54. Mississauga Rebels (Canada #24) 93.50
+55. Providence Capitals (Elite) (USA #31) 93.48
 56. Barrie Colts (Canada #25) 93.45
 57. Sarnia-Lambton Jr Sting (Canada #26) 93.44
 58. Central Ontario Wolves (Canada #27) 93.42
@@ -156,7 +156,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 77. Casco Bay Mariners (USA #41) 92.23
 78. Pittsburgh Penguins Elite (Laschon) (USA #42) 92.20
 79. Victory Honda (USA #43) 92.20
-80. Cambridge Hawks (Canada #37) 92.18
+80. Cambridge Hawks (Canada #37) 92.19
 81. Southern Tier Admirals (Canada #38) 92.14
 82. Madison Capitols (USA #44) 92.10
 83. Amherst Knights (USA #45) 92.03
@@ -171,9 +171,9 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 92. Hartland Huskies (Black) 10U AA (USA #54) 91.50
 93. Lake County Vipers (CSDHL) 10U AA (USA #55) 91.50
 94. Nepean Raiders AA (Canada #39) 91.42
-95. Dallas Stars Elite (USA #56) 91.40
-96. Belle Tire (USA #57) 91.40
-97. Compuware (USA #58) 91.38
+95. Compuware (USA #56) 91.40
+96. Dallas Stars Elite (USA #57) 91.40
+97. Belle Tire (USA #58) 91.40
 98. Brantford 99ers (Canada #40) 91.37
 99. Crystal Lake Yellowjackets (CSDHL) 10U AA (USA #59) 91.20
 100. Credit River Capitals (Canada #41) 91.20
@@ -185,17 +185,17 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 106. North Shore Whitecaps (Canada #45) 90.92
 107. New Hampshire Avalanche (Elite #1) (USA #62) 90.89
 108. Guelph Gryphons (Canada #46) 90.84
-109. St Clair Shores Saints (Red) 10U AA (USA #63) 90.80
-110. Jersey Hitmen (USA #64) 90.70
-111. West Dundee Leafs (CSDHL) 10U AA (USA #65) 90.65
-112. Chicago Hawks (CSDHL) 10U AA (USA #66) 90.60
-113. Arizona Bobcats 10U AA (USA #67) 90.60
-114. Ottawa Sting AA (Canada #47) 90.58
-115. Grey Bruce Highlanders (Canada #48) 90.50
-116. Eastern Ontario Cobras AA (Canada #49) 90.40
-117. PAL Jr Islanders (USA #68) 90.30
-118. Oakland Jr Grizzlies 10U AA (USA #69) 90.30
-119. Milwaukee Jr Admirals (USA #70) 90.30
+109. Jersey Hitmen (USA #63) 90.70
+110. Chicago Hawks (CSDHL) 10U AA (USA #64) 90.60
+111. Arizona Bobcats 10U AA (USA #65) 90.60
+112. Ottawa Sting AA (Canada #47) 90.58
+113. St Clair Shores Saints (Red) 10U AA (USA #66) 90.50
+114. Grey Bruce Highlanders (Canada #48) 90.50
+115. Eastern Ontario Cobras AA (Canada #49) 90.40
+116. PAL Jr Islanders (USA #67) 90.30
+117. Oakland Jr Grizzlies 10U AA (USA #68) 90.30
+118. Milwaukee Jr Admirals (USA #69) 90.30
+119. West Dundee Leafs (CSDHL) 10U AA (USA #70) 90.30
 120. San Diego Jr Gulls 10U A (USA #71) 90.30
 121. Connecticut Jr Rangers (USA #72) 90.30
 122. Saginaw Jr Spirit 10U AA (USA #73) 90.20
@@ -213,12 +213,12 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 134. Allegheny Badgers (#1) 10U AA (USA #85) 89.50
 135. North Central Predators (Canada #50) 89.39
 136. Worcester Jr Railers (Elite) (USA #86) 89.30
-137. Sylvania North Stars (Red) 10U AA (USA #87) 89.19
-138. Midland Northstars 10U AA (USA #88) 89.10
-139. Anaheim Jr Ducks (#1) 10U A (USA #89) 89.00
-140. Peconic Wildcats (Major) 10U A (USA #90) 89.00
-141. Livonia Knights (Blue) 10U AA (USA #91) 88.90
-142. Utica Jr Comets (USA #92) 88.90
+137. Midland Northstars 10U AA (USA #87) 89.10
+138. Anaheim Jr Ducks (#1) 10U A (USA #88) 89.00
+139. Peconic Wildcats (Major) 10U A (USA #89) 89.00
+140. Livonia Knights (Blue) 10U AA (USA #90) 88.90
+141. Utica Jr Comets (USA #91) 88.90
+142. Sylvania North Stars (Red) 10U AA (USA #92) 88.90
 143. Buffalo Regals (Lines) (USA #93) 88.87
 144. Arizona Jr Sun Devils 10U AA (USA #94) 88.80
 145. Vernon Hills Ice Dogs (CSDHL) 10U AA (USA #95) 88.80
@@ -244,7 +244,7 @@ Sun 10:00 AM | #14 Ottawa Valley Silver Seven AA v Upper Ottawa Valley Aces | Be
 165. Team Maryland (USA #113) 88.20
 166. Columbus Cannons (Olsgard) 10U AA (USA #114) 88.10
 167. Florida Jr Everblades 10U AA (USA #115) 88.10
-168. Windy City Storm (USA #116) 88.08
+168. Windy City Storm (USA #116) 88.09
 169. Canton Bulldogs 10U A (USA #117) 88.00
 170. Marquette Junior Wildcats 10U AA (USA #118) 87.97
 171. Wonderland Wizards 10U AA (USA #119) 87.90
