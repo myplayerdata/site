@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Mon Nov 30, 11:36 PM CT
+Updated: Tue Dec 1, 12:29 AM CT
 
 == GAMES THIS WEEKEND ==
 Thu 2:15 PM | #20 Central Ontario Wolves v #15 Mississauga Rebels | Iroquois Park Sports Centre, Rink 1, Whitby
@@ -65,18 +65,6 @@ Sat 2:45 PM | #21 North Shore Whitecaps v #7 Toronto Marlboros | Iroquois Park S
 Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Planet (Sign-A-Field)
 
 == FINAL SCORES, LAST 4 DAYS ==
-2026-11-26 | Central Ontario Wolves 5, Mississauga Rebels 3
-2026-11-26 | Elgin Middlesex Canucks 2, North Shore Whitecaps 4
-2026-11-26 | York Simcoe Express 1, Vaughan Kings 3
-2026-11-26 | Little Caesars 6, Palmyra Black Knights 1
-2026-11-26 | Mississauga Senators 1, Hamilton Steel 6
-2026-11-26 | Chicago Mission 4, Whitby Wildcats 0
-2026-11-26 | Pittsburgh Vengeance 2, Toronto Marlboros 6
-2026-11-26 | Waterloo Wolves 3, Toronto Nationals 3
-2026-11-26 | Pittsburgh Penguins Elite 1, Halton Hurricanes 3
-2026-11-26 | Soo Jr Greyhounds 2, Windy City Storm 2
-2026-11-26 | Ottawa Jr 67's 5, Oakland Jr Grizzlies 7
-2026-11-26 | Toronto Jr Canadiens 2, Bishop Kearney Selects 2
 2026-11-27 | Pittsburgh Vengeance 3, Elgin Middlesex Canucks 2
 2026-11-27 | North Shore Whitecaps 3, Thunder Bay Kings 2
 2026-11-27 | Whitby Wildcats 0, Ottawa Valley Titans 5
@@ -134,7 +122,6 @@ Sun 3:15 PM | #24 Peterborough Jr Petes v #153 Quinte Red Devils | Healthy Plane
 2026-11-28 | Barrie Colts 5, Quinte Red Devils 2
 2026-11-28 | Oakville Rangers 5, Credit River Capitals 3
 2026-11-27 | Guelph Gryphons 6, Niagara North Stars 1
-2026-11-26 | Burlington Eagles 3, Niagara North Stars 1
 2026-11-28 | Huron-Perth Lakers 2, Kitchener Jr Rangers 2
 2026-11-27 | Toronto Titans 1, Toronto Red Wings 1
 2026-11-29 | Pittsburgh Penguins Elite 3, Toronto Jr Canadiens 4
