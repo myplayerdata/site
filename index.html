@@ -244,7 +244,8 @@ function profile(x){const kv=(l,v)=>'<div><span>'+l+'</span><b>'+v+'</b></div>';
    +x.log.slice().reverse().map(l=>'<tr><td>'+l[0]+'</td><td style="text-align:left">'+(l[1]==="a"?"at ":"vs ")+esc(l[2])+'</td><td style="text-align:right">'+(l[3]?l[3].toFixed(2):"-")+'</td><td>'+(l[10]?l[10].toFixed(2):"-")+'</td><td>'+l[4]+'</td><td>'+mmss(l[5])+'</td><td>'+l[6]+'</td><td>'+l[7]+'</td><td><b>'+(l[6]+l[7])+'</b></td><td>'+(l[8]||"-")+'</td><td>'+(l[9]>0?"+":"")+l[9]+'</td></tr>').join("")+'</tbody></table></div>';
   $("prof").showModal();$("prof").scrollTop=0}
 // Locked preview for a player found in search: identity, games on record, the unlock button, then the member tiles with values hidden.
-function spotAB(){try{var v=localStorage.getItem("mpd_ab");if(!v){v=Math.random()<0.5?"A":"B";localStorage.setItem("mpd_ab",v)}return v}catch(e){return "A"}}
+/* owner Dec 2 2026 4:34 PM: "just put it on everybody... I don't want to miss a sale because of it". The half-and-half test is over; every visitor sees the card. */
+function spotAB(){return "B"}
 function spotText(x){var sp=x[9];if(!sp||x[4]===1)return "";
   var M=["Jan.","Feb.","March","April","May","June","July","Aug.","Sept.","Oct.","Nov.","Dec."],d=sp[0].split("-"),when=M[+d[0]-1]+" "+(+d[1]),f=esc(x[0].split(" ")[0]),g=sp[2],a=sp[3],opp=esc(sp[1]),pp=sp[5]||0,t;
   var pl=function(n,w){return n+" "+w+(n===1?"":"s")};
