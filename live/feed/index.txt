@@ -1,5 +1,5 @@
 MY PLAYER DATA: live team ratings and weekend scores (plain text)
-Updated: Wed Dec 2, 2:37 PM CT
+Updated: Wed Dec 2, 3:10 PM CT
 Human page: https://myplayerdata.com/live/
 Times are US Central. Ranks are North American ranks; the rank in parentheses is the team's rank inside its own pool (USA or Canada).
 
@@ -10,3 +10,4 @@ https://myplayerdata.com/live/feed/2013.txt  (2013 birth year, 13U, 152 ranked t
 https://myplayerdata.com/live/feed/2014.txt  (2014 birth year, 12U, 261 ranked teams)
 https://myplayerdata.com/live/feed/2015.txt  (2015 birth year, 11U, 150 ranked teams)
 https://myplayerdata.com/live/feed/2016.txt  (2016 birth year, 10U, 209 ranked teams)
+https://myplayerdata.com/live/feed/2017.txt  (2017 birth year, , 204 ranked teams)
