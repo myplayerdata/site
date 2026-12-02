@@ -3,11 +3,11 @@ Updated: Wed Dec 2, 10:34 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:45 PM | #11 Buffalo Jr Sabres v #101 Buffalo Regals (Rainey) | Holiday Rinks
-Sat 10:30 AM | #152 Chatham-Kent Cyclones v #4 Huron-Perth Lakers | Blenheim (Blenheim)
+Sat 10:30 AM | #153 Chatham-Kent Cyclones v #4 Huron-Perth Lakers | Blenheim (Blenheim)
 Sat 2:30 PM | #25 Sun County Panthers v #39 Brantford 99ers | Essex (Libro)
 Sat 4:30 PM | #43 Windsor Jr Spitfires v #4 Huron-Perth Lakers | Central Park (North)
 Sat 5:15 PM | #67 Ottawa Myers Automotive v #21 Upper Canada Cyclones | Sportsplex (2)
-Sun 9:30 AM | #11 Buffalo Jr Sabres v #131 Rochester Saints | Bud Bakewell Ice Rink
+Sun 9:30 AM | #11 Buffalo Jr Sabres v #132 Rochester Saints | Bud Bakewell Ice Rink
 Sun 2:30 PM | #25 Sun County Panthers v #4 Huron-Perth Lakers | Essex (Shaheen)
 Sun 3:30 PM | #49 Ottawa Valley Titans v #19 Eastern Ontario Wild | Cavanagh Sensplex
 Sun 5:00 PM | #23 Ottawa Jr 67's v #67 Ottawa Myers Automotive | RSP (Canadian Tire)
@@ -88,9 +88,9 @@ Sat 4:00 PM | #121 Syracuse Nationals v #54 Buffalo Bisons 12U AA | Nichols Ice 
 68. New York City Hockey Club (USA #40) 93.23
 69. Chicago Phantoms (USA #41) 93.21
 70. Philadelphia Little Flyers (USA #42) 93.10
-71. Colorado Extreme (Black) 12U AA (USA #43) 93.08
-72. Niagara North Stars (Canada #29) 93.08
-73. Burlington Eagles (Canada #30) 93.08
+71. Burlington Eagles (Canada #29) 93.08
+72. Colorado Extreme (Black) 12U AA (USA #43) 93.08
+73. Niagara North Stars (Canada #30) 93.08
 74. Markham Majors (Canada #31) 93.03
 75. NY Dynamo (USA #44) 93.03
 76. Mississauga Senators (Canada #32) 92.98
@@ -139,140 +139,143 @@ Sat 4:00 PM | #121 Syracuse Nationals v #54 Buffalo Bisons 12U AA | Nichols Ice 
 119. Madison Capitols (USA #69) 91.63
 120. Belle Tire 12U AA (USA #70) 91.58
 121. Syracuse Nationals (USA #71) 91.58
-122. Hartland Huskies (Black) 12U AA (USA #72) 91.52
-123. Great Lakes HC 12U AA (USA #73) 91.50
-124. Houston Jr Aeros 12U AA (USA #74) 91.44
-125. Danbury Jr Hat Tricks (USA #75) 91.35
-126. Markham Waxers (Canada #51) 91.30
-127. USA Eagles 12U AA (USA #76) 91.29
-128. Tampa Bay Jr Lightning (USA #77) 91.20
-129. Red Bank Generals (USA #78) 91.16
-130. Phoenix Jr Coyotes (USA #79) 91.12
-131. Rochester Saints (USA #80) 91.08
-132. North Central Predators (Canada #52) 91.06
-133. North York Rangers (Canada #53) 91.02
-134. Assabet Valley Patriots (Elite) (USA #81) 91.00
-135. Middlesex Islanders West (T1-Platinum) (USA #82) 90.98
-136. Greater Springfield Aces (USA #83) 90.94
-137. Southeast Blades (USA #84) 90.86
-138. Thunder Bay Kings (Canada #54) 90.74
-139. Amherst Knights (USA #85) 90.62
-140. Soo Jr Greyhounds (Canada #55) 90.61
-141. Philadelphia Revolution (USA #86) 90.56
-142. East Coast Wizards (Elite) (USA #87) 90.46
-143. North Toronto U13 AA (Canada #56) 90.45
-144. Utica Jr Comets (USA #88) 90.42
-145. Team Illinois (USA #89) 90.39
-146. South Shore Kings (T1-Platinum) (USA #90) 90.28
-147. Mercer Chiefs (USA #91) 90.27
-148. Nicolas Gatineau Polyvalente M13 D1 (Canada #57) 90.27
-149. Valley Jr Warriors (Elite) (USA #92) 90.25
-150. Fort Frances Canadians (Canada #58) 90.22
-151. Palm Beach Hawks 12U AA (USA #93) 90.11
-152. Chatham-Kent Cyclones (Canada #59) 90.10
-153. Long Island Gulls (USA #94) 90.00
-154. Wilmette Jr Trevians (CSDHL) 12U AA (USA #95) 89.97
-155. New Jersey Rockets (USA #96) 89.93
-156. Detroit Bulldogs 12U AA (USA #97) 89.92
-157. North Bay Trappers (Canada #60) 89.91
-158. Gulf Coast Flames 12U AA (USA #98) 89.90
-159. Pittsburgh Vengeance (USA #99) 89.89
-160. Casco Bay Mariners (USA #100) 89.76
-161. Crimson HC (White) (USA #101) 89.76
-162. Music City Marauders (French) 12U AA (USA #102) 89.69
-163. Boston Jr Terriers (T1-Platinum-Red) (USA #103) 89.67
-164. Sylvania North Stars (USA #104) 89.61
-165. Allegheny Badgers (#1) 12U AA (USA #105) 89.60
-166. West Haven Blue Devil Rangers 12U AA (USA #106) 89.51
-167. Compuware 12U AA (USA #107) 89.35
-168. New England Stars (Conley) (USA #108) 89.35
-169. Nassau County Lions 12U AA (USA #109) 89.33
-170. AY NorthStars (T1-Platinum) (USA #110) 89.31
-171. Oakland Jr Grizzlies 12U AA (USA #111) 89.30
-172. Jersey Hitmen (USA #112) 89.25
-173. Dallas Penguins 12U AA (USA #113) 89.24
-174. Wheatland Warriors (Canada #61) 89.16
-175. Rochester Jr Americans (USA #114) 89.15
-176. Arizona Bobcats 12U AA (USA #115) 89.11
-177. Carolina Junior Canes (USA #116) 89.07
-178. St Louis Knights 12U AA (USA #117) 89.04
-179. Washington Little Capitals (USA #118) 89.03
-180. Bay State Breakers (T1-Platinum) (USA #119) 88.98
-181. Minuteman Flames (T1-Platinum) (USA #120) 88.89
-182. Team Philadelphia 12U AA (USA #121) 88.83
-183. Mass Bay Chiefs (Indep) (USA #122) 88.81
-184. West Dundee Leafs (CSDHL) 12U AA (USA #123) 88.78
-185. St Louis Sting 12U AA (USA #124) 88.77
-186. Top Gun (T1-Platinum) (USA #125) 88.74
-187. McKinney North Stars 12U AA (USA #126) 88.73
-188. Queen City Royals (USA #127) 88.62
-189. Burlington Eagles U13 AA (Canada #62) 88.60
-190. Connecticut Jr Rangers (Elite) (USA #128) 88.56
-191. Philadelphia Genesis Hockey Club (McGinty) 12U AA (USA #129) 88.47
-192. Bay County Blizzard 12U AA (USA #130) 88.45
-193. Nashville Jr Predators (USA #131) 88.39
-194. West Seneca Wings (TB) 12U AA (USA #132) 88.35
-195. Buffalo Regals (Catanzaro) 12U AA (USA #133) 88.34
-196. Tri-State Spartans (USA #134) 88.24
-197. New England Bulldogs (USA #135) 88.23
-198. Cranford Hockey Club 12U AA (USA #136) 88.05
-199. Adirondack Thunder 12U AA (USA #137) 87.95
-200. Troy Albany Titans (USA #138) 87.91
-201. Boston Advantage (Select #1) (USA #139) 87.90
-202. California Heat 12U AA (USA #140) 87.88
-203. Darien Youth 12U AA (USA #141) 87.83
-204. Las Vegas Storm 12U AA (USA #142) 87.83
-205. Cleveland Barons 12U AA (USA #143) 87.81
-206. Northern CT Nor'Easter (USA #144) 87.81
-207. Chicago Blues (CSDHL) 12U AA (USA #145) 87.79
-208. New Hampshire Avalanche (USA #146) 87.79
-209. Vermont Flames (Elite) (USA #147) 87.77
-210. Long Island Rebels (Major) 12U AA (USA #148) 87.71
-211. Kent Cobras U13 A (Canada #63) 87.68
-212. Providence Capitals North (Batista) (USA #149) 87.64
-213. New York City Cyclones 12U AA (USA #150) 87.60
-214. Assabet Valley Patriots (Select) (USA #151) 87.58
-215. Columbus Blue Jackets 12U AA (USA #152) 87.53
-216. Buffalo Regals (Montalbo) (USA #153) 87.51
-217. Boston Jr Eagles (T1) (USA #154) 87.49
-218. New York Saints (USA #155) 87.48
-219. Pittsburgh (PHA) Icemen 12U AA (USA #156) 87.41
-220. Chicago Hawks (CSDHL) 12U AA (USA #157) 87.38
-221. Toledo Cherokee 12U AA (USA #158) 87.28
-222. Vegas Jr Golden Knights 12U AA (USA #159) 87.28
-223. South Shore Dynamos (USA #160) 87.24
-224. Northwest Chargers 12U AA (USA #161) 87.23
-225. Valley Forge Minutemen (USA #162) 87.17
-226. California Wave 12U AA (USA #163) 87.14
-227. Boston Junior Rangers (USA #164) 87.10
-228. Hamilton Steel U13 AA (Canada #64) 87.10
-229. Clarence Mustangs (TB) 12U AA (USA #165) 87.01
-230. Nicolas Gatineau Polyvalente (Releve) M13 D1 (Canada #65) 87.00
-231. Montgomery Ice Devils 12U AA (USA #166) 86.90
-232. Stoney Creek Warriors U13 AA (Canada #66) 86.79
-233. Boston Jr Terriers (Nones) (USA #167) 86.76
-234. Greater Boston Jr Bruins (USA #168) 86.65
-235. Yale Bulldogs (USA #169) 86.65
-236. Boston Americans (USA #170) 86.60
-237. Middlesex Icemen (USA #171) 86.55
-238. Boston Jr Terriers (Barravecchio) (USA #172) 86.48
-239. Walpole Express (Elite) (USA #173) 86.41
-240. Philadelphia Flyers Elite (USA #174) 86.23
-241. Vermont Jr Catamounts (Select) (USA #175) 86.22
-242. Long Island Arrows (USA #176) 86.00
-243. Hartford Jr Wolfpack (USA #177) 85.98
-244. Northern Cyclones Academy (T1-Upper) (USA #178) 85.94
-245. Boston Ice Dogs (USA #179) 85.74
-246. 95 Giants (Elite) (USA #180) 85.52
-247. Westchester Express (USA #181) 85.43
-248. Forest Hill Force U13 A (Canada #67) 85.34
-249. Lovell Winter Club (Select #1) (USA #182) 85.33
-250. Middlesex Islanders East (Brooks) (USA #183) 85.15
-251. New England Knights (Elite) (USA #184) 85.14
-252. Walpole Express (Select) (USA #185) 85.12
-253. Talbot Trail Blazers U13 A (Canada #68) 85.07
-254. Minuteman Flames (Graham) (USA #186) 84.38
-255. Bay State Breakers (T1-Upper) (USA #187) 84.35
-256. Ohio Prospects (USA #188) 84.35
-257. Springfield Jr Thunderbirds (Select) (USA #189) 84.05
-258. Scarborough Ice Raiders U13 AA (Canada #69) 82.80
+122. New Richmond Tigers 12U 1A (USA #72) 91.53
+123. Hartland Huskies (Black) 12U AA (USA #73) 91.52
+124. Great Lakes HC 12U AA (USA #74) 91.50
+125. Houston Jr Aeros 12U AA (USA #75) 91.44
+126. Danbury Jr Hat Tricks (USA #76) 91.35
+127. Markham Waxers (Canada #51) 91.30
+128. USA Eagles 12U AA (USA #77) 91.29
+129. Tampa Bay Jr Lightning (USA #78) 91.20
+130. Red Bank Generals (USA #79) 91.16
+131. Phoenix Jr Coyotes (USA #80) 91.12
+132. Rochester Saints (USA #81) 91.08
+133. North Central Predators (Canada #52) 91.06
+134. North York Rangers (Canada #53) 91.02
+135. Assabet Valley Patriots (Elite) (USA #82) 91.00
+136. Middlesex Islanders West (T1-Platinum) (USA #83) 90.98
+137. Greater Springfield Aces (USA #84) 90.94
+138. Southeast Blades (USA #85) 90.86
+139. Thunder Bay Kings (Canada #54) 90.74
+140. Amherst Knights (USA #86) 90.62
+141. Soo Jr Greyhounds (Canada #55) 90.61
+142. Philadelphia Revolution (USA #87) 90.56
+143. East Coast Wizards (Elite) (USA #88) 90.46
+144. North Toronto U13 AA (Canada #56) 90.45
+145. Utica Jr Comets (USA #89) 90.42
+146. Team Illinois (USA #90) 90.39
+147. South Shore Kings (T1-Platinum) (USA #91) 90.28
+148. Mercer Chiefs (USA #92) 90.27
+149. Nicolas Gatineau Polyvalente M13 D1 (Canada #57) 90.27
+150. Valley Jr Warriors (Elite) (USA #93) 90.25
+151. Fort Frances Canadians (Canada #58) 90.22
+152. Palm Beach Hawks 12U AA (USA #94) 90.11
+153. Chatham-Kent Cyclones (Canada #59) 90.10
+154. Long Island Gulls (USA #95) 90.00
+155. Wilmette Jr Trevians (CSDHL) 12U AA (USA #96) 89.97
+156. New Jersey Rockets (USA #97) 89.93
+157. Detroit Bulldogs 12U AA (USA #98) 89.92
+158. North Bay Trappers (Canada #60) 89.91
+159. Gulf Coast Flames 12U AA (USA #99) 89.90
+160. Pittsburgh Vengeance (USA #100) 89.89
+161. Eau Claire Mustangs 12U 1A (USA #101) 89.81
+162. Casco Bay Mariners (USA #102) 89.76
+163. Crimson HC (White) (USA #103) 89.76
+164. Music City Marauders (French) 12U AA (USA #104) 89.69
+165. Boston Jr Terriers (T1-Platinum-Red) (USA #105) 89.67
+166. Sylvania North Stars (USA #106) 89.61
+167. Allegheny Badgers (#1) 12U AA (USA #107) 89.60
+168. West Haven Blue Devil Rangers 12U AA (USA #108) 89.51
+169. Compuware 12U AA (USA #109) 89.35
+170. New England Stars (Conley) (USA #110) 89.35
+171. Nassau County Lions 12U AA (USA #111) 89.33
+172. AY NorthStars (T1-Platinum) (USA #112) 89.31
+173. Oakland Jr Grizzlies 12U AA (USA #113) 89.30
+174. Jersey Hitmen (USA #114) 89.25
+175. Dallas Penguins 12U AA (USA #115) 89.24
+176. Wheatland Warriors (Canada #61) 89.16
+177. Rochester Jr Americans (USA #116) 89.15
+178. Arizona Bobcats 12U AA (USA #117) 89.11
+179. Carolina Junior Canes (USA #118) 89.07
+180. St Louis Knights 12U AA (USA #119) 89.04
+181. Washington Little Capitals (USA #120) 89.03
+182. Bay State Breakers (T1-Platinum) (USA #121) 88.98
+183. Minuteman Flames (T1-Platinum) (USA #122) 88.89
+184. Team Philadelphia 12U AA (USA #123) 88.83
+185. Mass Bay Chiefs (Indep) (USA #124) 88.81
+186. West Dundee Leafs (CSDHL) 12U AA (USA #125) 88.78
+187. St Louis Sting 12U AA (USA #126) 88.77
+188. Top Gun (T1-Platinum) (USA #127) 88.74
+189. McKinney North Stars 12U AA (USA #128) 88.73
+190. Queen City Royals (USA #129) 88.62
+191. Burlington Eagles U13 AA (Canada #62) 88.60
+192. Connecticut Jr Rangers (Elite) (USA #130) 88.56
+193. Philadelphia Genesis Hockey Club (McGinty) 12U AA (USA #131) 88.47
+194. Bay County Blizzard 12U AA (USA #132) 88.45
+195. Nashville Jr Predators (USA #133) 88.39
+196. West Seneca Wings (TB) 12U AA (USA #134) 88.35
+197. Buffalo Regals (Catanzaro) 12U AA (USA #135) 88.34
+198. Tri-State Spartans (USA #136) 88.24
+199. New England Bulldogs (USA #137) 88.23
+200. Cranford Hockey Club 12U AA (USA #138) 88.05
+201. Adirondack Thunder 12U AA (USA #139) 87.95
+202. Troy Albany Titans (USA #140) 87.91
+203. Boston Advantage (Select #1) (USA #141) 87.90
+204. California Heat 12U AA (USA #142) 87.88
+205. Darien Youth 12U AA (USA #143) 87.83
+206. Las Vegas Storm 12U AA (USA #144) 87.83
+207. Cleveland Barons 12U AA (USA #145) 87.81
+208. Northern CT Nor'Easter (USA #146) 87.81
+209. Chicago Blues (CSDHL) 12U AA (USA #147) 87.79
+210. New Hampshire Avalanche (USA #148) 87.79
+211. Vermont Flames (Elite) (USA #149) 87.77
+212. Long Island Rebels (Major) 12U AA (USA #150) 87.71
+213. Kent Cobras U13 A (Canada #63) 87.68
+214. Providence Capitals North (Batista) (USA #151) 87.64
+215. New York City Cyclones 12U AA (USA #152) 87.60
+216. Assabet Valley Patriots (Select) (USA #153) 87.58
+217. Columbus Blue Jackets 12U AA (USA #154) 87.53
+218. Buffalo Regals (Montalbo) (USA #155) 87.51
+219. Boston Jr Eagles (T1) (USA #156) 87.49
+220. New York Saints (USA #157) 87.48
+221. Hudson Raiders 12U 1A (USA #158) 87.42
+222. Pittsburgh (PHA) Icemen 12U AA (USA #159) 87.41
+223. Chicago Hawks (CSDHL) 12U AA (USA #160) 87.38
+224. Toledo Cherokee 12U AA (USA #161) 87.28
+225. Vegas Jr Golden Knights 12U AA (USA #162) 87.28
+226. South Shore Dynamos (USA #163) 87.24
+227. Northwest Chargers 12U AA (USA #164) 87.23
+228. Valley Forge Minutemen (USA #165) 87.17
+229. California Wave 12U AA (USA #166) 87.14
+230. Boston Junior Rangers (USA #167) 87.10
+231. Hamilton Steel U13 AA (Canada #64) 87.10
+232. Clarence Mustangs (TB) 12U AA (USA #168) 87.01
+233. Nicolas Gatineau Polyvalente (Releve) M13 D1 (Canada #65) 87.00
+234. Montgomery Ice Devils 12U AA (USA #169) 86.90
+235. Stoney Creek Warriors U13 AA (Canada #66) 86.79
+236. Boston Jr Terriers (Nones) (USA #170) 86.76
+237. Greater Boston Jr Bruins (USA #171) 86.65
+238. Yale Bulldogs (USA #172) 86.65
+239. Boston Americans (USA #173) 86.60
+240. Middlesex Icemen (USA #174) 86.55
+241. Boston Jr Terriers (Barravecchio) (USA #175) 86.48
+242. Walpole Express (Elite) (USA #176) 86.41
+243. Philadelphia Flyers Elite (USA #177) 86.23
+244. Vermont Jr Catamounts (Select) (USA #178) 86.22
+245. Long Island Arrows (USA #179) 86.00
+246. Hartford Jr Wolfpack (USA #180) 85.98
+247. Northern Cyclones Academy (T1-Upper) (USA #181) 85.94
+248. Boston Ice Dogs (USA #182) 85.74
+249. 95 Giants (Elite) (USA #183) 85.52
+250. Westchester Express (USA #184) 85.43
+251. Forest Hill Force U13 A (Canada #67) 85.34
+252. Lovell Winter Club (Select #1) (USA #185) 85.33
+253. Middlesex Islanders East (Brooks) (USA #186) 85.15
+254. New England Knights (Elite) (USA #187) 85.14
+255. Walpole Express (Select) (USA #188) 85.12
+256. Talbot Trail Blazers U13 A (Canada #68) 85.07
+257. Minuteman Flames (Graham) (USA #189) 84.38
+258. Bay State Breakers (T1-Upper) (USA #190) 84.35
+259. Ohio Prospects (USA #191) 84.35
+260. Springfield Jr Thunderbirds (Select) (USA #192) 84.05
+261. Scarborough Ice Raiders U13 AA (Canada #69) 82.80
