@@ -249,7 +249,7 @@ $("b-account").onclick=async()=>{$("b-account").disabled=true;try{location.href=
 function alertMsg(t){const m=$("app-msg");if(m&&appOpen){m.hidden=false;m.style.zIndex=9;m.style.background="rgba(243,246,248,.92)";m.textContent=t;setTimeout(()=>{m.hidden=true;m.style.zIndex="";m.style.background=""},3500)}}
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.m){rmode=b.dataset.m;const f=$("fr-ratings");if(f.src)mpdNavGo(f,rmode)}go(b.dataset.tab)});
 $("b-claim").onclick=async()=>{$("b-claim").disabled=true;try{await claim()}catch(e){}$("b-claim").disabled=false;check()};
-$("signout").onclick=async()=>{setTok(null);await sb.auth.signOut();check()};
+$("signout").onclick=async()=>{setTok(null);await sb.auth.signOut({scope:"local"});check()}; /* Dec 1 2026: was signOut() with no scope, which signs the account out on EVERY device; the button now signs out this device only */
 sb.auth.onAuthStateChange((ev)=>{if(ev==="SIGNED_IN"&&location.hash.includes("access_token")){setTok(null)}if(ev==="SIGNED_IN"||ev==="SIGNED_OUT")setTimeout(check,0)});
 check();
 timer=setInterval(()=>{if(access&&access.signed_in&&document.visibilityState==="visible"){check();if(appOpen)logEv("beat",tab)}},60000);
