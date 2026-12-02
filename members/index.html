@@ -216,6 +216,8 @@ $("f-signin").addEventListener("submit",async e=>{e.preventDefault();const email
   newDev=false;
   if(pw){gating=true;try{const r=await sb.auth.signInWithPassword({email,password:pw});
       if(!r.error){if(known(email)){gating=false;$("b-send").disabled=false;setTok(null);check();return}
+        /* owner Dec 1 2026 9:14 PM: "I thought I could just use my email, my password from now on because I'm the admin". An admin's right password signs in on ANY device, no emailed code. How an admin is told apart with no new server code: member_access() answers session_ok=true for an admin whatever token it is given, and false for anyone else given a token that was never issued. Members keep the one-code-per-new-device rule of Nov 28. */
+        try{const a=await sb.rpc("member_access",{p_token:(crypto.randomUUID?crypto.randomUUID():"00000000-0000-4000-8000-000000000000")});if(a&&a.data&&a.data.signed_in&&a.data.session_ok){markKnown(email);gating=false;$("b-send").disabled=false;setTok(null);check();return}}catch(e){}
         try{await sb.auth.signOut({scope:"local"})}catch(e){}newDev=true}
       else if(PW_SIGNUP){const u=await sb.auth.signUp({email,password:pw});if(!u.error&&u.data&&u.data.session){markKnown(email);gating=false;$("b-send").disabled=false;try{if(WANT){mpdLog("join_email",WANT);mpdLog("join_code_ok",WANT)}}catch(e){}setTok(null);check();return}}}catch(e){}
     gating=false;if(!newDev)pendingPw=pw}
