@@ -51,11 +51,13 @@ html:has(body.app),body.app{overflow:hidden;overscroll-behavior:none}body.app{po
 
 <div class="card" id="v-signin" hidden>
 <h1 id="si-h">Member sign-in</h1>
-<p class="muted" id="si-p">Sign in with your email and password. No password yet, or forgot it? Leave it empty and we email you a code. New here? The same form creates your account.</p>
+<p class="muted" id="si-p">Sign in with your email and password. No password yet, or forgot it? Leave it empty and we email you a code.</p>
 <form id="f-signin"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
 <label for="pw" style="margin-top:12px">Password <span style="font-weight:400">(6 or more characters)</span></label><input id="pw" type="password" autocomplete="current-password" placeholder="Your password, or choose one">
 <div class="row"><button class="btn" id="b-send">Continue</button><a class="btn alt" href="/?home=1#preview">See what's inside first</a></div>
 <div class="err" id="e-signin" hidden></div></form>
+<!-- owner Dec 2 2026 8:39 PM yes: 12 of the day's 18 accounts were made through this sign-in form by people who were not members (6 never paid); the Join path converted 5 of 6. Non-members are pointed to it. No price here (owner's 9:38 AM rule). -->
+<p id="si-new" style="margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:16px"><b>Not a member yet?</b> <a id="si-new-a" href="/members/?plan=monthly" style="font-weight:800">Join here &rsaquo;</a></p>
 </div>
 
 <div class="card" id="v-name" hidden>
@@ -113,7 +115,7 @@ let access=null,timer=null,paidTries=0,wantUsed=false,pendingPw="",gating=false,
 let WANT=new URLSearchParams(location.search).get("plan");try{if(WANT==="monthly"||WANT==="season")sessionStorage.setItem("mpd_plan",WANT);else WANT=sessionStorage.getItem("mpd_plan")}catch(e){}
 if(WANT!=="monthly"&&WANT!=="season")WANT=null;
 // arriving from a Join button: say what happens next, in two steps, so the screen does not read as a members-only door
-function joinCopy(){try{if(!WANT)return;const m=WANT==="monthly";$("si-h").textContent=m?"Join for $19":"Get the season pass";$("si-p").innerHTML="<b>Step 1 of 2.</b> Enter your email and choose a password, then you go straight to secure checkout."+(m?" $19 for your first month, then $39 a month. Cancel any time.":" $349, one payment, the full 2026-27 season.")+" Already a member? The same box signs you in.";$("b-send").textContent="Continue";$("sent-h").textContent="Step 2 of 2: enter your code";$("sent-w").textContent="confirmation"}catch(e){}}const PAID=new URLSearchParams(location.search).get("paid")==="1";if(PAID)try{history.replaceState(null,"",location.pathname+location.hash)}catch(e){}
+function joinCopy(){try{var _n=document.getElementById("si-new");if(_n)_n.hidden=!!WANT;if(!WANT)return;const m=WANT==="monthly";$("si-h").textContent=m?"Join for $19":"Get the season pass";$("si-p").innerHTML="<b>Step 1 of 2.</b> Enter your email and choose a password, then you go straight to secure checkout."+(m?" $19 for your first month, then $39 a month. Cancel any time.":" $349, one payment, the full 2026-27 season.")+" Already a member? The same box signs you in.";$("b-send").textContent="Continue";$("sent-h").textContent="Step 2 of 2: enter your code";$("sent-w").textContent="confirmation"}catch(e){}}const PAID=new URLSearchParams(location.search).get("paid")==="1";if(PAID)try{history.replaceState(null,"",location.pathname+location.hash)}catch(e){}
 // ---- member app: the ratings site and the full player database, each in its own frame ----
 const RSITE=location.origin+"/members/ratings/";
 // ---- usage log: what members open and how long they stay (shown only on the private admin page) ----
@@ -233,6 +235,7 @@ $("f-code").addEventListener("submit",async e=>{e.preventDefault();const token=$
   if(error){$("e-code").hidden=false;$("e-code").textContent="That code didn't work. Check it, or request a new email.";return}
   if(pendingPw){try{await sb.auth.updateUser({password:pendingPw})}catch(e){}pendingPw=""}
   try{if(WANT)mpdLog("join_code_ok",WANT)}catch(e){}setTok(null);check()});
+try{document.getElementById("si-new-a").addEventListener("click",function(){try{mpdLog("signin_to_join","")}catch(e){}})}catch(e){}
 $("b-again").onclick=()=>{show("signin");setTimeout(()=>{try{$("email").focus();$("email").select()}catch(e){}},50)};$("a-change").onclick=e=>{e.preventDefault();$("b-again").onclick()};
 $("f-name").addEventListener("submit",async e=>{e.preventDefault();const cl=x=>x.trim().replace(/\s+/g," ").slice(0,40);const f=cl($("firstname").value),l=cl($("lastname").value);
   if(!f||l.length<2){$("e-name").hidden=false;$("e-name").textContent="Please enter both your first and last name.";return}
