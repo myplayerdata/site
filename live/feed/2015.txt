@@ -1,71 +1,13 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Thu Dec 3, 4:25 PM CT
+Updated: Thu Dec 3, 4:34 PM CT
 
 == GAMES THIS WEEKEND ==
-Thu 12:30 PM | #87 Sudbury Wolves v #9 Toronto Marlboros | Iroquois Park Sports Centre, Rink 6, Whitby
-Thu 1:00 PM | #1 Toronto Jr Canadiens v #70 York Simcoe Express | Iroquois Park Sports Centre, Rink 5, Whitby
-Thu 1:30 PM | #58 Quinte Red Devils v #40 Toronto Nationals | Iroquois Park Sports Centre, Rink 2, Whitby
-Thu 1:30 PM | #22 Kitchener Jr Rangers v #45 Niagara North Stars | Iroquois Park Sports Centre, Rink 4, Whitby
-Thu 1:45 PM | #19 Cleveland Barons v #17 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
-Thu 3:30 PM | #25 London Jr Knights v #50 Oakville Rangers | McKinney Centre, Rink 1, Whitby
-Thu 3:35 PM | #3 Don Mills Flyers v #62 Middlesex Islanders East (Elite) | Iroquois Park Sports Centre, Rink 5, Whitby
-Thu 4:05 PM | #37 Buffalo Jr Sabres v #2 Little Caesars | Iroquois Park Sports Centre, Rink 2, Whitby
-Thu 4:30 PM | #8 Boston Jr Eagles (Elite) v #36 Oakland Jr Grizzlies | Iroquois Park Sports Centre, Rink 4, Whitby
-Thu 5:15 PM | #13 Chicago Mission v #5 Worcester Shamrocks | McKinney Centre, Rink 2, Whitby
-Fri 7:00 AM | #16 Providence Capitals (Elite) v #58 Quinte Red Devils | Fieldgate Sports Complex, Rink 2
-Fri 7:15 AM | #81 Ottawa Jr 67's v #17 Whitby Wildcats | Iroquois Park Sports Centre, Rink 2, Whitby
-Fri 8:35 AM | #14 South Shore Kings (Elite) v #1 Toronto Jr Canadiens | Fieldgate Sports Complex, Rink 1
-Fri 9:30 AM | #11 Top Gun (Elite) v #21 Chicago Fury | Thornhill Community Centre (West), Markham
-Fri 9:50 AM | #13 Chicago Mission v #40 Toronto Nationals | McKinney Centre, Rink 1, Whitby
-Fri 9:50 AM | #3 Don Mills Flyers v #20 Elgin Middlesex Canucks | Fieldgate Sports Complex, Rink 1
-Fri 10:05 AM | #37 Buffalo Jr Sabres v #69 Upper Canada Cyclones | Iroquois Park Sports Centre, Rink 5, Whitby
-Fri 10:05 AM | #2 Little Caesars v #45 Niagara North Stars | McKinney Centre, Rink 2, Whitby
-Fri 12:00 PM | #18 Florida Surf v #9 Toronto Marlboros | Iroquois Park Sports Centre, Rink 2, Whitby
-Fri 12:20 PM | #19 Cleveland Barons v #4 Pittsburgh Penguins Elite (Mueller) | Canlan Ice Sports, Rink 1, Oshawa
-Fri 12:20 PM | #36 Oakland Jr Grizzlies v #87 Sudbury Wolves | McKinney Centre, Rink 1, Whitby
-Fri 12:40 PM | #16 Providence Capitals (Elite) v #5 Worcester Shamrocks | Iroquois Park Sports Centre, Rink 5, Whitby
-Fri 1:35 PM | #14 South Shore Kings (Elite) v #70 York Simcoe Express | Canlan Ice Sports, Rink 1, Oshawa
-Fri 1:35 PM | #25 London Jr Knights v #1 Toronto Jr Canadiens | McKinney Centre, Rink 1, Whitby
-Fri 1:35 PM | #6 Mid-Fairfield Hockey Club (Elite) v #81 Ottawa Jr 67's | Iroquois Park Sports Centre, Rink 3, Whitby
-Fri 3:10 PM | #11 Top Gun (Elite) v #62 Middlesex Islanders East (Elite) | McKinney Centre, Rink 2, Whitby
-Fri 3:30 PM | #13 Chicago Mission v #58 Quinte Red Devils | Iroquois Park Sports Centre, Rink 4, Whitby
-Fri 4:10 PM | #8 Boston Jr Eagles (Elite) v #9 Toronto Marlboros | McKinney Centre, Rink 1, Whitby
-Fri 4:45 PM | #21 Chicago Fury v #20 Elgin Middlesex Canucks | Iroquois Park Sports Centre, Rink 4, Whitby
-Fri 4:50 PM | #22 Kitchener Jr Rangers v #69 Upper Canada Cyclones | Iroquois Park Sports Centre, Rink 6, Whitby
-Fri 5:25 PM | #40 Toronto Nationals v #5 Worcester Shamrocks | Iroquois Park Sports Centre, Rink 5, Whitby
-Fri 6:30 PM | #6 Mid-Fairfield Hockey Club (Elite) v #4 Pittsburgh Penguins Elite (Mueller) | Fieldgate Sports Complex, Rink 2
-Fri 6:40 PM | #18 Florida Surf v #87 Sudbury Wolves | McKinney Centre, Rink 1, Whitby
-Fri 6:55 PM | #50 Oakville Rangers v #70 York Simcoe Express | McKinney Centre, Rink 2, Whitby
-Sat 7:15 AM | #6 Mid-Fairfield Hockey Club (Elite) v #17 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
-Sat 8:15 AM | #21 Chicago Fury v #3 Don Mills Flyers | Fieldgate Sports Complex, Rink 2
-Sat 8:15 AM | #45 Niagara North Stars v #69 Upper Canada Cyclones | McKinney Centre, Rink 1, Whitby
-Sat 8:30 AM | #2 Little Caesars v #22 Kitchener Jr Rangers | Canlan Ice Sports, Rink 1, Oshawa
-Sat 9:00 AM | #18 Florida Surf v #36 Oakland Jr Grizzlies | Iroquois Park Sports Centre, Rink 4, Whitby
-Sat 9:30 AM | #50 Oakville Rangers v #1 Toronto Jr Canadiens | McKinney Centre, Rink 1, Whitby
-Sat 9:45 AM | #13 Chicago Mission v #16 Providence Capitals (Elite) | Canlan Ice Sports, Rink 1, Oshawa
-Sat 9:55 AM | #11 Top Gun (Elite) v #20 Elgin Middlesex Canucks | Fieldgate Sports Complex, Rink 1
-Sat 10:45 AM | #8 Boston Jr Eagles (Elite) v #87 Sudbury Wolves | McKinney Centre, Rink 1, Whitby
-Sat 10:50 AM | #14 South Shore Kings (Elite) v #25 London Jr Knights | Iroquois Park Sports Centre, Rink 5, Whitby
-Sat 11:00 AM | #26 Grey Bruce Highlanders v #56 Southern Tier Admirals | Chesley (Chesley)
-Sat 11:15 AM | #19 Cleveland Barons v #81 Ottawa Jr 67's | McKinney Centre, Rink 2, Whitby
-Sat 11:15 AM | #98 Credit River Capitals v #32 Guelph Gryphons | Susan Fennell (2)
-Sat 11:20 AM | #58 Quinte Red Devils v #5 Worcester Shamrocks | Iroquois Park Sports Centre, Rink 3, Whitby
-Sat 11:35 AM | #4 Pittsburgh Penguins Elite (Mueller) v #17 Whitby Wildcats | Iroquois Park Sports Centre, Rink 6, Whitby
-Sat 1:20 PM | #21 Chicago Fury v #62 Middlesex Islanders East (Elite) | McKinney Centre, Rink 1, Whitby
-Sat 1:30 PM | #37 Buffalo Jr Sabres v #45 Niagara North Stars | Canlan Ice Sports, Rink 1, Oshawa
-Sat 1:45 PM | #2 Little Caesars v #69 Upper Canada Cyclones | Fieldgate Sports Complex, Rink 1
-Sat 2:00 PM | #26 Grey Bruce Highlanders v #56 Southern Tier Admirals | Chesley (Chesley)
-Sat 3:00 PM | #36 Oakland Jr Grizzlies v #9 Toronto Marlboros | Fieldgate Sports Complex, Rink 1
-Sat 4:00 PM | #16 Providence Capitals (Elite) v #40 Toronto Nationals | Fieldgate Sports Complex, Rink 2
-Sat 4:15 PM | #19 Cleveland Barons v #6 Mid-Fairfield Hockey Club (Elite) | Fieldgate Sports Complex, Rink 1
-Sat 4:20 PM | #14 South Shore Kings (Elite) v #50 Oakville Rangers | Iroquois Park Sports Centre, Rink 4, Whitby
-Sat 4:30 PM | #25 London Jr Knights v #70 York Simcoe Express | Iroquois Park Sports Centre, Rink 1, Whitby
-Sat 4:30 PM | #11 Top Gun (Elite) v #3 Don Mills Flyers | Iroquois Park Sports Centre, Rink 6, Whitby
-Sat 5:30 PM | #8 Boston Jr Eagles (Elite) v #18 Florida Surf | Iroquois Park Sports Centre, Rink 2, Whitby
-Sat 5:35 PM | #81 Ottawa Jr 67's v #4 Pittsburgh Penguins Elite (Mueller) | McKinney Centre, Rink 2, Whitby
-Sat 5:45 PM | #20 Elgin Middlesex Canucks v #62 Middlesex Islanders East (Elite) | Iroquois Park Sports Centre, Rink 6, Whitby
-Sat 5:45 PM | #37 Buffalo Jr Sabres v #22 Kitchener Jr Rangers | Iroquois Park Sports Centre, Rink 1, Whitby
-Sun 4:00 PM | #32 Guelph Gryphons v #26 Grey Bruce Highlanders | WERC (1) / West End Recreation Centre (1)
+Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
+Sat 1:20 PM | #16 Providence Capitals (Elite) v #23 Bay State Breakers (Elite) | 
+Sat 3:00 PM | #22 Kitchener Jr Rangers v #25 London Jr Knights | 
+Sat 5:30 PM | #13 Chicago Mission v #30 Chicago Reapers | 
+Sun 10:45 AM | #16 Providence Capitals (Elite) v #11 Top Gun (Elite) | 
+Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks | 
 
 == FINAL SCORES, LAST 4 DAYS ==
 
