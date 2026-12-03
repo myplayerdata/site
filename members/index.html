@@ -255,7 +255,7 @@ $("b-claim").onclick=async()=>{$("b-claim").disabled=true;try{await claim()}catc
 $("signout").onclick=async()=>{setTok(null);await sb.auth.signOut({scope:"local"});check()}; /* Dec 1 2026: was signOut() with no scope, which signs the account out on EVERY device; the button now signs out this device only */
 sb.auth.onAuthStateChange((ev)=>{if(ev==="SIGNED_IN"&&location.hash.includes("access_token")){setTok(null)}if(ev==="SIGNED_IN"||ev==="SIGNED_OUT")setTimeout(check,0)});
 check();
-timer=setInterval(()=>{if(access&&access.signed_in&&document.visibilityState==="visible"){check();if(appOpen)logEv("beat",tab)}},60000);
+timer=setInterval(()=>{if(access&&access.signed_in&&document.visibilityState==="visible"){check();if(appOpen)logEv("beat",tab==="ratings"?(rmode==="gd"?"gameday":"ratings"):tab)/* Dec 3 2026 5:20 PM, owner: minutes on Game Day apart from Ratings and from the Player Database. Before this, "ratings" held Game Day and Ratings together. */}},60000);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&access&&access.signed_in)check()});
 </script>
 <script>
