@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Thu Dec 3, 5:05 PM CT
+Updated: Thu Dec 3, 5:17 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #5 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -10,10 +10,11 @@ Sun 9:00 AM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) | 
 
 == FINAL SCORES, LAST 4 DAYS ==
+2026-12-03 | Little Caesars 5, Toronto Red Wings 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
-1. Little Caesars (USA #1) 99.90
+1. Little Caesars (USA #1) 99.86
 2. Whitby Wildcats (Canada #1) 98.90
 3. Toronto Marlboros (Canada #2) 98.20
 4. Buffalo Jr Sabres (USA #2) 98.10
@@ -53,7 +54,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 38. Long Island Gulls (USA #22) 94.60
 39. York Simcoe Express (Canada #17) 94.60
 40. New Jersey Rockets (USA #23) 94.50
-41. Toronto Red Wings (Canada #18) 94.40
+41. Toronto Red Wings (Canada #18) 94.48
 42. Ohio Blue Jackets (USA #24) 94.30
 43. Boston Advantage (Elite) (USA #25) 94.20
 44. Tampa Bay Jr Lightning (USA #26) 94.20
