@@ -4,7 +4,11 @@
       (member page: always; free page: returning visitors only). Dismissed or installed = never shown again. */
 (function(){try{
 var L=localStorage,p=location.pathname,sa=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
-if(sa){try{L.setItem("mpd_app","1")}catch(e){}if(/^\/live\/?$/.test(p)&&L.getItem("mpd_m")&&!/[?&]stay=1/.test(location.search)){location.replace("/members/");}return}
+if(sa){try{L.setItem("mpd_app","1")}catch(e){}if(/^\/live\/?$/.test(p)&&L.getItem("mpd_m")&&!/[?&]stay=1/.test(location.search)){location.replace("/members/");return}
+/* owner Dec 2 2026 10:27 PM: the home-screen app of a visitor who is not a member should open on the landing page (the door), like the bare address does.
+   New installs start there (manifest start_url). Icons added before today still start on /live/?utm_source=app, so that launch is sent to the door once per app session. */
+try{if(/^\/live\/?$/.test(p)&&/[?&]utm_source=app(&|$)/.test(location.search)&&!L.getItem("mpd_m")&&!sessionStorage.getItem("mpd_app_door")){sessionStorage.setItem("mpd_app_door","1");location.replace("/?utm_source=app")}}catch(e){}
+return}
 var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua),and=/Android/.test(ua);
 /* Nov 30 2026 (owner 1:20 PM: "people need to know they can turn it into an app from their browser"). The one-time bar below is easy to miss and is never shown
    inside Instagram or Facebook, where most visitors arrive. ADDED (the bar is unchanged): a "Get the app" link at the end of the tab row on every phone browser,
