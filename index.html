@@ -20,7 +20,7 @@
 <style>
 /* Layout: demo ribbon, dark hero, stat strip, preview leaderboard (5 open rows + locked rows), player finder, pricing, footer. Dialogs for profile and the membership flow. */
 :root{--bg:#f3f6f8;--panel:#fff;--ink:#14212b;--muted:#5b6b78;--line:#d5dde3;--accent:#0d5c8f;--accent-ink:#fff;--red:#b3262d;--soft:#e6eef3;--night:#0e1c26;--night2:#12283a;--gold:#f4cf58;--good:#1b7a4a;
- --b11:#f6c9c4;--b11-ink:#6e1a12;--b12:#f4d35e;--b12-ink:#4a3800;--b13:#a9dfbf;--b13-ink:#0f4d2a;--b14:#b8d4f1;--b14-ink:#0b3a66;--b15:#e3c8ee;--b15-ink:#4b1e63;--b16:#ffd3a8;--b16-ink:#6b3300;
+ --b11:#E36A1E;--b11-ink:#ffffff;--b12:#7C3AED;--b12-ink:#ffffff;--b13:#2563EB;--b13-ink:#ffffff;--b14:#0E8FA0;--b14-ink:#ffffff;--b15:#C2378F;--b15-ink:#ffffff;--b16:#8B5E34;--b16-ink:#ffffff;--b17:#51606E;--b17-ink:#ffffff;
  --display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
 button{font:inherit;cursor:pointer}a{color:inherit}
@@ -69,7 +69,7 @@ th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
 tr.open{cursor:pointer}tr.open:hover td{background:var(--soft)}
 .name{font-weight:600}.sub{color:var(--muted);font-size:12px}
 .born{display:inline-block;font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;margin-left:4px}
-/* birth-year tag colours kept (owner Dec 3 2026 11:15 AM: each birth year its own colour so players can be told apart) */.b11{background:var(--b11);color:var(--b11-ink)}.b12{background:var(--b12);color:var(--b12-ink)}.b13{background:var(--b13);color:var(--b13-ink)}.b14{background:var(--b14);color:var(--b14-ink)}.b16{background:var(--b16);color:var(--b16-ink)}.b15{background:var(--b15);color:var(--b15-ink)}
+/* birth-year tag colours kept (owner Dec 3 2026 11:15 AM: each birth year its own colour so players can be told apart) */.b11{background:var(--b11);color:var(--b11-ink)}.b12{background:var(--b12);color:var(--b12-ink)}.b13{background:var(--b13);color:var(--b13-ink)}.b14{background:var(--b14);color:var(--b14-ink)}.b16{background:var(--b16);color:var(--b16-ink)}.b17{background:var(--b17);color:var(--b17-ink)}.b15{background:var(--b15);color:var(--b15-ink)}
 tr.lock td{color:transparent;user-select:none}
 tr.lock td span.bar{display:inline-block;height:10px;border-radius:5px;background:var(--line);vertical-align:middle}
 .gate{position:absolute;left:0;right:0;bottom:0;height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,var(--panel) 38%)}
