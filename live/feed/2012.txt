@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Fri Dec 4, 2:10 PM CT
+Updated: Fri Dec 4, 2:19 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -24,6 +24,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 2026-12-04 | Kuper Academy 3, Windsor Jr Spitfires 0
 2026-12-04 | North Bay Trappers 1, Grey Bruce Highlanders 3
 2026-12-04 | Quinte Red Devils 1, London Jr Knights 4
+2026-12-04 | Hamilton Steel 2, Thunder Bay Kings 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -50,14 +51,14 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 21. Oakville Rangers (Canada #9) 95.93
 22. LA Jr Kings (USA #13) 95.80
 23. Pittsburgh Penguins Elite (USA #14) 95.78
-24. Niagara North Stars (Canada #10) 95.78
+24. Niagara North Stars (Canada #10) 95.77
 25. HB Detroit (USA #15) 95.77
 26. Chatham-Kent Cyclones (Canada #11) 95.76
 27. Chicago Reapers (USA #16) 95.62
 28. NJ Rockets (USA #17) 95.58
 29. Vaughan Kings (Canada #12) 95.55
 30. Brantford 99ers (Canada #13) 95.41
-31. Hamilton Steel (Canada #14) 95.08
+31. Hamilton Steel (Canada #14) 95.07
 32. Elgin Middlesex Canucks (Canada #15) 95.01
 33. Mississauga Rebels (Canada #16) 94.96
 34. Mississauga Senators (Canada #17) 94.95
@@ -81,8 +82,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 52. Team North Dakota (USA #28) 93.80
 53. Burnaby Winter Club Academy (Canada #25) 93.80
 54. Masters Academy (USA #29) 93.67
-55. Kitchener Jr Rangers (Canada #26) 93.65
-56. Thunder Bay Kings (Canada #27) 93.64
+55. Thunder Bay Kings (Canada #26) 93.66
+56. Kitchener Jr Rangers (Canada #27) 93.65
 57. St. Louis Blues (USA #30) 93.60
 58. North Shore Whitecaps (Canada #28) 93.57
 59. MN Moose (USA #31) 93.55
