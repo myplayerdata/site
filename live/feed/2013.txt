@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 12:02 PM CT
+Updated: Fri Dec 4, 12:07 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -29,6 +29,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 2026-12-04 | North Jersey Avalanche 3, Washington Little Capitals 4
 2026-12-04 | Milwaukee Jr Admirals 1, Colorado Thunderbirds 5
 2026-12-04 | Team Dallas 3, Sioux Falls Power 4
+2026-12-04 | Halton Hurricanes 5, North Central Predators 3
+2026-12-04 | Southern Tier Admirals 0, Kingston Jr Gaels 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -56,11 +58,11 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 22. Boston Jr Eagles (USA #15) 90.93
 23. Pittsburgh Penguins Elite (USA #16) 90.91
 24. Niagara North Stars (Canada #8) 90.74
-25. Toronto Red Wings (Canada #9) 90.70
+25. Toronto Red Wings (Canada #9) 90.71
 26. Colorado Thunderbirds (USA #17) 90.70
 27. Ottawa Myers Automotive (Canada #10) 90.36
 28. MN Walleye (USA #18) 90.35
-29. Ohio Jr Bluejackets (USA #19) 90.21
+29. Ohio Jr Bluejackets (USA #19) 90.22
 30. Milwaukee Jr Admirals (USA #20) 90.15
 31. Philadelphia Hockey Club (USA #21) 90.01
 32. Toronto Titans (Canada #11) 89.96
@@ -69,10 +71,10 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 35. Philadelphia Jr Flyers (USA #24) 89.82
 36. Elgin Middlesex Canucks (Canada #12) 89.79
 37. Windy City Storm (USA #25) 89.75
-38. Team North Dakota (USA #26) 89.69
+38. Team North Dakota (USA #26) 89.70
 39. St. Louis Blues (USA #27) 89.67
 40. Ottawa Valley Titans (Canada #13) 89.63
-41. York Simcoe Express (Canada #14) 89.49
+41. York Simcoe Express (Canada #14) 89.50
 42. Windsor Jr Spitfires (Canada #15) 89.46
 43. Music City Marauders (USA #28) 89.43
 44. Toronto Reps (Canada #16) 89.25
@@ -82,14 +84,14 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 48. Sun County Panthers (Canada #19) 89.13
 49. Bay State Breakers (USA #30) 89.08
 50. North Shore Whitecaps (Canada #20) 89.04
-51. Sarnia-Lambton Jr Sting (Canada #21) 89.03
+51. Sarnia-Lambton Jr Sting (Canada #21) 89.04
 52. Buffalo Jr Sabres (USA #31) 88.79
 53. Long Island Royals (USA #32) 88.78
-54. Upper Canada Cyclones (Canada #22) 88.74
+54. Upper Canada Cyclones (Canada #22) 88.75
 55. Compuware (USA #33) 88.63
-56. San Jose Jr Sharks (USA #34) 88.62
-57. Halton Hurricanes (Canada #23) 88.62
-58. Phoenix Jr Coyotes (USA #35) 88.61
+56. San Jose Jr Sharks (USA #34) 88.63
+57. Phoenix Jr Coyotes (USA #35) 88.62
+58. Halton Hurricanes (Canada #23) 88.61
 59. NJ Rockets (USA #36) 88.59
 60. Peterborough Jr Petes (Canada #24) 88.55
 61. Team Maryland (USA #37) 88.53
@@ -120,44 +122,44 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 86. Pittsburgh Predators (USA #52) 87.37
 87. Boston Jr Terriers (Elite) (USA #53) 87.33
 88. Chicago Fury (USA #54) 87.31
-89. Sudbury Wolves (Canada #35) 87.30
-90. Kingston Jr Gaels (Canada #36) 87.29
+89. Sudbury Wolves (Canada #35) 87.31
+90. Kingston Jr Gaels (Canada #36) 87.30
 91. Victory Honda (USA #55) 87.23
 92. Guelph Gryphons (Canada #37) 87.22
 93. South Shore Kings (Elite) (USA #56) 87.19
 94. Seacoast Performance Academy (USA #57) 87.13
-95. Mercer Chiefs (USA #58) 87.08
+95. Mercer Chiefs (USA #58) 87.09
 96. CarShield (USA #59) 87.07
 97. Southeast Blades (USA #60) 86.96
 98. Soo Jr Greyhounds (Canada #38) 86.94
 99. Oakland Jr Grizzlies (USA #61) 86.76
-100. Team Wisconsin (USA #62) 86.73
+100. Team Wisconsin (USA #62) 86.74
 101. North Bay Trappers (Canada #39) 86.62
-102. Cleveland Barons AA (USA #63) 86.39
-103. Ajax Pickering Raiders (Canada #40) 86.38
+102. Cleveland Barons AA (USA #63) 86.40
+103. Ajax Pickering Raiders (Canada #40) 86.39
 104. Carolina Junior Canes (USA #64) 86.35
 105. Middlesex Icemen (Elite) (USA #65) 86.34
-106. Florida Jr Panthers (USA #66) 86.32
+106. Florida Jr Panthers (USA #66) 86.33
 107. New Jersey Jr Titans (USA #67) 86.22
-108. North Central Predators (Canada #41) 86.19
+108. North Central Predators (Canada #41) 86.21
 109. Indiana Elite (USA #68) 86.13
 110. Wilkes Barre Scranton Knights (USA #69) 86.13
 111. Madison Capitols (USA #70) 86.04
 112. MN Polars (USA #71) 86.02
 113. Brantford 99ers (Canada #42) 86.00
 114. Rocky Mountain RoughRiders (USA #72) 85.99
-115. Philadelphia Little Flyers (USA #73) 85.94
-116. Boston Ice Dogs (Selects) (USA #74) 85.85
+115. Philadelphia Little Flyers (USA #73) 85.95
+116. Boston Ice Dogs (Selects) (USA #74) 85.86
 117. Omaha Mastery (USA #75) 85.83
 118. North Jersey Avalanche (USA #76) 85.83
 119. North York Rangers (Canada #43) 85.82
-120. Mississauga Rebels (Canada #44) 85.79
-121. Valley Forge Minutemen (USA #77) 85.72
+120. Mississauga Rebels (Canada #44) 85.80
+121. Valley Forge Minutemen (USA #77) 85.73
 122. Chicago Phantoms (USA #78) 85.62
 123. Westchester Express (Elite) (USA #79) 85.60
 124. Okanagan (USA #80) 85.58
 125. Markham Waxers (Canada #45) 85.53
-126. Mississauga Senators (Canada #46) 85.29
+126. Mississauga Senators (Canada #46) 85.30
 127. Pittsburgh Stars (USA #81) 85.20
 128. Cheektowaga Warriors (Red) (USA #82) 85.19
 129. Kitchener Jr Rangers (Canada #47) 85.09
@@ -165,7 +167,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 131. Florida Alliance (USA #84) 85.07
 132. Buffalo Regals (Elliott) (USA #85) 85.04
 133. Top Gun (Elite) (USA #86) 85.00
-134. Central Ontario Wolves (Canada #48) 84.93
+134. Central Ontario Wolves (Canada #48) 84.94
 135. Boston Americans (USA #87) 84.92
 136. Boston Advantage (Elite) (USA #88) 84.91
 137. Team Dallas (USA #89) 84.88
@@ -175,8 +177,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 141. Washington Little Capitals (USA #92) 84.70
 142. East Coast Militia (National) (USA #93) 84.56
 143. St Clair Shores Saints (Red) (USA #94) 84.53
-144. Southern Tier Admirals (Canada #50) 84.50
-145. Cambridge Hawks (Canada #51) 84.47
+144. Southern Tier Admirals (Canada #50) 84.49
+145. Cambridge Hawks (Canada #51) 84.48
 146. Northern CT Nor'Easter (Showcase) (USA #95) 84.42
 147. Greater Boston Jr Bruins (USA #96) 84.38
 148. MN Voyageurs (USA #97) 84.29

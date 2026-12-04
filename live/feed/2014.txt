@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Fri Dec 4, 12:02 PM CT
+Updated: Fri Dec 4, 12:07 PM CT
 
 == GAMES THIS WEEKEND ==
 Sun 7:30 AM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor Training Center, Detroit, MI
@@ -26,6 +26,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 2026-12-04 | Oakland Jr Grizzlies 1, Kitchener Jr Rangers 0
 2026-12-04 | Ajax Pickering Raiders 1, Toronto Nationals 5
 2026-12-04 | Oakville Rangers 1, Central Ontario Wolves 1
+2026-12-04 | Credit River Capitals 4, Brantford 99ers 6
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -66,9 +67,9 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 35. York Simcoe Express (Canada #14) 95.12
 36. Ohio Blue Jackets (USA #22) 94.76
 37. London Jr Knights (Canada #15) 94.67
-38. Brantford 99ers (Canada #16) 94.67
-39. South East Tigers (Canada #17) 94.67
-40. Cleveland Barons (USA #23) 94.67
+38. South East Tigers (Canada #16) 94.67
+39. Cleveland Barons (USA #23) 94.67
+40. Brantford 99ers (Canada #17) 94.66
 41. Whitby Wildcats (Canada #18) 94.60
 42. Woodbridge Wolfpack (USA #24) 94.44
 43. Barrie Colts (Canada #19) 94.37
@@ -100,9 +101,9 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 69. Chicago Phantoms (USA #41) 93.25
 70. Mississauga Senators (Canada #29) 93.17
 71. Philadelphia Little Flyers (USA #42) 93.14
-72. Colorado Extreme (Black) 12U AA (USA #43) 93.13
-73. Burlington Eagles (Canada #30) 93.13
-74. Niagara North Stars (Canada #31) 93.13
+72. Niagara North Stars (Canada #30) 93.13
+73. Burlington Eagles (Canada #31) 93.13
+74. Colorado Extreme (Black) 12U AA (USA #43) 93.13
 75. Markham Majors (Canada #32) 93.08
 76. NY Dynamo (USA #44) 93.08
 77. CarShield (USA #45) 92.99
