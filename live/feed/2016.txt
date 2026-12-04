@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Thu Dec 3, 6:28 PM CT
+Updated: Thu Dec 3, 6:44 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #4 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -14,13 +14,15 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-03 | Team Illinois 6, Niagara North Stars 3
 2026-12-03 | Buffalo Jr Sabres 1, Vaughan Kings 1
 2026-12-03 | Whitby Wildcats 5, London Jr Knights 1
+2026-12-03 | Elgin Middlesex Canucks 2, Oakville Rangers 3
+2026-12-03 | Toronto Jr Canadiens 5, Kitchener Jr Rangers 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Little Caesars (USA #1) 99.86
 2. Whitby Wildcats (Canada #1) 98.92
 3. Toronto Marlboros (Canada #2) 98.20
-4. Toronto Jr Canadiens (Canada #3) 98.10
+4. Toronto Jr Canadiens (Canada #3) 98.17
 5. Buffalo Jr Sabres (USA #2) 98.08
 6. Mid-Fairfield Hockey Club (Elite) (USA #3) 97.90
 7. Team Illinois (USA #4) 97.82
@@ -29,7 +31,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 10. Middlesex Islanders East (Elite) (USA #6) 97.10
 11. Florida Surf (USA #7) 96.90
 12. St Louis Blues (USA #8) 96.70
-13. Elgin Middlesex Canucks (Canada #5) 96.60
+13. Elgin Middlesex Canucks (Canada #5) 96.53
 14. Ottawa Valley Silver Seven AA (Canada #6) 96.30
 15. Bay State Breakers (Elite) (USA #9) 96.20
 16. Pittsburgh Penguins Elite (MacKinnon) (USA #10) 96.10
@@ -38,12 +40,12 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 19. Toronto Nationals (Canada #7) 95.80
 20. Windsor Jr Spitfires (Canada #8) 95.70
 21. Boston Jr Eagles (Elite) (USA #13) 95.60
-22. Kitchener Jr Rangers (Canada #9) 95.60
+22. Kitchener Jr Rangers (Canada #9) 95.53
 23. North Jersey Avalanche (USA #14) 95.50
 24. Chicago Reapers (USA #15) 95.40
 25. Don Mills Flyers (Canada #10) 95.40
-26. London Jr Knights (Canada #11) 95.28
-27. Oakville Rangers (Canada #12) 95.20
+26. Oakville Rangers (Canada #11) 95.29
+27. London Jr Knights (Canada #12) 95.28
 28. Niagara North Stars (Canada #13) 95.19
 29. LA Jr Kings (Voulelikas) 10U A (USA #16) 95.00
 30. Philadelphia Little Flyers (USA #17) 95.00
