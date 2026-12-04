@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Fri Dec 4, 4:12 PM CT
+Updated: Fri Dec 4, 4:19 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -91,7 +91,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 66. Soo Jr Greyhounds (Canada #26) 89.29
 67. Eastern Ontario Wild (Canada #27) 89.21
 68. Toronto Red Wings (Canada #28) 89.18
-69. West Seneca Wings (Gold) 11U AA (USA #41) 89.18
+69. West Seneca Wings (Gold) 11U AA (USA #41) 89.17
 70. York Simcoe Express (Canada #29) 89.16
 71. Battle Creek Bombers 11U A (USA #42) 89.07
 72. Team Illinois (USA #43) 89.05
@@ -99,7 +99,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 74. Windsor Jr Spitfires (Canada #31) 88.99
 75. Mississauga Rebels (Canada #32) 88.95
 76. North Shore Whitecaps (Canada #33) 88.94
-77. Ottawa Myers Automotive (Canada #34) 88.92
+77. Ottawa Myers Automotive (Canada #34) 88.91
 78. Sarnia-Lambton Jr Sting (Canada #35) 88.90
 79. East Coast Wizards (Elite) (USA #44) 88.84
 80. Markham Waxers (Canada #36) 88.83
@@ -110,7 +110,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 85. HB Detroit (USA #46) 88.49
 86. Hamilton Steel (Canada #40) 88.39
 87. Sudbury Wolves (Canada #41) 88.27
-88. London Jr Knights (Green) U12 AA (Canada #42) 88.25
+88. London Jr Knights (Green) U12 AA (Canada #42) 88.24
 89. Toledo Cherokee 11U A (USA #47) 88.15
 90. Woodbridge Wolfpack (USA #48) 88.15
 91. North Bay Trappers (Canada #43) 87.95
@@ -124,7 +124,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 99. Credit River Capitals (Canada #46) 87.44
 100. Jersey Hitmen (USA #54) 87.34
 101. Syracuse Nationals (USA #55) 87.32
-102. Long Island Royals (USA #56) 87.20
+102. Long Island Royals (USA #56) 87.19
 103. Valley Forge Minutemen (USA #57) 87.13
 104. North Central Predators (Canada #47) 87.12
 105. Ajax Pickering Raiders (Canada #48) 87.12
