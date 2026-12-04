@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 3:25 PM CT
+Updated: Fri Dec 4, 3:41 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -40,6 +40,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 2026-12-04 | Southeast Blades 2, Vegas Jr Golden Knights 0
 2026-12-04 | Rochester Saints 1, Wilkes Barre Scranton Knights 2
 2026-12-04 | Philadelphia Hockey Club 2, Tampa Bay Jr Lightning 5
+2026-12-04 | North Central Predators 3, Buffalo Regals (Elliott) 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -139,7 +140,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 94. Seacoast Performance Academy (USA #57) 87.12
 95. Southeast Blades (USA #58) 87.08
 96. Mercer Chiefs (USA #59) 87.07
-97. CarShield (USA #60) 87.07
+97. CarShield (USA #60) 87.06
 98. Soo Jr Greyhounds (Canada #38) 86.94
 99. Oakland Jr Grizzlies (USA #61) 86.74
 100. Team Wisconsin (USA #62) 86.72
