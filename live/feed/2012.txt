@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Fri Dec 4, 3:00 PM CT
+Updated: Fri Dec 4, 3:10 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -25,6 +25,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 2026-12-04 | North Bay Trappers 1, Grey Bruce Highlanders 3
 2026-12-04 | Quinte Red Devils 1, London Jr Knights 4
 2026-12-04 | Hamilton Steel 2, Thunder Bay Kings 1
+2026-12-04 | Buffalo Jr Sabres 7, Yale Jr Bulldogs 1
+2026-12-04 | Kitchener Jr Rangers 4, Sudbury Wolves 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -41,114 +43,114 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 11. Delta Hockey Academy (Canada #5) 96.62
 12. Woodbridge Wolfpack (USA #7) 96.59
 13. York Simcoe Express (Canada #6) 96.51
-14. Bishop Kearney Selects (USA #8) 96.42
+14. Bishop Kearney Selects (USA #8) 96.43
 15. MN Lakers (USA #9) 96.37
 16. Toronto Titans (Canada #7) 96.27
 17. Ottawa Valley Titans (Canada #8) 96.26
 18. Mount St Charles (USA #10) 96.20
 19. Nashville Jr. Predators (USA #11) 96.15
-20. Top Gun (Elite) (USA #12) 96.07
-21. Oakville Rangers (Canada #9) 95.93
+20. Top Gun (Elite) (USA #12) 96.06
+21. Oakville Rangers (Canada #9) 95.94
 22. LA Jr Kings (USA #13) 95.80
 23. Pittsburgh Penguins Elite (USA #14) 95.78
-24. Niagara North Stars (Canada #10) 95.77
+24. Niagara North Stars (Canada #10) 95.78
 25. HB Detroit (USA #15) 95.77
-26. Chatham-Kent Cyclones (Canada #11) 95.76
+26. Chatham-Kent Cyclones (Canada #11) 95.75
 27. Chicago Reapers (USA #16) 95.62
 28. NJ Rockets (USA #17) 95.58
-29. Vaughan Kings (Canada #12) 95.55
+29. Vaughan Kings (Canada #12) 95.56
 30. Brantford 99ers (Canada #13) 95.41
-31. Hamilton Steel (Canada #14) 95.07
+31. Hamilton Steel (Canada #14) 95.09
 32. Elgin Middlesex Canucks (Canada #15) 95.01
-33. Mississauga Rebels (Canada #16) 94.96
-34. Mississauga Senators (Canada #17) 94.95
+33. Mississauga Rebels (Canada #16) 94.97
+34. Mississauga Senators (Canada #17) 94.96
 35. St George's School (Canada #18) 94.95
 36. Boston Jr Eagles (Elite) (USA #18) 94.58
-37. NJ Colonials (USA #19) 94.57
+37. NJ Colonials (USA #19) 94.56
 38. Biggby Coffee (USA #20) 94.49
 39. Ottawa Myers Automotive (Canada #19) 94.43
 40. PAL Jr Islanders (USA #21) 94.40
 41. Seacoast Performance Academy (USA #22) 94.20
-42. Philadelphia Hockey Club (USA #23) 94.20
+42. Philadelphia Hockey Club (USA #23) 94.19
 43. Halton Hurricanes (Canada #20) 94.14
 44. Soo Jr Greyhounds (Canada #21) 94.07
-45. Ottawa Jr 67's (Canada #22) 93.97
+45. Ottawa Jr 67's (Canada #22) 93.96
 46. Dallas Stars Elite (USA #24) 93.95
 47. Barrie Colts (Canada #23) 93.91
 48. Neponset Valley River Rats (USA #25) 93.89
 49. MN Grey Ducks (USA #26) 93.88
-50. Fox Motors (USA #27) 93.83
+50. Fox Motors (USA #27) 93.84
 51. Eastern Ontario Wild (Canada #24) 93.80
 52. Team North Dakota (USA #28) 93.80
 53. Burnaby Winter Club Academy (Canada #25) 93.80
-54. Masters Academy (USA #29) 93.67
+54. Masters Academy (USA #29) 93.66
 55. Thunder Bay Kings (Canada #26) 93.66
-56. Kitchener Jr Rangers (Canada #27) 93.65
-57. St. Louis Blues (USA #30) 93.60
+56. St. Louis Blues (USA #30) 93.60
+57. Kitchener Jr Rangers (Canada #27) 93.58
 58. North Shore Whitecaps (Canada #28) 93.57
-59. MN Moose (USA #31) 93.55
-60. Peterborough Jr Petes (Canada #29) 93.55
+59. Peterborough Jr Petes (Canada #29) 93.55
+60. MN Moose (USA #31) 93.55
 61. Atlantic Coast Academy (USA #32) 93.50
-62. Toronto Nationals (Canada #30) 93.46
-63. Ohio Blue Jackets (USA #33) 93.46
+62. Ohio Blue Jackets (USA #33) 93.46
+63. Toronto Nationals (Canada #30) 93.46
 64. Minuteman Flames (Elite) (USA #34) 93.45
 65. Toronto Red Wings (Canada #31) 93.34
 66. Whitby Wildcats (Canada #32) 93.33
-67. Upper Canada College (Canada #33) 93.29
+67. Upper Canada College (Canada #33) 93.30
 68. Windy City Storm (USA #35) 93.28
-69. Huron Perth Lakers (Canada #34) 93.26
-70. Ajax Pickering Raiders (Canada #35) 93.25
-71. The Hill Academy (Canada #36) 93.24
+69. The Hill Academy (Canada #34) 93.25
+70. Huron Perth Lakers (Canada #35) 93.25
+71. Ajax Pickering Raiders (Canada #36) 93.25
 72. Okanagan (USA #36) 93.24
 73. Markham Majors (Canada #37) 93.23
-74. North Jersey Avalanche (USA #37) 93.22
-75. Washington Little Capitals (USA #38) 93.18
-76. Victory Honda (USA #39) 93.17
+74. North Jersey Avalanche (USA #37) 93.21
+75. Victory Honda (USA #38) 93.18
+76. Washington Little Capitals (USA #39) 93.17
 77. Upper Canada Cyclones (Canada #38) 93.10
 78. London Jr Knights (Canada #39) 93.05
 79. Burlington Eagles (Canada #40) 93.03
 80. MN Blue Ox (USA #40) 93.01
 81. Guelph Gryphons (Canada #41) 92.89
-82. Connecticut Jr Rangers (National) (USA #41) 92.87
+82. Connecticut Jr Rangers (National) (USA #41) 92.86
 83. Credit River Capitals (Canada #42) 92.86
 84. Pacific Coast Academy (Canada #43) 92.85
 85. Chicago Fury (USA #42) 92.83
 86. South Shore Kings Elite (USA #43) 92.74
-87. Pittsburgh Stars (USA #44) 92.58
-88. Milwaukee Jr Admirals (USA #45) 92.53
+87. Pittsburgh Stars (USA #44) 92.59
+88. Milwaukee Jr Admirals (USA #45) 92.52
 89. Phoenix Jr Coyotes (USA #46) 92.35
-90. Sarnia-Lambton Jr Sting (Canada #44) 92.29
+90. Sarnia-Lambton Jr Sting (Canada #44) 92.28
 91. MN Polars (USA #47) 92.27
 92. CDA Hockey Academy (Canada #45) 92.26
 93. MN Voyageurs (USA #48) 92.24
-94. North Bay Trappers (Canada #46) 92.17
-95. Don Mills Flyers (Canada #47) 92.14
-96. Markham Waxers (Canada #48) 92.09
-97. Team Wisconsin (USA #49) 92.09
-98. Buffalo Jr Sabres (USA #50) 92.05
-99. Florida Alliance (USA #51) 92.04
-100. Sylvania North Stars (USA #52) 92.03
+94. Buffalo Jr Sabres (USA #49) 92.20
+95. North Bay Trappers (Canada #46) 92.16
+96. Don Mills Flyers (Canada #47) 92.14
+97. Markham Waxers (Canada #48) 92.09
+98. Team Wisconsin (USA #50) 92.09
+99. Sylvania North Stars (USA #51) 92.04
+100. Florida Alliance (USA #52) 92.03
 101. MN Loons (USA #53) 91.98
-102. Jersey Hitmen (USA #54) 91.98
+102. Jersey Hitmen (USA #54) 91.97
 103. Indiana Elite (USA #55) 91.86
 104. Kingston Jr Gaels (Canada #49) 91.82
-105. East Coast Militia (National) (USA #56) 91.82
-106. Colorado Thunderbirds (USA #57) 91.78
+105. East Coast Militia (National) (USA #56) 91.81
+106. Colorado Thunderbirds (USA #57) 91.77
 107. MN Walleye (USA #58) 91.59
 108. Middlesex Islanders East (Elite) (USA #59) 91.59
-109. Florida Surf (USA #60) 91.48
-110. Team Maryland (USA #61) 91.45
-111. Tri-Valley Bulls (14U AA) (USA #62) 91.33
+109. Florida Surf (USA #60) 91.47
+110. Team Maryland (USA #61) 91.44
+111. Tri-Valley Bulls (14U AA) (USA #62) 91.32
 112. Syracuse Nationals (USA #63) 91.32
 113. Tampa Bay Jr Lightning (USA #64) 91.30
-114. Grey Bruce Highlanders (Canada #50) 91.19
+114. Grey Bruce Highlanders (Canada #50) 91.18
 115. Oakland Jr Grizzlies (USA #65) 91.12
-116. Yale Jr Bulldogs (USA #66) 91.11
-117. Sun County Panthers (Canada #51) 91.06
-118. Team Dallas (USA #67) 91.04
-119. Quinte Red Devils (Canada #52) 91.03
-120. Boston Advantage (Elite) (USA #68) 91.00
-121. Belle Tire (USA #69) 90.90
+116. Sun County Panthers (Canada #51) 91.06
+117. Team Dallas (USA #66) 91.04
+118. Quinte Red Devils (Canada #52) 91.03
+119. Boston Advantage (Elite) (USA #67) 90.99
+120. Yale Jr Bulldogs (USA #68) 90.96
+121. Belle Tire (USA #69) 90.91
 122. Toronto Reps (Canada #53) 90.89
 123. North Central Predators (Canada #54) 90.86
 124. Compuware (USA #70) 90.82
@@ -158,9 +160,9 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 128. Pittsburgh Predators (USA #74) 90.65
 129. Cleveland Barons (USA #75) 90.64
 130. Southern Tier Admirals (Canada #55) 90.62
-131. Buffalo Regals (USA #76) 90.62
+131. Buffalo Regals (USA #76) 90.61
 132. Midwest Warriors (USA #77) 90.58
-133. Rochester Coalition (USA #78) 90.47
+133. Rochester Coalition (USA #78) 90.48
 134. Waterloo Wolves (Canada #56) 90.40
 135. New York City Hockey Club (USA #79) 90.29
 136. Palmyra Black Knights (USA #80) 90.27
@@ -169,45 +171,45 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 139. Cape Cod Whalers (USA #83) 90.19
 140. Valley Jr Warriors (Elite) (USA #84) 90.17
 141. Red Bank Generals (USA #85) 90.04
-142. West Seneca Wings (14U AA) (USA #86) 89.94
-143. Windsor Jr Spitfires (Canada #57) 89.69
+142. West Seneca Wings (14U AA) (USA #86) 89.95
+143. Windsor Jr Spitfires (Canada #57) 89.68
 144. Southeast Blades (USA #87) 89.58
 145. Sioux Falls Power (USA #88) 89.46
-146. Vegas Jr Golden Knights (USA #89) 89.44
-147. Mercer Chiefs (USA #90) 89.39
+146. Vegas Jr Golden Knights (USA #89) 89.43
+147. Mercer Chiefs (USA #90) 89.40
 148. Anaheim Jr Ducks (USA #91) 89.19
-149. Central Ontario Wolves (Canada #58) 89.16
+149. Central Ontario Wolves (Canada #58) 89.17
 150. Rocky Mountain RoughRiders (USA #92) 89.14
-151. Cambridge Hawks (Canada #59) 89.02
-152. Providence Capitals (Elite) (USA #93) 88.97
-153. Seattle Jr Kraken (USA #94) 88.97
+151. Cambridge Hawks (Canada #59) 89.01
+152. Seattle Jr Kraken (USA #93) 88.97
+153. Providence Capitals (Elite) (USA #94) 88.96
 154. Timmins Jr Rock (Canada #60) 88.86
 155. Springfield Jr Thunderbirds (Elite #1) (USA #95) 88.83
-156. Middlesex Islanders East (Half) (USA #96) 88.79
+156. Middlesex Islanders East (Half) (USA #96) 88.78
 157. San Jose Jr Sharks (USA #97) 88.69
 158. Plymouth Flyers Black (14U AA) (USA #98) 88.69
 159. Boston Jr Terriers (Elite) (USA #99) 88.67
-160. St Lawrence Steel (14U AA) (USA #100) 88.66
+160. St Lawrence Steel (14U AA) (USA #100) 88.67
 161. St Louis Knights (14U AA) (USA #101) 88.53
 162. Great Lakes HC (USA #102) 88.53
 163. Valley Forge Minutemen (USA #103) 88.51
-164. Long Island Royals (USA #104) 88.47
+164. Long Island Royals (USA #104) 88.46
 165. New Hampshire Mountain Kings (USA #105) 88.31
 166. California Bears (USA #106) 88.27
-167. NY Dynamo (USA #107) 88.27
-168. New York Saints (USA #108) 88.26
+167. NY Dynamo (USA #107) 88.26
+168. New York Saints (USA #108) 88.25
 169. Chicago Phantoms (USA #109) 88.08
 170. Ohio Prospects (USA #110) 88.01
-171. Sudbury Wolves (Canada #61) 87.88
-172. Carolina Jr Canes (USA #111) 87.68
+171. Sudbury Wolves (Canada #61) 87.99
+172. Carolina Jr Canes (USA #111) 87.67
 173. Mid-Fairfield (T1) (USA #112) 87.62
 174. Hartford Jr Wolfpack (USA #113) 87.53
 175. Amherst Knights (USA #114) 87.53
 176. California Jr Reign (14U AA) (USA #115) 87.17
 177. East Coast Wizards (Elite) (USA #116) 87.04
-178. Westchester Express (South) (USA #117) 87.04
+178. Westchester Express (South) (USA #117) 87.03
 179. 95 Giants (Elite) (USA #118) 86.89
-180. Rochester Jr Americans (USA #119) 86.72
+180. Rochester Jr Americans (USA #119) 86.73
 181. Boston Hockey Academy (USA #120) 86.59
 182. East Coast Militia (Heap) (USA #121) 86.38
 183. Philadelphia Jr Flyers (USA #122) 86.01
