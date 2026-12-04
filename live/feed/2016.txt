@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 1:07 PM CT
+Updated: Fri Dec 4, 1:12 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #4 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -30,6 +30,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Kitchener Jr Rangers 7, Oakland Jr Grizzlies 4
 2026-12-04 | Amherst Knights 14, Markham Waxers 2
 2026-12-04 | Hamilton Steel 2, Waterloo Wolves 5
+2026-12-04 | Windsor Jr Spitfires 6, Pittsburgh Penguins Elite (Laschon) 2
+2026-12-04 | Halton Hurricanes 3, Huron-Perth Lakers 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -52,7 +54,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 17. Chicago Fury (USA #11) 96.06
 18. HB Detroit (USA #12) 95.98
 19. Toronto Nationals (Canada #7) 95.74
-20. Windsor Jr Spitfires (Canada #8) 95.70
+20. Windsor Jr Spitfires (Canada #8) 95.71
 21. Boston Jr Eagles (Elite) (USA #13) 95.60
 22. Kitchener Jr Rangers (Canada #9) 95.54
 23. North Jersey Avalanche (USA #14) 95.50
@@ -65,8 +67,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 30. Philadelphia Little Flyers (USA #17) 95.00
 31. Toronto Titans (Canada #14) 94.90
 32. Chicago Mission (USA #18) 94.90
-33. Huron-Perth Lakers (Canada #15) 94.80
-34. Burlington Eagles (Canada #16) 94.80
+33. Burlington Eagles (Canada #15) 94.80
+34. Huron-Perth Lakers (Canada #16) 94.75
 35. Minuteman Flames (Elite) (USA #19) 94.70
 36. Biggby Coffee (USA #20) 94.66
 37. Woodbridge Wolfpack (USA #21) 94.60
@@ -94,7 +96,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 59. Central Ontario Wolves (Canada #27) 93.40
 60. Hamilton Steel (Canada #28) 93.31
 61. Mississauga Senators (Canada #29) 93.30
-62. Halton Hurricanes (Canada #30) 93.20
+62. Halton Hurricanes (Canada #30) 93.25
 63. North York Rangers (Canada #31) 93.20
 64. Gloucester Rangers AA (Canada #32) 93.20
 65. Philadelphia Hockey Club (USA #33) 92.90
@@ -113,8 +115,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 78. Southern Tier Admirals (Canada #37) 92.20
 79. Amherst Knights (USA #42) 92.20
 80. Victory Honda (USA #43) 92.20
-81. Pittsburgh Penguins Elite (Laschon) (USA #44) 92.20
-82. Cambridge Hawks (Canada #38) 92.20
+81. Cambridge Hawks (Canada #38) 92.20
+82. Pittsburgh Penguins Elite (Laschon) (USA #44) 92.18
 83. Madison Capitols (USA #45) 92.10
 84. Nashville Warriors 10U AA (USA #46) 92.00
 85. Boston Americans (USA #47) 91.80
