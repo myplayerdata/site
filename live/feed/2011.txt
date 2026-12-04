@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 1:28 PM CT
+Updated: Fri Dec 4, 2:02 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -7,8 +7,8 @@ Fri 6:10 PM | #23 St Louis Blues v #11 Chicago Reapers |
 Sat 11:00 AM | #23 St Louis Blues v #11 Chicago Reapers | 
 Sat 11:30 AM | #8 Halton Hurricanes v #24 Peterborough Jr Petes | 
 Sat 1:15 PM | #18 Toronto Nationals v #2 Vaughan Kings | 
-Sat 1:30 PM | #9 Hamilton Steel v #20 Central Ontario Wolves | 
-Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes | 
+Sat 1:30 PM | #9 Hamilton Steel v #21 Central Ontario Wolves | 
+Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes | 
 
 == FINAL SCORES, LAST 4 DAYS ==
 2026-12-03 | Oakville Rangers 6, Burlington Eagles 0
@@ -20,6 +20,8 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Washington Little Capitals 5, Yale Junior Bulldogs (National) 3
 2026-12-04 | Pittsburgh Predators 1, Black Bear Academy 6
 2026-12-04 | Team Illinois 1, PAL Jr Islanders 4
+2026-12-04 | Buffalo Jr Sabres 5, Mid-Fairfield Hockey Club (National) 0
+2026-12-04 | North Jersey Avalanche 2, Masters Academy 6
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -41,9 +43,9 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 16. Woodbridge Wolfpack (USA #9) 93.42
 17. Waterloo Wolves (Canada #8) 93.36
 18. Toronto Nationals (Canada #9) 93.34
-19. North Shore Whitecaps (Canada #10) 93.24
-20. Central Ontario Wolves (Canada #11) 93.24
-21. Masters Academy (USA #10) 93.17
+19. Masters Academy (USA #10) 93.25
+20. North Shore Whitecaps (Canada #10) 93.24
+21. Central Ontario Wolves (Canada #11) 93.24
 22. Middlesex Islanders East (Prep) (USA #11) 93.04
 23. St Louis Blues (USA #12) 92.88
 24. Peterborough Jr Petes (Canada #12) 92.68
@@ -61,8 +63,8 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 36. Mississauga Senators (Canada #18) 91.96
 37. Notre Dame Hockey Academy (USA #19) 91.94
 38. London Jr Knights (Canada #19) 91.94
-39. Buffalo Jr Sabres (USA #20) 91.74
-40. North Jersey Avalanche (USA #21) 91.57
+39. Buffalo Jr Sabres (USA #20) 91.88
+40. North Jersey Avalanche (USA #21) 91.49
 41. Victory Honda (USA #22) 91.36
 42. Cape Cod Whalers (USA #23) 91.30
 43. Ottawa Valley Titans (Canada #20) 91.24
@@ -72,9 +74,9 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 47. Indiana Elite (USA #27) 90.99
 48. New Jersey Rockets (Premier) (USA #28) 90.98
 49. Okanagan Hockey Colorado (USA #29) 90.90
-50. Mid-Fairfield Hockey Club (National) (USA #30) 90.85
-51. Southern Tier Admirals (Canada #21) 90.85
-52. Omaha Mastery (USA #31) 90.79
+50. Southern Tier Admirals (Canada #21) 90.85
+51. Omaha Mastery (USA #30) 90.79
+52. Mid-Fairfield Hockey Club (National) (USA #31) 90.74
 53. Oakville Rangers (Canada #22) 90.64
 54. MN Blue Ox (USA #32) 90.60
 55. Chatham-Kent Cyclones (Canada #23) 90.57

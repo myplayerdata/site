@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 1:28 PM CT
+Updated: Fri Dec 4, 2:02 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #4 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -32,6 +32,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Hamilton Steel 2, Waterloo Wolves 5
 2026-12-04 | Windsor Jr Spitfires 6, Pittsburgh Penguins Elite (Laschon) 2
 2026-12-04 | Halton Hurricanes 3, Huron-Perth Lakers 3
+2026-12-04 | Central Ontario Wolves 1, Quinte Red Devils 1
+2026-12-04 | Buffalo Regals (Lines) 0, Nepean Raiders AA 5
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -79,8 +81,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 42. Ohio Blue Jackets (USA #24) 94.30
 43. Boston Advantage (Elite) (USA #25) 94.20
 44. Tampa Bay Jr Lightning (USA #26) 94.20
-45. Quinte Red Devils (Canada #19) 94.10
-46. Waterloo Wolves (Canada #20) 94.08
+45. Waterloo Wolves (Canada #19) 94.08
+46. Quinte Red Devils (Canada #20) 94.08
 47. Ajax Pickering Raiders (Canada #21) 94.00
 48. Carshield (USA #27) 93.90
 49. Mississauga Rebels (Canada #22) 93.81
@@ -93,7 +95,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 56. Providence Capitals (Elite) (USA #31) 93.50
 57. Florida Alliance (USA #32) 93.50
 58. Chatham-Kent Cyclones (Canada #26) 93.50
-59. Central Ontario Wolves (Canada #27) 93.40
+59. Central Ontario Wolves (Canada #27) 93.43
 60. Hamilton Steel (Canada #28) 93.31
 61. Mississauga Senators (Canada #29) 93.30
 62. Halton Hurricanes (Canada #30) 93.25
@@ -123,13 +125,13 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 86. Chicago Jets (CSDHL) 10U AA (USA #48) 91.80
 87. Rochester Saints (USA #49) 91.70
 88. New Richmond Tigers 10U 1A (USA #50) 91.70
-89. Great Lakes HC 10U AA (USA #51) 91.60
-90. New Jersey Colonials (USA #52) 91.60
-91. Lake County Vipers (CSDHL) 10U AA (USA #53) 91.60
-92. Northern CT Nor'Easter (USA #54) 91.60
-93. Belle Tire (USA #55) 91.50
-94. Dallas Stars Elite (USA #56) 91.50
-95. Nepean Raiders AA (Canada #39) 91.50
+89. Nepean Raiders AA (Canada #39) 91.62
+90. Great Lakes HC 10U AA (USA #51) 91.60
+91. New Jersey Colonials (USA #52) 91.60
+92. Lake County Vipers (CSDHL) 10U AA (USA #53) 91.60
+93. Northern CT Nor'Easter (USA #54) 91.60
+94. Belle Tire (USA #55) 91.50
+95. Dallas Stars Elite (USA #56) 91.50
 96. Compuware (USA #57) 91.40
 97. Hartland Huskies (Black) 10U AA (USA #58) 91.40
 98. Brantford 99ers (Canada #40) 91.40
@@ -176,8 +178,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 139. Peconic Wildcats (Major) 10U A (USA #89) 89.10
 140. Utica Jr Comets (USA #90) 89.10
 141. Omaha Jr Mavericks (Black) 10U AA (USA #91) 89.00
-142. Buffalo Regals (Lines) (USA #92) 89.00
-143. Livonia Knights (Blue) 10U AA (USA #93) 89.00
+142. Livonia Knights (Blue) 10U AA (USA #92) 89.00
+143. Buffalo Regals (Lines) (USA #93) 88.93
 144. Arizona Jr Sun Devils 10U AA (USA #94) 88.90
 145. Anaheim Jr Ducks (#1) 10U A (USA #95) 88.90
 146. Vernon Hills Ice Dogs (CSDHL) 10U AA (USA #96) 88.80
