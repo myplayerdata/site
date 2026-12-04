@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Fri Dec 4, 5:20 PM CT
+Updated: Fri Dec 4, 5:28 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -21,6 +21,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 2026-12-04 | Hamilton Steel 2, Connecticut Jr Rangers 5
 2026-12-04 | Southern Tier Admirals 1, Soo Jr Greyhounds 2
 2026-12-04 | Guelph Gryphons 2, Kingston Jr Gaels 5
+2026-12-04 | Credit River Capitals 0, Markham Majors 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -47,7 +48,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 21. Chicago Fury (USA #16) 91.91
 22. Kitchener Jr Rangers (Canada #6) 91.89
 23. Bay State Breakers (Elite) (USA #17) 91.80
-24. Toronto Titans (Canada #7) 91.76
+24. Toronto Titans (Canada #7) 91.77
 25. London Jr Knights (Canada #8) 91.45
 26. Grey Bruce Highlanders (Canada #9) 91.34
 27. Vaughan Kings (Canada #10) 91.15
@@ -61,7 +62,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 35. Oakland Jr Grizzlies (USA #25) 90.60
 36. Buffalo Jr Sabres (USA #26) 90.58
 37. Florida Alliance (USA #27) 90.58
-38. Guelph Gryphons (Canada #11) 90.50
+38. Guelph Gryphons (Canada #11) 90.49
 39. Barrie Colts (Canada #12) 90.49
 40. Toronto Nationals (Canada #13) 90.47
 41. Toronto Reps (Canada #14) 90.43
@@ -118,11 +119,11 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 92. Buffalo Regals (USA #49) 87.94
 93. North York Rangers (Canada #44) 87.85
 94. Utica Jr Comets (USA #50) 87.75
-95. Windy City Storm (USA #51) 87.73
-96. Markham Majors (Canada #45) 87.70
+95. Markham Majors (Canada #45) 87.75
+96. Windy City Storm (USA #51) 87.73
 97. Texas Tigers 11U AA (USA #52) 87.63
 98. NY Dynamo (USA #53) 87.45
-99. Credit River Capitals (Canada #46) 87.44
+99. Credit River Capitals (Canada #46) 87.36
 100. Jersey Hitmen (USA #54) 87.34
 101. Syracuse Nationals (USA #55) 87.33
 102. Long Island Royals (USA #56) 87.19

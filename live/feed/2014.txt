@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Fri Dec 4, 5:20 PM CT
+Updated: Fri Dec 4, 5:28 PM CT
 
 == GAMES THIS WEEKEND ==
 Sun 7:30 AM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor Training Center, Detroit, MI
@@ -33,6 +33,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 2026-12-04 | York Simcoe Express 1, Hamilton Steel 1
 2026-12-04 | Central Ontario Wolves 1, Waterloo Wolves 1
 2026-12-04 | Brantford 99ers 4, Upper Canada Cyclones 2
+2026-12-04 | Toronto Nationals 2, London Jr Knights 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -58,9 +59,9 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 20. North Jersey Avalanche (USA #14) 96.04
 21. Ottawa Jr 67's (Canada #7) 96.00
 22. Vaughan Kings (Canada #8) 95.99
-23. Toronto Nationals (Canada #9) 95.95
+23. Toronto Nationals (Canada #9) 95.94
 24. Upper Canada Cyclones (Canada #10) 95.94
-25. Sun County Panthers (Canada #11) 95.91
+25. Sun County Panthers (Canada #11) 95.90
 26. South Fraser Alliance U13 AA (Canada #12) 95.85
 27. Florida Surf (USA #15) 95.77
 28. Vegas Jr Golden Knights (USA #16) 95.75
@@ -73,7 +74,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 35. York Simcoe Express (Canada #14) 95.09
 36. Brantford 99ers (Canada #15) 94.76
 37. Ohio Blue Jackets (USA #22) 94.76
-38. London Jr Knights (Canada #16) 94.67
+38. London Jr Knights (Canada #16) 94.68
 39. Cleveland Barons (USA #23) 94.66
 40. South East Tigers (Canada #17) 94.66
 41. Whitby Wildcats (Canada #18) 94.59
