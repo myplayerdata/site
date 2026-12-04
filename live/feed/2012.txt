@@ -1,9 +1,9 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Thu Dec 3, 10:09 PM CT
+Updated: Fri Dec 4, 8:05 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #28 Vaughan Kings v #3 Toronto Marlboros | 
-Sat 10:00 AM | #23 HB Detroit v #8 Little Caesars | 
+Sat 10:00 AM | #24 HB Detroit v #8 Little Caesars | 
 Sat 2:30 PM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's | 
 Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's | 
 
@@ -33,9 +33,9 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 20. Top Gun (Elite) (USA #12) 96.06
 21. Oakville Rangers (Canada #9) 95.95
 22. LA Jr Kings (USA #13) 95.80
-23. HB Detroit (USA #14) 95.77
-24. Niagara North Stars (Canada #10) 95.77
-25. Pittsburgh Penguins Elite (USA #15) 95.77
+23. Pittsburgh Penguins Elite (USA #14) 95.77
+24. HB Detroit (USA #15) 95.77
+25. Niagara North Stars (Canada #10) 95.77
 26. Chatham-Kent Cyclones (Canada #11) 95.76
 27. Chicago Reapers (USA #16) 95.62
 28. Vaughan Kings (Canada #12) 95.57
@@ -62,8 +62,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 49. MN Grey Ducks (USA #26) 93.88
 50. Fox Motors (USA #27) 93.83
 51. Eastern Ontario Wild (Canada #24) 93.81
-52. Burnaby Winter Club Academy (Canada #25) 93.80
-53. Team North Dakota (USA #28) 93.80
+52. Team North Dakota (USA #28) 93.80
+53. Burnaby Winter Club Academy (Canada #25) 93.80
 54. Masters Academy (USA #29) 93.66
 55. Thunder Bay Kings (Canada #26) 93.65
 56. St. Louis Blues (USA #30) 93.60
@@ -75,14 +75,14 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 62. Minuteman Flames (Elite) (USA #33) 93.44
 63. Ohio Blue Jackets (USA #34) 93.40
 64. North Shore Whitecaps (Canada #30) 93.35
-65. Toronto Red Wings (Canada #31) 93.34
-66. Whitby Wildcats (Canada #32) 93.34
+65. Whitby Wildcats (Canada #31) 93.34
+66. Toronto Red Wings (Canada #32) 93.34
 67. Upper Canada College (Canada #33) 93.30
 68. Windy City Storm (USA #35) 93.28
 69. Huron Perth Lakers (Canada #34) 93.27
 70. Okanagan (USA #36) 93.24
-71. Ajax Pickering Raiders (Canada #35) 93.23
-72. Markham Majors (Canada #36) 93.23
+71. Markham Majors (Canada #35) 93.23
+72. Ajax Pickering Raiders (Canada #36) 93.23
 73. North Jersey Avalanche (USA #37) 93.22
 74. The Hill Academy (Canada #37) 93.22
 75. Victory Honda (USA #38) 93.18
@@ -111,8 +111,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 98. Markham Waxers (Canada #48) 92.08
 99. Florida Alliance (USA #51) 92.05
 100. Sylvania North Stars (USA #52) 92.03
-101. Jersey Hitmen (USA #53) 91.98
-102. MN Loons (USA #54) 91.98
+101. MN Loons (USA #53) 91.98
+102. Jersey Hitmen (USA #54) 91.98
 103. Indiana Elite (USA #55) 91.86
 104. East Coast Militia (National) (USA #56) 91.81
 105. Kingston Jr Gaels (Canada #49) 91.80
@@ -148,8 +148,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 135. New York City Hockey Club (USA #79) 90.29
 136. Palmyra Black Knights (USA #80) 90.27
 137. Hartland Huskies (Black) (14U AA) (USA #81) 90.22
-138. Cape Cod Whalers (USA #82) 90.20
-139. Madison Capitols (USA #83) 90.20
+138. Madison Capitols (USA #82) 90.20
+139. Cape Cod Whalers (USA #83) 90.20
 140. Valley Jr Warriors (Elite) (USA #84) 90.17
 141. Red Bank Generals (USA #85) 90.04
 142. West Seneca Wings (14U AA) (USA #86) 89.92
@@ -162,8 +162,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 149. Central Ontario Wolves (Canada #58) 89.16
 150. Rocky Mountain RoughRiders (USA #92) 89.14
 151. Cambridge Hawks (Canada #59) 89.06
-152. Providence Capitals (Elite) (USA #93) 88.97
-153. Seattle Jr Kraken (USA #94) 88.97
+152. Seattle Jr Kraken (USA #93) 88.97
+153. Providence Capitals (Elite) (USA #94) 88.97
 154. Timmins Jr Rock (Canada #60) 88.87
 155. Springfield Jr Thunderbirds (Elite #1) (USA #95) 88.83
 156. Middlesex Islanders East (Half) (USA #96) 88.78
@@ -176,8 +176,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 163. Valley Forge Minutemen (USA #103) 88.51
 164. Long Island Royals (USA #104) 88.47
 165. New Hampshire Mountain Kings (USA #105) 88.31
-166. California Bears (USA #106) 88.27
-167. NY Dynamo (USA #107) 88.27
+166. NY Dynamo (USA #106) 88.27
+167. California Bears (USA #107) 88.27
 168. New York Saints (USA #108) 88.26
 169. Chicago Phantoms (USA #109) 88.08
 170. Ohio Prospects (USA #110) 88.01
