@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 10:52 AM CT
+Updated: Fri Dec 4, 11:11 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #29 Milwaukee Jr Admirals | 
@@ -42,9 +42,9 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 12. Cleveland Barons (USA #8) 92.21
 13. Waterloo Wolves (Canada #5) 91.82
 14. Quinte Red Devils (Canada #6) 91.55
-15. Huron-Perth Lakers (Canada #7) 91.46
+15. Huron-Perth Lakers (Canada #7) 91.47
 16. Chicago Mission (USA #9) 91.36
-17. Nor'easters (USA #10) 91.24
+17. Nor'easters (USA #10) 91.25
 18. Dallas Stars (USA #11) 91.14
 19. MN Moose (USA #12) 91.12
 20. Middlesex Islanders (USA #13) 90.99
@@ -96,7 +96,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 66. Fox Motors (USA #40) 88.34
 67. Burlington Eagles (Canada #27) 88.28
 68. Hamilton Steel (Canada #28) 88.05
-69. Thunder Bay Kings (Canada #29) 87.99
+69. Thunder Bay Kings (Canada #29) 88.00
 70. PAL Islanders (USA #41) 87.96
 71. Don Mills Flyers (Canada #30) 87.95
 72. Barrie Colts (Canada #31) 87.92
@@ -107,7 +107,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 77. Grey Bruce Highlanders (Canada #33) 87.82
 78. London Jr Knights (Canada #34) 87.71
 79. MN Blue Ox (USA #45) 87.64
-80. Vegas Jr Golden Knights (USA #46) 87.55
+80. Vegas Jr Golden Knights (USA #46) 87.56
 81. Minuteman Flames (USA #47) 87.54
 82. Springfield Jr Thunderbirds (Elite #1) (USA #48) 87.53
 83. Team Illinois (USA #49) 87.46
@@ -133,7 +133,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #18 Dallas Stars |
 103. Ajax Pickering Raiders (Canada #40) 86.38
 104. Carolina Junior Canes (USA #64) 86.35
 105. Middlesex Icemen (Elite) (USA #65) 86.34
-106. Florida Jr Panthers (USA #66) 86.32
+106. Florida Jr Panthers (USA #66) 86.33
 107. New Jersey Jr Titans (USA #67) 86.21
 108. North Central Predators (Canada #41) 86.19
 109. Indiana Elite (USA #68) 86.15

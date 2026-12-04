@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 10:52 AM CT
+Updated: Fri Dec 4, 11:11 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -16,6 +16,8 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-03 | Ottawa Valley Titans 3, Eastern Ontario Wild 1
 2026-12-03 | Ottawa Jr 67's 5, Upper Canada Cyclones 0
 2026-12-03 | Mississauga Rebels 5, Toronto Reps 0
+2026-12-04 | Pittsburgh Vengeance 3, Bishop Kearney Selects 7
+2026-12-04 | Washington Little Capitals 5, Yale Junior Bulldogs (National) 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -23,7 +25,7 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 2. Vaughan Kings (Canada #1) 95.95
 3. Mount St Charles Hockey Academy (USA #2) 95.65
 4. Toronto Jr Canadiens (Canada #2) 95.61
-5. Bishop Kearney Selects (USA #3) 95.59
+5. Bishop Kearney Selects (USA #3) 95.61
 6. Shattuck St Mary's (USA #4) 95.18
 7. Toronto Marlboros (Canada #3) 94.60
 8. Halton Hurricanes (Canada #4) 94.44
@@ -50,8 +52,8 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 29. Seacoast Performance Academy (USA #16) 92.23
 30. Elgin Middlesex Canucks (Canada #14) 92.16
 31. Ottawa Myers Automotive (Canada #15) 92.15
-32. Pittsburgh Vengeance (USA #17) 92.13
-33. Team Wisconsin (USA #18) 92.12
+32. Team Wisconsin (USA #17) 92.12
+33. Pittsburgh Vengeance (USA #18) 92.11
 34. North York Rangers (Canada #16) 92.01
 35. Kingston Jr Gaels (Canada #17) 91.96
 36. Mississauga Senators (Canada #18) 91.96
@@ -134,9 +136,9 @@ Sun 11:30 AM | #20 Central Ontario Wolves v #8 Halton Hurricanes |
 113. Compuware (USA #68) 87.85
 114. Madison Capitols (USA #69) 87.74
 115. Sudbury Wolves (Canada #46) 87.70
-116. Yale Junior Bulldogs (National) (USA #70) 87.61
-117. Long Island Gulls (USA #71) 87.44
-118. Washington Little Capitals (USA #72) 87.43
+116. Yale Junior Bulldogs (National) (USA #70) 87.53
+117. Washington Little Capitals (USA #71) 87.50
+118. Long Island Gulls (USA #72) 87.44
 119. NY Dynamo (USA #73) 87.31
 120. East Coast Wizards (USA #74) 87.27
 121. Providence Capitals (USA #75) 87.18
