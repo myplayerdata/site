@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 11:51 AM CT
+Updated: Fri Dec 4, 12:02 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #4 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -27,6 +27,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Oakville Rangers 4, Florida Surf 4
 2026-12-04 | Chicago Fury 4, Biggby Coffee 1
 2026-12-04 | Toronto Nationals 1, Sarnia-Lambton Jr Sting 2
+2026-12-04 | Kitchener Jr Rangers 7, Oakland Jr Grizzlies 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -51,7 +52,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 19. Toronto Nationals (Canada #7) 95.74
 20. Windsor Jr Spitfires (Canada #8) 95.70
 21. Boston Jr Eagles (Elite) (USA #13) 95.60
-22. Kitchener Jr Rangers (Canada #9) 95.53
+22. Kitchener Jr Rangers (Canada #9) 95.54
 23. North Jersey Avalanche (USA #14) 95.50
 24. Chicago Reapers (USA #15) 95.40
 25. Don Mills Flyers (Canada #10) 95.40
@@ -96,7 +97,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 64. Gloucester Rangers AA (Canada #32) 93.20
 65. Philadelphia Hockey Club (USA #33) 92.90
 66. Kingston Jr Gaels (Canada #33) 92.90
-67. Oakland Jr Grizzlies (USA #34) 92.80
+67. Oakland Jr Grizzlies (USA #34) 92.79
 68. St Louis Knights 10U AA (USA #35) 92.70
 69. Peterborough Jr Petes (Canada #34) 92.70
 70. Littleton Hawks (Black) 10U AA (USA #36) 92.60
