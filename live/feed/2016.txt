@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 8:05 AM CT
+Updated: Fri Dec 4, 8:30 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #4 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -18,6 +18,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-03 | Toronto Jr Canadiens 5, Kitchener Jr Rangers 0
 2026-12-03 | HB Detroit 4, Toronto Nationals 5
 2026-12-03 | Toronto Marlboros 3, Chicago Fury 1
+2026-12-03 | Hamilton Steel 3, Southern Tier Admirals 2
+2026-12-03 | Mississauga Rebels 5, Toronto Titans 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -51,7 +53,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 28. Niagara North Stars (Canada #13) 95.19
 29. LA Jr Kings (Voulelikas) 10U A (USA #16) 95.00
 30. Philadelphia Little Flyers (USA #17) 95.00
-31. Toronto Titans (Canada #14) 95.00
+31. Toronto Titans (Canada #14) 94.90
 32. Chicago Mission (USA #18) 94.90
 33. Huron-Perth Lakers (Canada #15) 94.80
 34. Burlington Eagles (Canada #16) 94.80
@@ -69,9 +71,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 46. Waterloo Wolves (Canada #20) 94.00
 47. Ajax Pickering Raiders (Canada #21) 94.00
 48. Carshield (USA #27) 93.90
-49. Washington Little Capitals (USA #28) 93.80
-50. Cleveland Barons (USA #29) 93.70
-51. Mississauga Rebels (Canada #22) 93.70
+49. Mississauga Rebels (Canada #22) 93.81
+50. Washington Little Capitals (USA #28) 93.80
+51. Cleveland Barons (USA #29) 93.70
 52. Boston Jr Terriers (Elite) (USA #30) 93.60
 53. Barrie Colts (Canada #23) 93.60
 54. Toronto Reps (Canada #24) 93.60
@@ -79,8 +81,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 56. Florida Alliance (USA #32) 93.50
 57. Chatham-Kent Cyclones (Canada #25) 93.50
 58. Sarnia-Lambton Jr Sting (Canada #26) 93.40
-59. Hamilton Steel (Canada #27) 93.40
-60. Central Ontario Wolves (Canada #28) 93.40
+59. Central Ontario Wolves (Canada #27) 93.40
+60. Hamilton Steel (Canada #28) 93.39
 61. Mississauga Senators (Canada #29) 93.30
 62. Halton Hurricanes (Canada #30) 93.20
 63. North York Rangers (Canada #31) 93.20
@@ -98,10 +100,10 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 75. Long Island Royals (USA #40) 92.40
 76. Casco Bay Mariners (USA #41) 92.30
 77. Markham Majors (Canada #36) 92.30
-78. Victory Honda (USA #42) 92.20
-79. Pittsburgh Penguins Elite (Laschon) (USA #43) 92.20
-80. Cambridge Hawks (Canada #37) 92.20
-81. Southern Tier Admirals (Canada #38) 92.20
+78. Southern Tier Admirals (Canada #37) 92.21
+79. Victory Honda (USA #42) 92.20
+80. Pittsburgh Penguins Elite (Laschon) (USA #43) 92.20
+81. Cambridge Hawks (Canada #38) 92.20
 82. Madison Capitols (USA #44) 92.10
 83. Amherst Knights (USA #45) 92.10
 84. Nashville Warriors 10U AA (USA #46) 92.00
