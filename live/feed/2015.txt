@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Fri Dec 4, 2:26 PM CT
+Updated: Fri Dec 4, 2:36 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -39,7 +39,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 16. Providence Capitals (Elite) (USA #13) 92.37
 17. Whitby Wildcats (Canada #4) 92.36
 18. Florida Surf (USA #14) 92.22
-19. Cleveland Barons (USA #15) 92.02
+19. Cleveland Barons (USA #15) 92.01
 20. Elgin Middlesex Canucks (Canada #5) 92.00
 21. Chicago Fury (USA #16) 91.91
 22. Kitchener Jr Rangers (Canada #6) 91.89
@@ -134,7 +134,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 111. New Jersey Devils (USA #62) 86.95
 112. CarShield (USA #63) 86.94
 113. Bay State Breakers (T1-Platinum) (USA #64) 86.92
-114. Carolina Junior Canes (USA #65) 86.82
+114. Carolina Junior Canes (USA #65) 86.81
 115. Boston Jr Terriers (T1-Platinum-Red) (USA #66) 86.58
 116. Queen City Royals (USA #67) 86.56
 117. Compuware (USA #68) 86.44
@@ -143,7 +143,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 120. Amherst Knights (USA #71) 86.27
 121. Boston Junior Rangers (USA #72) 86.22
 122. Casco Bay Mariners (USA #73) 86.10
-123. Pittsburgh Penguins Elite (Anderson) (USA #74) 86.07
+123. Pittsburgh Penguins Elite (Anderson) (USA #74) 86.06
 124. Tampa Bay Jr Lightning (USA #75) 86.02
 125. Middlesex Islanders West (T1-Platinum) (USA #76) 85.79
 126. Seacoast Spartans (T1-Platinum) (USA #77) 85.75
@@ -151,9 +151,9 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 128. New Jersey Rockets (USA #79) 85.71
 129. Connecticut Elite Hockey Academy (USA #80) 85.70
 130. Connecticut Chiefs (USA #81) 85.61
-131. Lehigh Valley Phantoms (USA #82) 85.57
+131. Lehigh Valley Phantoms (USA #82) 85.56
 132. New Jersey Colonials (USA #83) 85.55
-133. Pittsburgh Predators (USA #84) 85.50
+133. Pittsburgh Predators (USA #84) 85.49
 134. PAL Jr Islanders (Orange) (USA #85) 85.48
 135. Belle Tire (USA #86) 85.46
 136. Team Maryland (USA #87) 85.46
