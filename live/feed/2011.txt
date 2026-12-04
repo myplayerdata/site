@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 3:10 PM CT
+Updated: Fri Dec 4, 3:25 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -22,6 +22,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Team Illinois 1, PAL Jr Islanders 4
 2026-12-04 | Buffalo Jr Sabres 5, Mid-Fairfield Hockey Club (National) 0
 2026-12-04 | North Jersey Avalanche 2, Masters Academy 6
+2026-12-04 | Tampa Bay Jr Lightning 3, Philadelphia Hockey Club 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -108,15 +109,15 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 81. Guelph Gryphons (Canada #36) 89.37
 82. Whitby Wildcats (Canada #37) 89.34
 83. San Jose Jr Sharks (USA #46) 89.33
-84. Philadelphia Hockey Club (USA #47) 89.30
-85. Ohio Blue Jackets (USA #48) 89.27
-86. Brantford 99ers (Canada #38) 89.27
+84. Ohio Blue Jackets (USA #47) 89.27
+85. Brantford 99ers (Canada #38) 89.27
+86. Philadelphia Hockey Club (USA #48) 89.26
 87. Anaheim Jr Ducks (USA #49) 89.24
 88. PAL Jr Islanders (USA #50) 89.20
 89. Toronto Reps (Canada #39) 89.19
 90. LA Jr Kings (USA #51) 89.16
-91. MN Lakers (USA #52) 89.13
-92. Tampa Bay Jr Lightning (USA #53) 89.09
+91. Tampa Bay Jr Lightning (USA #52) 89.13
+92. MN Lakers (USA #53) 89.13
 93. MN Moose (USA #54) 89.02
 94. North Bay Trappers (Canada #40) 89.01
 95. Toronto Titans (Canada #41) 88.95
