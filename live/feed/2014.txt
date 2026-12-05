@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Sat Dec 5, 11:34 AM CT
+Updated: Sat Dec 5, 11:42 AM CT
 
 == GAMES THIS WEEKEND ==
 Sun 7:30 AM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor Training Center, Detroit, MI
@@ -8,7 +8,7 @@ Sat 7:30 AM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor T
 Fri 5:30 PM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor Training Center, Detroit, MI
 Sat 12:25 PM | #9 Top Gun (Elite) v #8 Boston Jr Eagles (Elite) | 
 Sat 1:15 PM | #5 Toronto Marlboros v #22 Vaughan Kings | 
-Sat 5:30 PM | #7 Florida Alliance v #18 Victory Honda | 
+Sat 5:30 PM | #7 Florida Alliance v #17 Victory Honda | 
 Sun 12:55 PM | #22 Vaughan Kings v #6 Toronto Jr Canadiens | 
 Sun 1:00 PM | #10 Chicago Fury v #11 Buffalo Jr Sabres | 
 Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues | 
@@ -66,29 +66,30 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 2026-12-05 | Belle Tire 3, Indiana Elite 2
 2026-12-05 | Credit River Capitals 1, Cambridge Hawks 2
 2026-12-05 | Ohio Blue Jackets 3, LA Jr Kings 5
+2026-12-05 | Victory Honda 4, St Louis Blues 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
-1. Middlesex Islanders East (Elite) (USA #1) 99.89
+1. Middlesex Islanders East (Elite) (USA #1) 99.88
 2. Little Caesars (USA #2) 99.56
-3. Boston Advantage (Elite) (USA #3) 98.98
+3. Boston Advantage (Elite) (USA #3) 98.97
 4. Huron-Perth Lakers (Canada #1) 98.93
 5. Toronto Marlboros (Canada #2) 98.64
 6. Toronto Jr Canadiens (Canada #3) 98.51
 7. Florida Alliance (USA #4) 97.94
-8. Boston Jr Eagles (Elite) (USA #5) 97.77
+8. Boston Jr Eagles (Elite) (USA #5) 97.76
 9. Top Gun (Elite) (USA #6) 97.60
-10. Chicago Fury (USA #7) 97.55
-11. Buffalo Jr Sabres (USA #8) 97.22
+10. Chicago Fury (USA #7) 97.54
+11. Buffalo Jr Sabres (USA #8) 97.21
 12. Don Mills Flyers (Canada #4) 96.86
 13. Kuper Academy M13 D1 (Canada #5) 96.62
-14. Mid-Fairfield Hockey Club (Elite) (USA #9) 96.62
+14. Mid-Fairfield Hockey Club (Elite) (USA #9) 96.61
 15. Pittsburgh Penguins Elite (Mueller) (USA #10) 96.44
-16. St Louis Blues (USA #11) 96.39
-17. South Shore Kings (Elite) (USA #12) 96.15
-18. Victory Honda (USA #13) 96.12
+16. St Louis Blues (USA #11) 96.31
+17. Victory Honda (USA #12) 96.20
+18. South Shore Kings (Elite) (USA #13) 96.14
 19. Eastern Ontario Wild (Canada #6) 96.06
-20. North Jersey Avalanche (USA #14) 95.99
+20. North Jersey Avalanche (USA #14) 95.98
 21. Ottawa Jr 67's (Canada #7) 95.95
 22. Vaughan Kings (Canada #8) 95.94
 23. Upper Canada Cyclones (Canada #9) 95.92
@@ -97,11 +98,11 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 26. South Fraser Alliance U13 AA (Canada #12) 95.82
 27. Florida Surf (USA #15) 95.80
 28. Vegas Jr Golden Knights (USA #16) 95.76
-29. Boston Jr Terriers (Elite) (USA #17) 95.65
+29. Boston Jr Terriers (Elite) (USA #17) 95.64
 30. Chicago Reapers (USA #18) 95.63
 31. Quinte Red Devils (Canada #13) 95.45
-32. Anaheim Jr Ducks (USA #19) 95.42
-33. Dallas Stars Elite (USA #20) 95.40
+32. Anaheim Jr Ducks (USA #19) 95.41
+33. Dallas Stars Elite (USA #20) 95.39
 34. HB Detroit (USA #21) 95.24
 35. York Simcoe Express (Canada #14) 95.00
 36. South East Tigers (Canada #15) 94.86
@@ -114,7 +115,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 43. Woodbridge Wolfpack (USA #24) 94.39
 44. Windsor Jr Spitfires (Canada #20) 94.32
 45. Barrie Colts (Canada #21) 94.31
-46. Chicago Mission (USA #25) 94.24
+46. Chicago Mission (USA #25) 94.23
 47. Guelph Gryphons (Canada #22) 94.16
 48. Ottawa Valley Titans (Canada #23) 94.16
 49. Indiana Elite (USA #26) 94.13
@@ -124,7 +125,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 53. Buffalo Bisons 12U AA (USA #29) 93.88
 54. Philadelphia Hockey Club (USA #30) 93.87
 55. Sarnia-Lambton Jr Sting (Canada #25) 93.80
-56. PAL Jr Islanders (USA #31) 93.80
+56. PAL Jr Islanders (USA #31) 93.79
 57. Biggby Coffee (USA #32) 93.77
 58. Littleton Hawks 12U AA (USA #33) 93.75
 59. Providence Capitals (Elite) (USA #34) 93.69
@@ -134,19 +135,19 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 63. Fox Motors (USA #37) 93.47
 64. Alaska Oilers 12U AA (USA #38) 93.42
 65. Central Ontario Wolves (Canada #27) 93.41
-66. Ottawa Myers Automotive (Canada #28) 93.21
-67. New York City Hockey Club (USA #39) 93.21
-68. Oakland Jr Grizzlies (USA #40) 93.21
+66. New York City Hockey Club (USA #39) 93.22
+67. Oakland Jr Grizzlies (USA #40) 93.22
+68. Ottawa Myers Automotive (Canada #28) 93.21
 69. Chicago Phantoms (USA #41) 93.21
 70. Mississauga Senators (Canada #29) 93.11
-71. Colorado Extreme (Black) 12U AA (USA #42) 93.08
+71. Colorado Extreme (Black) 12U AA (USA #42) 93.07
 72. Burlington Eagles (Canada #30) 93.07
-73. Philadelphia Little Flyers (USA #43) 93.07
-74. Niagara North Stars (Canada #31) 93.07
+73. Niagara North Stars (Canada #31) 93.07
+74. Philadelphia Little Flyers (USA #43) 93.07
 75. Calgary NWCAA Flames (Black) (Canada #32) 93.02
 76. NY Dynamo (USA #44) 93.01
 77. CarShield (USA #45) 92.93
-78. Markham Majors (Canada #33) 92.88
+78. Markham Majors (Canada #33) 92.87
 79. Kitchener Jr Rangers (Canada #34) 92.87
 80. Minuteman Flames (Elite) (USA #46) 92.82
 81. Waterloo Wolves (Canada #35) 92.82
@@ -154,13 +155,13 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 83. Oakville Rangers (Canada #36) 92.78
 84. Ajax Pickering Raiders (Canada #37) 92.77
 85. Pittsburgh Predators (USA #48) 92.74
-86. Team Maryland (USA #49) 92.73
-87. Seacoast Spartans (T1-Platinum) (USA #50) 92.73
+86. Seacoast Spartans (T1-Platinum) (USA #49) 92.73
+87. Team Maryland (USA #50) 92.73
 88. Vermont Jr Catamounts (Elite) (USA #51) 92.66
 89. North Shore Hockey Academy (USA #52) 92.64
 90. Sudbury Wolves (Canada #38) 92.60
-91. Milwaukee Jr Admirals (USA #53) 92.58
-92. Mid-Fairfield Hockey Club (T1) (USA #54) 92.57
+91. Mid-Fairfield Hockey Club (T1) (USA #53) 92.57
+92. Milwaukee Jr Admirals (USA #54) 92.57
 93. New Jersey Colonials (USA #55) 92.54
 94. Peterborough Jr Petes (Canada #39) 92.51
 95. LA Jr Kings (USA #56) 92.38
@@ -170,7 +171,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 99. Tri-Valley Blue Devils (#1) 12U AA (USA #58) 92.28
 100. Springfield Jr Thunderbirds (Elite) (USA #59) 92.25
 101. Grey Bruce Highlanders (Canada #42) 92.20
-102. Compuware (USA #60) 92.16
+102. Compuware (USA #60) 92.15
 103. Buffalo Regals (Rainey) (USA #61) 92.14
 104. Palmyra Black Knights (USA #62) 92.11
 105. Toronto Reps (Canada #43) 92.11
@@ -181,8 +182,8 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 110. Texas Tigers 12U AA (USA #64) 91.87
 111. North Shore Whitecaps (Canada #47) 91.82
 112. California Bears (#1) 12U AA (USA #65) 91.80
-113. Windy City Storm (USA #66) 91.74
-114. Boston Jr Falcons (USA #67) 91.74
+113. Boston Jr Falcons (USA #66) 91.74
+114. Windy City Storm (USA #67) 91.74
 115. Cambridge Hawks (Canada #48) 91.74
 116. Tampa Bay Jr Lightning (USA #68) 91.74
 117. Madison Capitols (USA #69) 91.68
@@ -191,14 +192,14 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 120. Syracuse Nationals (USA #72) 91.56
 121. Kingston Jr Gaels (Canada #49) 91.56
 122. New Richmond Tigers 12U 1A (USA #73) 91.54
-123. Mississauga Rebels (Canada #50) 91.54
+123. Mississauga Rebels (Canada #50) 91.53
 124. Hartland Huskies (Black) 12U AA (USA #74) 91.52
 125. Great Lakes HC 12U AA (USA #75) 91.52
 126. Houston Jr Aeros 12U AA (USA #76) 91.44
 127. Danbury Jr Hat Tricks (USA #77) 91.36
 128. Markham Waxers (Canada #51) 91.28
 129. USA Eagles 12U AA (USA #78) 91.28
-130. Phoenix Jr Coyotes (USA #79) 91.20
+130. Phoenix Jr Coyotes (USA #79) 91.19
 131. North Central Predators (Canada #52) 91.18
 132. Red Bank Generals (USA #80) 91.15
 133. Rochester Saints (USA #81) 91.07
@@ -209,7 +210,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 138. Southeast Blades (USA #85) 90.84
 139. Thunder Bay Kings (Canada #54) 90.74
 140. Amherst Knights (USA #86) 90.61
-141. Soo Jr Greyhounds (Canada #55) 90.60
+141. Soo Jr Greyhounds (Canada #55) 90.61
 142. Philadelphia Revolution (USA #87) 90.55
 143. East Coast Wizards (Elite) (USA #88) 90.51
 144. Palm Beach Hawks 12U AA (USA #89) 90.50
@@ -221,7 +222,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 150. Mercer Chiefs (USA #93) 90.26
 151. Valley Jr Warriors (Elite) (USA #94) 90.26
 152. Fort Frances Canadians (Canada #58) 90.24
-153. Chatham-Kent Cyclones (Canada #59) 90.14
+153. Chatham-Kent Cyclones (Canada #59) 90.15
 154. Long Island Gulls (USA #95) 89.99
 155. Wilmette Jr Trevians (CSDHL) 12U AA (USA #96) 89.97
 156. New Jersey Rockets (USA #97) 89.92
@@ -240,7 +241,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 169. Wheatland Warriors (Canada #61) 89.41
 170. New England Stars (Conley) (USA #109) 89.35
 171. Compuware 12U AA (USA #110) 89.34
-172. Nassau County Lions 12U AA (USA #111) 89.33
+172. Nassau County Lions 12U AA (USA #111) 89.32
 173. AY NorthStars (T1-Platinum) (USA #112) 89.31
 174. Oakland Jr Grizzlies 12U AA (USA #113) 89.29
 175. Jersey Hitmen (USA #114) 89.24
@@ -249,8 +250,8 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 178. Arizona Bobcats 12U AA (USA #117) 89.11
 179. St Louis Knights 12U AA (USA #118) 89.03
 180. Bay State Breakers (T1-Platinum) (USA #119) 89.00
-181. Carolina Junior Canes (USA #120) 89.00
-182. Washington Little Capitals (USA #121) 88.99
+181. Carolina Junior Canes (USA #120) 88.99
+182. Washington Little Capitals (USA #121) 88.98
 183. Minuteman Flames (T1-Platinum) (USA #122) 88.89
 184. Team Philadelphia 12U AA (USA #123) 88.83
 185. Mass Bay Chiefs (Indep) (USA #124) 88.81
@@ -265,7 +266,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 194. Bay County Blizzard 12U AA (USA #132) 88.44
 195. West Seneca Wings (TB) 12U AA (USA #133) 88.35
 196. Buffalo Regals (Catanzaro) 12U AA (USA #134) 88.33
-197. Nashville Jr Predators (USA #135) 88.33
+197. Nashville Jr Predators (USA #135) 88.32
 198. New England Bulldogs (USA #136) 88.23
 199. Tri-State Spartans (USA #137) 88.23
 200. Cranford Hockey Club 12U AA (USA #138) 88.04
@@ -314,7 +315,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 243. Philadelphia Flyers Elite (USA #177) 86.22
 244. Vermont Jr Catamounts (Select) (USA #178) 86.22
 245. Long Island Arrows (USA #179) 86.00
-246. Hartford Jr Wolfpack (USA #180) 85.98
+246. Hartford Jr Wolfpack (USA #180) 85.97
 247. Northern Cyclones Academy (T1-Upper) (USA #181) 85.94
 248. Boston Ice Dogs (USA #182) 85.76
 249. 95 Giants (Elite) (USA #183) 85.52
