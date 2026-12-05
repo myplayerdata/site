@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 8:01 PM CT
+Updated: Fri Dec 4, 8:17 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -57,6 +57,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 2026-12-04 | Washington Little Capitals 5, Florida Alliance 1
 2026-12-04 | Pittsburgh Predators 2, LA Jr Kings 1
 2026-12-04 | Belle Tire 0, Team Dallas 5
+2026-12-04 | Chicago Fury 1, Phoenix Jr Coyotes 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -65,8 +66,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 3. Anaheim Jr Ducks (USA #3) 94.23
 4. Toronto Marlboros (Canada #1) 94.05
 5. Mid-Fairfield (USA #4) 93.44
-6. Little Caesars (USA #5) 93.19
-7. Woodbridge Wolfpack (USA #6) 93.06
+6. Little Caesars (USA #5) 93.18
+7. Woodbridge Wolfpack (USA #6) 93.05
 8. Toronto Jr Canadiens (Canada #2) 92.93
 9. Vaughan Kings (Canada #3) 92.75
 10. Syracuse Nationals (USA #7) 92.50
@@ -75,7 +76,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 13. Waterloo Wolves (Canada #5) 91.81
 14. Quinte Red Devils (Canada #6) 91.54
 15. Huron-Perth Lakers (Canada #7) 91.46
-16. Chicago Mission (USA #9) 91.34
+16. Chicago Mission (USA #9) 91.33
 17. Nor'easters (USA #10) 91.21
 18. MN Moose (USA #11) 91.20
 19. Dallas Stars (USA #12) 91.14
@@ -115,7 +116,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 53. Long Island Royals (USA #32) 88.77
 54. Upper Canada Cyclones (Canada #22) 88.74
 55. Halton Hurricanes (Canada #23) 88.66
-56. Phoenix Jr Coyotes (USA #33) 88.61
+56. Phoenix Jr Coyotes (USA #33) 88.63
 57. Compuware (USA #34) 88.57
 58. NJ Rockets (USA #35) 88.57
 59. Peterborough Jr Petes (Canada #24) 88.54
@@ -148,8 +149,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 86. Pittsburgh Predators (USA #52) 87.33
 87. Boston Jr Terriers (Elite) (USA #53) 87.31
 88. Kingston Jr Gaels (Canada #35) 87.29
-89. Chicago Fury (USA #54) 87.29
-90. Sudbury Wolves (Canada #36) 87.28
+89. Sudbury Wolves (Canada #36) 87.28
+90. Chicago Fury (USA #54) 87.27
 91. Seacoast Performance Academy (USA #55) 87.21
 92. South Shore Kings (Elite) (USA #56) 87.17
 93. Guelph Gryphons (Canada #37) 87.15
