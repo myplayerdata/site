@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 8:17 PM CT
+Updated: Fri Dec 4, 8:36 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -58,6 +58,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 2026-12-04 | Pittsburgh Predators 2, LA Jr Kings 1
 2026-12-04 | Belle Tire 0, Team Dallas 5
 2026-12-04 | Chicago Fury 1, Phoenix Jr Coyotes 3
+2026-12-04 | Victory Honda 2, Carolina Junior Canes 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -66,8 +67,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 3. Anaheim Jr Ducks (USA #3) 94.23
 4. Toronto Marlboros (Canada #1) 94.05
 5. Mid-Fairfield (USA #4) 93.44
-6. Little Caesars (USA #5) 93.18
-7. Woodbridge Wolfpack (USA #6) 93.05
+6. Little Caesars (USA #5) 93.19
+7. Woodbridge Wolfpack (USA #6) 93.06
 8. Toronto Jr Canadiens (Canada #2) 92.93
 9. Vaughan Kings (Canada #3) 92.75
 10. Syracuse Nationals (USA #7) 92.50
@@ -154,7 +155,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 91. Seacoast Performance Academy (USA #55) 87.21
 92. South Shore Kings (Elite) (USA #56) 87.17
 93. Guelph Gryphons (Canada #37) 87.15
-94. Victory Honda (USA #57) 87.09
+94. Victory Honda (USA #57) 87.11
 95. Mercer Chiefs (USA #58) 87.07
 96. CarShield (USA #59) 87.06
 97. Southeast Blades (USA #60) 87.05
@@ -162,7 +163,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 99. Team Wisconsin (USA #61) 86.74
 100. Oakland Jr Grizzlies (USA #62) 86.73
 101. North Bay Trappers (Canada #39) 86.52
-102. Carolina Junior Canes (USA #63) 86.44
+102. Carolina Junior Canes (USA #63) 86.43
 103. Cleveland Barons AA (USA #64) 86.39
 104. Ajax Pickering Raiders (Canada #40) 86.37
 105. Middlesex Icemen (Elite) (USA #65) 86.33

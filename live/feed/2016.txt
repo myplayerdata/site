@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 8:17 PM CT
+Updated: Fri Dec 4, 8:36 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -51,6 +51,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Quinte Red Devils 6, Cambridge Hawks 1
 2026-12-04 | Nepean Raiders AA 3, Halton Hurricanes 9
 2026-12-04 | Huron-Perth Lakers 9, Buffalo Regals (Lines) 0
+2026-12-04 | Markham Waxers 1, Peterborough Jr Petes 9
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -120,9 +121,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 64. Gloucester Rangers AA (Canada #32) 93.20
 65. Philadelphia Hockey Club (USA #33) 92.90
 66. Kingston Jr Gaels (Canada #33) 92.90
-67. Oakland Jr Grizzlies (USA #34) 92.73
-68. St Louis Knights 10U AA (USA #35) 92.70
-69. Peterborough Jr Petes (Canada #34) 92.70
+67. Peterborough Jr Petes (Canada #34) 92.82
+68. Oakland Jr Grizzlies (USA #34) 92.73
+69. St Louis Knights 10U AA (USA #35) 92.70
 70. Littleton Hawks (Black) 10U AA (USA #36) 92.60
 71. Rideau St Lawrence Kings AA (Canada #35) 92.60
 72. Tampa Bay Crunch 10U AA (USA #37) 92.50
@@ -132,8 +133,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 76. Casco Bay Mariners (USA #41) 92.30
 77. Markham Majors (Canada #36) 92.30
 78. Southern Tier Admirals (Canada #37) 92.21
-79. Amherst Knights (USA #42) 92.20
-80. Victory Honda (USA #43) 92.20
+79. Victory Honda (USA #42) 92.20
+80. Amherst Knights (USA #43) 92.20
 81. Madison Capitols (USA #44) 92.10
 82. Cambridge Hawks (Canada #38) 92.07
 83. Nashville Warriors 10U AA (USA #45) 92.00
@@ -207,10 +208,10 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 151. Toledo Cherokee 10U AA (USA #100) 88.60
 152. Tampa Bay Hockey Club 10U AA (USA #101) 88.60
 153. Florida Jr Panthers 10U AA (USA #102) 88.60
-154. Markham Waxers (Canada #52) 88.55
-155. Rochester Jr Americans (USA #103) 88.50
-156. Lehigh Valley Phantoms (USA #104) 88.50
-157. Lovell Winter Club (Elite) (USA #105) 88.50
+154. Rochester Jr Americans (USA #103) 88.50
+155. Lehigh Valley Phantoms (USA #104) 88.50
+156. Lovell Winter Club (Elite) (USA #105) 88.50
+157. Markham Waxers (Canada #52) 88.44
 158. St James HC 10U AA (USA #106) 88.40
 159. St Louis Sting 10U AA (USA #107) 88.30
 160. Team Maryland (USA #108) 88.30
