@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 11:13 PM CT
+Updated: Fri Dec 4, 11:36 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -31,6 +31,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Waterloo Wolves 7, Cambridge Hawks 0
 2026-12-04 | Windsor Jr Spitfires 3, London Jr Knights 2
 2026-12-04 | St Louis Blues 3, Chicago Reapers 2
+2026-12-04 | Toronto Marlboros 3, North York Rangers 1
+2026-12-04 | Indiana Elite 2, Chicago Mission 7
+2026-12-04 | Colorado Thunderbirds 9, Colorado Rampage 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -40,13 +43,13 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 4. Toronto Jr Canadiens (Canada #2) 95.61
 5. Bishop Kearney Selects (USA #3) 95.61
 6. Shattuck St Mary's (USA #4) 95.18
-7. Toronto Marlboros (Canada #3) 94.60
+7. Toronto Marlboros (Canada #3) 94.58
 8. Halton Hurricanes (Canada #4) 94.44
 9. Hamilton Steel (Canada #5) 94.35
 10. Little Caesars (USA #5) 94.33
 11. Chicago Reapers (USA #6) 94.22
 12. Oakland Jr Grizzlies (USA #7) 94.12
-13. Chicago Mission (USA #8) 94.00
+13. Chicago Mission (USA #8) 94.05
 14. York Simcoe Express (Canada #6) 93.44
 15. Mississauga Rebels (Canada #7) 93.42
 16. Woodbridge Wolfpack (USA #9) 93.42
@@ -67,7 +70,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 31. Ottawa Myers Automotive (Canada #15) 92.15
 32. Team Wisconsin (USA #17) 92.12
 33. Pittsburgh Vengeance (USA #18) 92.11
-34. North York Rangers (Canada #16) 92.01
+34. North York Rangers (Canada #16) 92.03
 35. Kingston Jr Gaels (Canada #17) 91.96
 36. Mississauga Senators (Canada #18) 91.96
 37. Notre Dame Hockey Academy (USA #19) 91.94
@@ -80,8 +83,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 44. HB Detroit (USA #24) 91.21
 45. Northeast Generals (USA #25) 91.08
 46. Neponset Valley River Rats (USA #26) 91.01
-47. Indiana Elite (USA #27) 90.99
-48. New Jersey Rockets (Premier) (USA #28) 90.98
+47. New Jersey Rockets (Premier) (USA #27) 90.98
+48. Indiana Elite (USA #28) 90.93
 49. Okanagan Hockey Colorado (USA #29) 90.90
 50. Southern Tier Admirals (Canada #21) 90.85
 51. Omaha Mastery (USA #30) 90.79
@@ -106,8 +109,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 70. Windy City Storm (USA #38) 89.77
 71. Northern CT Nor'Easter (USA #39) 89.72
 72. New Jersey Colonials (USA #40) 89.67
-73. Team North Dakota (USA #41) 89.53
-74. Colorado Thunderbirds (USA #42) 89.53
+73. Colorado Thunderbirds (USA #41) 89.64
+74. Team North Dakota (USA #42) 89.53
 75. Long Island Arrows (USA #43) 89.51
 76. Pittsburgh Stars (USA #44) 89.51
 77. Niagara North Stars (Canada #33) 89.50
@@ -173,8 +176,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 137. Philadelphia Revolution (USA #88) 86.30
 138. Mercer Chiefs (USA #89) 86.29
 139. Cleveland Barons (USA #90) 86.25
-140. Colorado Rampage (USA #91) 86.04
-141. Philadelphia Little Flyers (USA #92) 85.98
+140. Philadelphia Little Flyers (USA #91) 85.98
+141. Colorado Rampage (USA #92) 85.94
 142. Boston Jr Terriers (USA #93) 85.82
 143. Biggby Coffee (USA #94) 85.79
 144. Midwest Warriors (USA #95) 85.58
