@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Dec 5, 11:05 AM CT
+Updated: Sat Dec 5, 11:08 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -77,6 +77,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 2026-12-05 | Victory Honda 3, LA Jr Kings 5
 2026-12-05 | Brantford 99ers 3, North York Rangers 5
 2026-12-05 | Hamilton Steel 4, North Central Predators 1
+2026-12-05 | Team Dallas 3, Indiana Elite 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -190,7 +191,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 108. New Jersey Jr Titans (USA #68) 86.19
 109. North Central Predators (Canada #41) 86.14
 110. MN Polars (USA #69) 86.12
-111. Indiana Elite (USA #70) 86.08
+111. Indiana Elite (USA #70) 86.07
 112. Madison Capitols (USA #71) 86.02
 113. Rocky Mountain RoughRiders (USA #72) 85.96
 114. Philadelphia Little Flyers (USA #73) 85.92
