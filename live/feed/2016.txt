@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 6:09 PM CT
+Updated: Fri Dec 4, 6:20 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -42,6 +42,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Chicago Fury 4, London Jr Knights 1
 2026-12-04 | Toronto Nationals 2, Vaughan Kings 1
 2026-12-04 | Oakville Rangers 2, Toronto Red Wings 1
+2026-12-04 | Pittsburgh Penguins Elite (Laschon) 0, Hamilton Steel 7
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -100,11 +101,11 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 53. Barrie Colts (Canada #23) 93.60
 54. Toronto Reps (Canada #24) 93.60
 55. Sarnia-Lambton Jr Sting (Canada #25) 93.52
-56. Providence Capitals (Elite) (USA #31) 93.50
-57. Florida Alliance (USA #32) 93.50
-58. Chatham-Kent Cyclones (Canada #26) 93.50
-59. Central Ontario Wolves (Canada #27) 93.43
-60. Hamilton Steel (Canada #28) 93.31
+56. Hamilton Steel (Canada #26) 93.50
+57. Providence Capitals (Elite) (USA #31) 93.50
+58. Florida Alliance (USA #32) 93.50
+59. Chatham-Kent Cyclones (Canada #27) 93.50
+60. Central Ontario Wolves (Canada #28) 93.43
 61. Mississauga Senators (Canada #29) 93.30
 62. Halton Hurricanes (Canada #30) 93.25
 63. North York Rangers (Canada #31) 93.20
@@ -122,13 +123,13 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 75. Long Island Royals (USA #40) 92.40
 76. Casco Bay Mariners (USA #41) 92.30
 77. Markham Majors (Canada #36) 92.30
-78. Southern Tier Admirals (Canada #37) 92.20
+78. Southern Tier Admirals (Canada #37) 92.21
 79. Amherst Knights (USA #42) 92.20
 80. Victory Honda (USA #43) 92.20
 81. Cambridge Hawks (Canada #38) 92.20
-82. Pittsburgh Penguins Elite (Laschon) (USA #44) 92.18
-83. Madison Capitols (USA #45) 92.10
-84. Nashville Warriors 10U AA (USA #46) 92.00
+82. Madison Capitols (USA #44) 92.10
+83. Nashville Warriors 10U AA (USA #45) 92.00
+84. Pittsburgh Penguins Elite (Laschon) (USA #46) 91.97
 85. Boston Americans (USA #47) 91.80
 86. Chicago Jets (CSDHL) 10U AA (USA #48) 91.80
 87. Rochester Saints (USA #49) 91.70
