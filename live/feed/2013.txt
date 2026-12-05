@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 9:16 PM CT
+Updated: Fri Dec 4, 9:27 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -80,7 +80,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 14. Quinte Red Devils (Canada #6) 91.54
 15. Huron-Perth Lakers (Canada #7) 91.46
 16. Chicago Mission (USA #9) 91.33
-17. Nor'easters (USA #10) 91.20
+17. Nor'easters (USA #10) 91.21
 18. MN Moose (USA #11) 91.20
 19. Dallas Stars (USA #12) 91.14
 20. MN Grey Ducks (USA #13) 91.04
@@ -90,7 +90,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 24. Niagara North Stars (Canada #8) 90.73
 25. Toronto Red Wings (Canada #9) 90.70
 26. Colorado Thunderbirds (USA #17) 90.61
-27. MN Walleye (USA #18) 90.42
+27. MN Walleye (USA #18) 90.41
 28. Ottawa Myers Automotive (Canada #10) 90.35
 29. Ohio Jr Bluejackets (USA #19) 90.22
 30. Milwaukee Jr Admirals (USA #20) 90.03
@@ -112,7 +112,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 46. Eastern Ontario Wild (Canada #17) 89.14
 47. Markham Majors (Canada #18) 89.13
 48. Sun County Panthers (Canada #19) 89.12
-49. Bay State Breakers (USA #30) 89.06
+49. Bay State Breakers (USA #30) 89.07
 50. North Shore Whitecaps (Canada #20) 89.03
 51. Sarnia-Lambton Jr Sting (Canada #21) 89.03
 52. Buffalo Jr Sabres (USA #31) 88.95
@@ -132,7 +132,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 66. Burlington Eagles (Canada #27) 88.27
 67. Fox Motors (USA #40) 88.16
 68. Tampa Bay Jr Lightning (USA #41) 88.05
-69. PAL Islanders (USA #42) 88.01
+69. PAL Islanders (USA #42) 88.02
 70. Thunder Bay Kings (Canada #28) 87.98
 71. Don Mills Flyers (Canada #29) 87.94
 72. Barrie Colts (Canada #30) 87.91
@@ -198,7 +198,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 132. Top Gun (Elite) (USA #85) 84.98
 133. Florida Alliance (USA #86) 84.98
 134. Team Dallas (USA #87) 84.97
-135. Central Ontario Wolves (Canada #48) 84.92
+135. Central Ontario Wolves (Canada #48) 84.93
 136. Boston Americans (USA #88) 84.91
 137. Boston Advantage (Elite) (USA #89) 84.90
 138. Washington Little Capitals (USA #90) 84.83
