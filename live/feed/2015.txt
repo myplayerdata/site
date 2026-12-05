@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 2:56 PM CT
+Updated: Sat Dec 5, 3:12 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -73,14 +73,14 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 31. Philadelphia Little Flyers (USA #21) 90.72
 32. North Jersey Avalanche (USA #22) 90.68
 33. Philadelphia Hockey Club (USA #23) 90.64
-34. Vegas Jr Golden Knights (USA #24) 90.61
+34. Vegas Jr Golden Knights (USA #24) 90.62
 35. Oakland Jr Grizzlies (USA #25) 90.56
 36. Buffalo Jr Sabres (USA #26) 90.54
 37. Florida Alliance (USA #27) 90.54
 38. Guelph Gryphons (Canada #11) 90.51
 39. Barrie Colts (Canada #12) 90.49
-40. Toronto Reps (Canada #13) 90.39
-41. Phoenix Jr Coyotes (USA #28) 90.39
+40. Phoenix Jr Coyotes (USA #28) 90.39
+41. Toronto Reps (Canada #13) 90.39
 42. Toronto Nationals (Canada #14) 90.37
 43. Rochester Saints (USA #29) 90.31
 44. Mid-Fairfield Hockey Club (T1) (USA #30) 90.30
@@ -176,7 +176,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 134. PAL Jr Islanders (Orange) (USA #85) 85.43
 135. Belle Tire (USA #86) 85.42
 136. Team Maryland (USA #87) 85.41
-137. Boston Jr Terriers (T1-Platinum-White) (USA #88) 85.37
+137. Boston Jr Terriers (T1-Platinum-White) (USA #88) 85.38
 138. Minuteman Flames (T1-Platinum) (USA #89) 85.36
 139. Milwaukee Jr Admirals (USA #90) 85.35
 140. Boston Jr Eagles (T1) (USA #91) 85.13
@@ -188,5 +188,5 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 146. Nepean Raiders U12 AA (Canada #51) 84.37
 147. Northern CT Nor'Easter (USA #96) 84.31
 148. Soo Jr Greyhounds U12 AA (Canada #52) 84.12
-149. Tecumseh Shoreline Eagles U12 A (Canada #53) 80.77
+149. Tecumseh Shoreline Eagles U12 A (Canada #53) 80.78
 150. Burlington Raiders U12 A (Canada #54) 77.85

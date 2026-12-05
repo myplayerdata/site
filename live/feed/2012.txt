@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sat Dec 5, 2:56 PM CT
+Updated: Sat Dec 5, 3:12 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -67,6 +67,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 2026-12-05 | Biggby Coffee 2, Oakland Jr Grizzlies 0
 2026-12-05 | St. Louis Blues 3, Chicago Reapers 3
 2026-12-05 | Belle Tire 1, Victory Honda 4
+2026-12-05 | North Bay Trappers 1, Buffalo Regals 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -115,7 +116,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 43. Halton Hurricanes (Canada #20) 94.16
 44. Soo Jr Greyhounds (Canada #21) 94.05
 45. Dallas Stars Elite (USA #24) 93.95
-46. Ottawa Jr 67's (Canada #22) 93.94
+46. Ottawa Jr 67's (Canada #22) 93.93
 47. Barrie Colts (Canada #23) 93.93
 48. Neponset Valley River Rats (USA #25) 93.91
 49. MN Grey Ducks (USA #26) 93.88
@@ -163,7 +164,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 91. CDA Hockey Academy (Canada #44) 92.26
 92. MN Voyageurs (USA #48) 92.24
 93. Buffalo Jr Sabres (USA #49) 92.20
-94. North Bay Trappers (Canada #45) 92.18
+94. North Bay Trappers (Canada #45) 92.16
 95. Don Mills Flyers (Canada #46) 92.15
 96. Sarnia-Lambton Jr Sting (Canada #47) 92.14
 97. Markham Waxers (Canada #48) 92.10
@@ -179,13 +180,13 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 107. Middlesex Islanders East (Elite) (USA #58) 91.60
 108. MN Walleye (USA #59) 91.59
 109. Florida Surf (USA #60) 91.56
-110. Syracuse Nationals (USA #61) 91.54
+110. Syracuse Nationals (USA #61) 91.55
 111. Team Maryland (USA #62) 91.44
 112. Tri-Valley Bulls (14U AA) (USA #63) 91.32
 113. Grey Bruce Highlanders (Canada #50) 91.27
 114. Tampa Bay Jr Lightning (USA #64) 91.24
 115. Oakland Jr Grizzlies (USA #65) 91.20
-116. Sun County Panthers (Canada #51) 91.20
+116. Sun County Panthers (Canada #51) 91.19
 117. Quinte Red Devils (Canada #52) 91.05
 118. Team Dallas (USA #66) 91.04
 119. Boston Advantage (Elite) (USA #67) 91.00
@@ -198,8 +199,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 126. Fairmont Prep (Green) (USA #72) 90.72
 127. Pittsburgh Predators (USA #73) 90.70
 128. CarShield (USA #74) 90.68
-129. Cleveland Barons (USA #75) 90.65
-130. Buffalo Regals (USA #76) 90.64
+129. Buffalo Regals (USA #75) 90.66
+130. Cleveland Barons (USA #76) 90.65
 131. Southern Tier Admirals (Canada #55) 90.63
 132. Midwest Warriors (USA #77) 90.58
 133. Rochester Coalition (USA #78) 90.51
