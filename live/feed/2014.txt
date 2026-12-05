@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Fri Dec 4, 7:13 PM CT
+Updated: Fri Dec 4, 7:31 PM CT
 
 == GAMES THIS WEEKEND ==
 Sun 7:30 AM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor Training Center, Detroit, MI
@@ -36,12 +36,13 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 2026-12-04 | Toronto Nationals 2, London Jr Knights 1
 2026-12-04 | Markham Majors 3, Credit River Capitals 2
 2026-12-04 | Middlesex Islanders East (Elite) 2, Little Caesars 3
+2026-12-04 | North Bay Trappers 1, Ajax Pickering Raiders 6
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Middlesex Islanders East (Elite) (USA #1) 99.92
 2. Little Caesars (USA #2) 99.61
-3. Boston Advantage (Elite) (USA #3) 99.01
+3. Boston Advantage (Elite) (USA #3) 99.02
 4. Huron-Perth Lakers (Canada #1) 98.95
 5. Toronto Marlboros (Canada #2) 98.75
 6. Toronto Jr Canadiens (Canada #3) 98.50
@@ -120,11 +121,11 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 79. Kitchener Jr Rangers (Canada #34) 92.84
 80. Minuteman Flames (Elite) (USA #46) 92.84
 81. Calgary NWCAA Flames (Black) (Canada #35) 92.79
-82. Lovell Winter Club (Elite) (USA #47) 92.78
-83. Pittsburgh Predators (USA #48) 92.78
-84. Team Maryland (USA #49) 92.74
-85. Seacoast Spartans (T1-Platinum) (USA #50) 92.73
-86. Ajax Pickering Raiders (Canada #36) 92.70
+82. Pittsburgh Predators (USA #47) 92.78
+83. Lovell Winter Club (Elite) (USA #48) 92.78
+84. Ajax Pickering Raiders (Canada #36) 92.77
+85. Team Maryland (USA #49) 92.74
+86. Seacoast Spartans (T1-Platinum) (USA #50) 92.73
 87. Milwaukee Jr Admirals (USA #51) 92.70
 88. Vermont Jr Catamounts (Elite) (USA #52) 92.67
 89. Waterloo Wolves (Canada #37) 92.66
@@ -171,7 +172,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 130. Red Bank Generals (USA #79) 91.16
 131. Phoenix Jr Coyotes (USA #80) 91.14
 132. Rochester Saints (USA #81) 91.08
-133. North Central Predators (Canada #52) 91.05
+133. North Central Predators (Canada #52) 91.06
 134. North York Rangers (Canada #53) 91.01
 135. Assabet Valley Patriots (Elite) (USA #82) 91.00
 136. Middlesex Islanders West (T1-Platinum) (USA #83) 90.98
@@ -198,8 +199,8 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 157. Detroit Bulldogs 12U AA (USA #98) 89.92
 158. Gulf Coast Flames 12U AA (USA #99) 89.90
 159. Pittsburgh Vengeance (USA #100) 89.89
-160. North Bay Trappers (Canada #60) 89.88
-161. Eau Claire Mustangs 12U 1A (USA #101) 89.81
+160. Eau Claire Mustangs 12U 1A (USA #101) 89.81
+161. North Bay Trappers (Canada #60) 89.80
 162. Casco Bay Mariners (USA #102) 89.77
 163. Crimson HC (White) (USA #103) 89.76
 164. Music City Marauders (French) 12U AA (USA #104) 89.69

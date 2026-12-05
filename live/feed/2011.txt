@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 7:13 PM CT
+Updated: Fri Dec 4, 7:31 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -27,6 +27,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Biggby Coffee 1, Victory Honda 6
 2026-12-04 | HB Detroit 5, Compuware 2
 2026-12-04 | Little Caesars 2, Oakland Jr Grizzlies 1
+2026-12-04 | Buffalo Jr Sabres 3, Philadelphia Hockey Club 0
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -68,7 +69,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 36. Mississauga Senators (Canada #18) 91.96
 37. Notre Dame Hockey Academy (USA #19) 91.94
 38. London Jr Knights (Canada #19) 91.94
-39. Buffalo Jr Sabres (USA #20) 91.88
+39. Buffalo Jr Sabres (USA #20) 91.90
 40. North Jersey Avalanche (USA #21) 91.49
 41. Victory Honda (USA #22) 91.34
 42. Cape Cod Whalers (USA #23) 91.30
@@ -115,13 +116,13 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 83. San Jose Jr Sharks (USA #46) 89.33
 84. Ohio Blue Jackets (USA #47) 89.27
 85. Brantford 99ers (Canada #38) 89.27
-86. Philadelphia Hockey Club (USA #48) 89.26
+86. Philadelphia Hockey Club (USA #48) 89.25
 87. Anaheim Jr Ducks (USA #49) 89.24
 88. PAL Jr Islanders (USA #50) 89.20
 89. Toronto Reps (Canada #39) 89.19
 90. LA Jr Kings (USA #51) 89.16
-91. Tampa Bay Jr Lightning (USA #52) 89.13
-92. MN Lakers (USA #53) 89.13
+91. MN Lakers (USA #52) 89.13
+92. Tampa Bay Jr Lightning (USA #53) 89.13
 93. MN Moose (USA #54) 89.02
 94. North Bay Trappers (Canada #40) 89.01
 95. Toronto Titans (Canada #41) 88.95
