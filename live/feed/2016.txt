@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 1:41 PM CT
+Updated: Sat Dec 5, 1:46 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -71,6 +71,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | London Jr Knights 2, Biggby Coffee 2
 2026-12-05 | Vaughan Kings 3, Sarnia-Lambton Jr Sting 0
 2026-12-05 | Toronto Red Wings 3, Florida Surf 8
+2026-12-05 | Mississauga Rebels 2, North York Rangers 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -122,7 +123,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 46. Tampa Bay Jr Lightning (USA #26) 94.20
 47. Ajax Pickering Raiders (Canada #21) 94.00
 48. Carshield (USA #27) 93.90
-49. Mississauga Rebels (Canada #22) 93.81
+49. Mississauga Rebels (Canada #22) 93.82
 50. Washington Little Capitals (USA #28) 93.80
 51. Cleveland Barons (USA #29) 93.70
 52. Sarnia-Lambton Jr Sting (Canada #23) 93.66
@@ -136,8 +137,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 60. Halton Hurricanes (Canada #28) 93.36
 61. Central Ontario Wolves (Canada #29) 93.33
 62. Gloucester Rangers AA (Canada #30) 93.28
-63. North York Rangers (Canada #31) 93.20
-64. Mississauga Senators (Canada #32) 93.20
+63. Mississauga Senators (Canada #31) 93.20
+64. North York Rangers (Canada #32) 93.18
 65. Philadelphia Hockey Club (USA #33) 92.90
 66. Kingston Jr Gaels (Canada #33) 92.90
 67. Peterborough Jr Petes (Canada #34) 92.74

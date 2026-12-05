@@ -1,9 +1,9 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 1:41 PM CT
+Updated: Sat Dec 5, 1:46 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
-Sun 9:40 AM | #28 HB Detroit v #26 Chicago Mission | 
+Sun 9:40 AM | #29 HB Detroit v #26 Chicago Mission | 
 Sun 2:45 PM | #22 Toronto Red Wings v #21 Toronto Jr Canadiens | 
 Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals | 
 
@@ -31,12 +31,14 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-05 | Kitchener Jr Rangers 9, Amherst Knights 2
 2026-12-05 | Hamilton Steel 6, Cambridge Hawks 2
 2026-12-05 | Compuware 9U A 2, Macomb Mavericks 9U A 1
+2026-12-05 | Mississauga Rebels 0, Vaughan Kings 2
+2026-12-05 | Mississauga Senators 0, Toronto Marlboros 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Little Caesars (USA #1) 94.40
 2. Whitby Wildcats (Canada #1) 93.30
-3. Toronto Marlboros (Canada #2) 93.14
+3. Toronto Marlboros (Canada #2) 93.04
 4. Mid-Fairfield Hockey Club (Elite) (USA #2) 92.50
 5. Middlesex Islanders East (Elite) (USA #3) 92.30
 6. Cleveland Barons (USA #4) 91.60
@@ -61,17 +63,17 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 25. Ajax Pickering Raiders (Canada #13) 89.30
 26. Chicago Mission (USA #13) 89.00
 27. London Jr Knights (Canada #14) 88.90
-28. HB Detroit (USA #14) 88.70
-29. Woodbridge Wolfpack (USA #15) 88.70
-30. Vaughan Kings (Canada #15) 88.70
+28. Vaughan Kings (Canada #15) 88.74
+29. HB Detroit (USA #14) 88.70
+30. Woodbridge Wolfpack (USA #15) 88.70
 31. Guelph Gryphons (Canada #16) 88.70
 32. Boston Americans (USA #16) 88.60
 33. Buffalo Jr Sabres (OConnell) (USA #17) 88.60
 34. Team Illinois (USA #18) 88.50
 35. Carshield (USA #19) 88.40
 36. Fox Motors (USA #20) 88.30
-37. Toronto Reps (Canada #17) 88.26
-38. Niagara North Stars (Canada #18) 88.25
+37. Niagara North Stars (Canada #17) 88.25
+38. Toronto Reps (Canada #18) 88.25
 39. Barrie Colts (Canada #19) 88.21
 40. New Jersey Rockets (USA #21) 88.20
 41. North Jersey Avalanche (USA #22) 88.10
@@ -81,10 +83,10 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 45. Top Gun (Elite) (USA #26) 87.70
 46. Oakville Rangers (Canada #20) 87.60
 47. Brantford 99ers (Canada #21) 87.60
-48. Buffalo Regals (Leber) (USA #27) 87.50
-49. Victory Honda (USA #28) 87.50
-50. Mississauga Rebels (Canada #22) 87.50
-51. Mississauga Senators (Canada #23) 87.40
+48. Mississauga Senators (Canada #22) 87.53
+49. Buffalo Regals (Leber) (USA #27) 87.50
+50. Victory Honda (USA #28) 87.50
+51. Mississauga Rebels (Canada #23) 87.47
 52. Tampa Bulls 9U AA (USA #29) 87.30
 53. North York Rangers (Canada #24) 87.30
 54. Burlington Eagles (Canada #25) 87.30
