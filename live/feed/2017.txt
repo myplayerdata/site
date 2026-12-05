@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 2:08 PM CT
+Updated: Sat Dec 5, 2:24 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -34,6 +34,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-05 | Mississauga Rebels 0, Vaughan Kings 2
 2026-12-05 | Mississauga Senators 0, Toronto Marlboros 2
 2026-12-05 | Huron-Perth Lakers 2, Toronto Titans 5
+2026-12-05 | Credit River Capitals 3, Central Ontario Wolves 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -47,7 +48,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 8. Dallas Stars Elite (USA #5) 91.50
 9. Chicago Reapers (USA #6) 91.50
 10. Florida Alliance (USA #7) 90.40
-11. Central Ontario Wolves (Canada #4) 90.22
+11. Central Ontario Wolves (Canada #4) 90.12
 12. Boston Jr Terriers (Elite) (USA #8) 90.10
 13. Waterloo Wolves (Canada #5) 90.10
 14. Toronto Nationals (Canada #6) 89.97
@@ -100,9 +101,9 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 61. St Louis Blues (USA #35) 86.50
 62. Markham Waxers (Canada #27) 86.40
 63. Hamilton Steel (Canada #28) 86.29
-64. Peterborough Jr Petes (Canada #29) 86.23
-65. Grey Bruce Highlanders (Canada #30) 86.20
-66. Credit River Capitals (Canada #31) 86.16
+64. Credit River Capitals (Canada #29) 86.26
+65. Peterborough Jr Petes (Canada #30) 86.23
+66. Grey Bruce Highlanders (Canada #31) 86.20
 67. Wilmette Jr Trevians (CSDHL) 9U AA (USA #36) 86.10
 68. Providence Capitals (Elite) (USA #37) 86.10
 69. Battery Elite (USA #38) 85.90
