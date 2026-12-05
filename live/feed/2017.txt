@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 9:31 AM CT
+Updated: Sat Dec 5, 9:44 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -29,6 +29,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-04 | Ann Arbor Bombers 9U A 2, Naperville Sabres (CSDHL) 9U AA 7
 2026-12-05 | Toronto Titans 2, Credit River Capitals 2
 2026-12-05 | Kitchener Jr Rangers 9, Amherst Knights 2
+2026-12-05 | Hamilton Steel 6, Cambridge Hawks 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -94,7 +95,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 60. St Louis Blues (USA #35) 86.50
 61. Toronto Titans (Canada #26) 86.49
 62. Markham Waxers (Canada #27) 86.40
-63. Hamilton Steel (Canada #28) 86.28
+63. Hamilton Steel (Canada #28) 86.29
 64. Peterborough Jr Petes (Canada #29) 86.23
 65. Grey Bruce Highlanders (Canada #30) 86.20
 66. Credit River Capitals (Canada #31) 86.16
@@ -152,9 +153,9 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 118. Philadelphia Revolution (USA #70) 83.10
 119. Eastern Ontario Cobras U10 A (Canada #49) 83.10
 120. Naperville Sabres (CSDHL) 9U AA (USA #71) 83.08
-121. Cambridge Hawks (Canada #50) 82.92
-122. Rochester Jr Americans (USA #72) 82.90
-123. New York City Hockey Club (USA #73) 82.90
+121. Rochester Jr Americans (USA #72) 82.90
+122. New York City Hockey Club (USA #73) 82.90
+123. Cambridge Hawks (Canada #50) 82.90
 124. Southern Tier Admirals (Canada #51) 82.83
 125. Northern CT Nor'Easter (USA #74) 82.70
 126. Palmyra Black Knights (USA #75) 82.70
