@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Fri Dec 4, 11:44 PM CT
+Updated: Sat Dec 5, 12:38 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -23,6 +23,10 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-04 | Orchard Lake 9U A 4, Naperville Sabres (CSDHL) 9U AA 0
 2026-12-04 | Credit River Capitals 1, Huron-Perth Lakers 3
 2026-12-04 | Huron-Perth Lakers 1, Central Ontario Wolves 9
+2026-12-04 | Belle Tire (Lesko) 9U A 2, Ann Arbor Bombers 9U A 3
+2026-12-03 | Belle Tire (Lesko) 9U A 4, St Clair Shores Saints 9U A 2
+2026-12-04 | St Clair Shores Saints 9U A 2, Macomb Mavericks 9U A 5
+2026-12-04 | Ann Arbor Bombers 9U A 2, Naperville Sabres (CSDHL) 9U AA 7
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -96,7 +100,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 68. Providence Capitals (Elite) (USA #37) 86.10
 69. Battery Elite (USA #38) 85.90
 70. North Shore Whitecaps (Canada #32) 85.87
-71. Orchard Lake 9U A (USA #39) 85.80
+71. Orchard Lake 9U A (USA #39) 85.81
 72. Winnetka Warriors (CSDHL) 9U AA (USA #40) 85.80
 73. Pittsburgh Penguins Elite (Plocki) (USA #41) 85.80
 74. Pittsburgh Predators (#2) 9U AA (USA #42) 85.60
@@ -118,7 +122,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 90. PAL Jr Islanders (USA #50) 84.70
 91. Mid-Fairfield Hockey Club (T1) (USA #51) 84.60
 92. Ottawa Valley Silver Seven (Black) U10 A (Canada #41) 84.60
-93. Macomb Mavericks 9U A (USA #52) 84.55
+93. Macomb Mavericks 9U A (USA #52) 84.48
 94. St Louis Eagles 9U AA (USA #53) 84.40
 95. Glenview Stars (CSDHL) 9U AA (USA #54) 84.40
 96. Long Island Royals (USA #55) 84.30
@@ -145,7 +149,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 117. Lehigh Valley Phantoms (USA #69) 83.10
 118. Philadelphia Revolution (USA #70) 83.10
 119. Eastern Ontario Cobras U10 A (Canada #49) 83.10
-120. Naperville Sabres (CSDHL) 9U AA (USA #71) 82.96
+120. Naperville Sabres (CSDHL) 9U AA (USA #71) 83.08
 121. Cambridge Hawks (Canada #50) 82.92
 122. Rochester Jr Americans (USA #72) 82.90
 123. New York City Hockey Club (USA #73) 82.90
@@ -165,8 +169,8 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 137. Red Bank Generals (USA #85) 82.00
 138. Ashburn Xtreme 9U A (USA #86) 82.00
 139. West Seneca Wings (Gold) 9U AA (USA #87) 82.00
-140. Ann Arbor Bombers 9U A (USA #88) 81.90
-141. NY Dynamo (USA #89) 81.80
+140. NY Dynamo (USA #88) 81.80
+141. Ann Arbor Bombers 9U A (USA #89) 81.74
 142. Amherst Knights (USA #90) 81.74
 143. Rochester Rattlers (Purple) 9U A (USA #91) 81.70
 144. New England Bulldogs (USA #92) 81.70
@@ -190,8 +194,8 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 162. Philadelphia Flyers Elite (USA #110) 80.90
 163. Valley Jr Warriors (Elite) (USA #111) 80.90
 164. Long Island Gulls (USA #112) 80.80
-165. Montgomery Ice Devils (Upper-Gold) 9U A (USA #113) 80.70
-166. Belle Tire (Lesko) 9U A (USA #114) 80.70
+165. Belle Tire (Lesko) 9U A (USA #113) 80.74
+166. Montgomery Ice Devils (Upper-Gold) 9U A (USA #114) 80.70
 167. South Shore Dynamos (USA #115) 80.60
 168. Providence Capitals South (Ciresi) (USA #116) 80.60
 169. Minuteman Flames (T1-Platinum) (USA #117) 80.50
@@ -213,7 +217,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 185. Utica Jr Comets (USA #132) 79.50
 186. Milwaukee Jr Admirals (USA #133) 79.50
 187. Seaway Valley Rapids U10 A (Canada #54) 79.50
-188. St Clair Shores Saints 9U A (USA #134) 79.45
+188. St Clair Shores Saints 9U A (USA #134) 79.50
 189. Northwest Chargers (CSDHL) 9U AA (USA #135) 79.40
 190. New Jersey Colonials (USA #136) 79.30
 191. HB Detroit 9U A (USA #137) 79.30

@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 11:44 PM CT
+Updated: Sat Dec 5, 12:38 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -53,6 +53,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Huron-Perth Lakers 9, Buffalo Regals (Lines) 0
 2026-12-04 | Markham Waxers 1, Peterborough Jr Petes 9
 2026-12-04 | Markham Majors 5, Mississauga Senators 3
+2026-12-03 | Gloucester Rangers AA 8, Kanata Blazers AA 4
+2026-12-04 | Kanata Blazers AA 6, Upper Ottawa Valley Aces AA 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -117,8 +119,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 59. Sarnia-Lambton Jr Sting (Canada #27) 93.47
 60. Central Ontario Wolves (Canada #28) 93.43
 61. Halton Hurricanes (Canada #29) 93.39
-62. North York Rangers (Canada #30) 93.20
-63. Gloucester Rangers AA (Canada #31) 93.20
+62. Gloucester Rangers AA (Canada #30) 93.28
+63. North York Rangers (Canada #31) 93.20
 64. Mississauga Senators (Canada #32) 93.20
 65. Philadelphia Hockey Club (USA #33) 92.90
 66. Kingston Jr Gaels (Canada #33) 92.90
@@ -155,11 +157,11 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 97. Hartland Huskies (Black) 10U AA (USA #58) 91.40
 98. Brantford 99ers (Canada #40) 91.40
 99. Credit River Capitals (Canada #41) 91.30
-100. Crystal Lake Yellowjackets (CSDHL) 10U AA (USA #59) 91.20
-101. Kanata Blazers AA (Canada #42) 91.20
+100. Kanata Blazers AA (Canada #42) 91.20
+101. Crystal Lake Yellowjackets (CSDHL) 10U AA (USA #59) 91.20
 102. Assabet Valley Patriots (Elite) (USA #60) 91.10
 103. Sun County Panthers (Canada #43) 91.10
-104. Upper Ottawa Valley Aces AA (Canada #44) 91.00
+104. Upper Ottawa Valley Aces AA (Canada #44) 90.93
 105. New Hampshire Avalanche (Elite #1) (USA #61) 90.90
 106. Arizona Bobcats 10U AA (USA #62) 90.90
 107. San Jose Jr Sharks (#1) 10U A (USA #63) 90.90
