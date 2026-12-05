@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 10:04 PM CT
+Updated: Fri Dec 4, 11:13 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -84,10 +84,10 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 15. Huron-Perth Lakers (Canada #7) 91.46
 16. Chicago Mission (USA #9) 91.33
 17. Nor'easters (USA #10) 91.20
-18. MN Moose (USA #11) 91.20
+18. MN Moose (USA #11) 91.19
 19. Dallas Stars (USA #12) 91.13
 20. MN Grey Ducks (USA #13) 91.04
-21. Middlesex Islanders (USA #14) 90.98
+21. Middlesex Islanders (USA #14) 90.97
 22. Boston Jr Eagles (USA #15) 90.91
 23. Pittsburgh Penguins Elite (USA #16) 90.86
 24. Toronto Red Wings (Canada #8) 90.83
@@ -109,9 +109,9 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 40. Ottawa Valley Titans (Canada #13) 89.61
 41. York Simcoe Express (Canada #14) 89.47
 42. Windsor Jr Spitfires (Canada #15) 89.46
-43. Music City Marauders (USA #28) 89.41
+43. Music City Marauders (USA #28) 89.40
 44. Toronto Reps (Canada #16) 89.24
-45. MN Green Giants (USA #29) 89.23
+45. MN Green Giants (USA #29) 89.22
 46. Markham Majors (Canada #17) 89.16
 47. Eastern Ontario Wild (Canada #18) 89.14
 48. Sun County Panthers (Canada #19) 89.12
@@ -146,11 +146,11 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 77. Rochester Saints (USA #44) 87.74
 78. MN Blue Ox (USA #45) 87.72
 79. London Jr Knights (Canada #34) 87.71
-80. Springfield Jr Thunderbirds (Elite #1) (USA #46) 87.52
+80. Springfield Jr Thunderbirds (Elite #1) (USA #46) 87.51
 81. Minuteman Flames (USA #47) 87.51
 82. Vegas Jr Golden Knights (USA #48) 87.50
 83. Providence Capitals (USA #49) 87.42
-84. Florida Surf (USA #50) 87.42
+84. Florida Surf (USA #50) 87.41
 85. Team Illinois (USA #51) 87.40
 86. Pittsburgh Predators (USA #52) 87.32
 87. Boston Jr Terriers (Elite) (USA #53) 87.31
@@ -195,7 +195,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 126. Mississauga Senators (Canada #46) 85.27
 127. Pittsburgh Stars (USA #81) 85.19
 128. Cheektowaga Warriors (Red) (USA #82) 85.18
-129. Kitchener Jr Rangers (Canada #47) 85.09
+129. Kitchener Jr Rangers (Canada #47) 85.08
 130. Saginaw Jr Spirit (USA #83) 85.07
 131. Buffalo Regals (Elliott) (USA #84) 85.04
 132. Top Gun (Elite) (USA #85) 84.98
@@ -204,7 +204,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 135. Central Ontario Wolves (Canada #48) 84.92
 136. Boston Americans (USA #88) 84.91
 137. Boston Advantage (Elite) (USA #89) 84.90
-138. Washington Little Capitals (USA #90) 84.83
+138. Washington Little Capitals (USA #90) 84.82
 139. Detroit Bulldogs (Gold) (USA #91) 84.82
 140. Whitby Wildcats (Canada #49) 84.77
 141. Toledo Cherokee (USA #92) 84.69

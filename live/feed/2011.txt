@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 10:04 PM CT
+Updated: Fri Dec 4, 11:13 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -30,6 +30,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Buffalo Jr Sabres 3, Philadelphia Hockey Club 0
 2026-12-04 | Waterloo Wolves 7, Cambridge Hawks 0
 2026-12-04 | Windsor Jr Spitfires 3, London Jr Knights 2
+2026-12-04 | St Louis Blues 3, Chicago Reapers 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -43,7 +44,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 8. Halton Hurricanes (Canada #4) 94.44
 9. Hamilton Steel (Canada #5) 94.35
 10. Little Caesars (USA #5) 94.33
-11. Chicago Reapers (USA #6) 94.29
+11. Chicago Reapers (USA #6) 94.22
 12. Oakland Jr Grizzlies (USA #7) 94.12
 13. Chicago Mission (USA #8) 94.00
 14. York Simcoe Express (Canada #6) 93.44
@@ -55,7 +56,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 20. North Shore Whitecaps (Canada #10) 93.24
 21. Central Ontario Wolves (Canada #11) 93.24
 22. Middlesex Islanders East (Prep) (USA #11) 93.04
-23. St Louis Blues (USA #12) 92.88
+23. St Louis Blues (USA #12) 92.97
 24. Peterborough Jr Petes (Canada #12) 92.68
 25. Ottawa Jr 67's (Canada #13) 92.51
 26. Philadelphia Jr Flyers (USA #13) 92.49
