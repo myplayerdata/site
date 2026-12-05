@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2014 birth year (12U)
-Updated: Fri Dec 4, 5:59 PM CT
+Updated: Fri Dec 4, 6:05 PM CT
 
 == GAMES THIS WEEKEND ==
 Sun 7:30 AM | #1 Middlesex Islanders East (Elite) v #2 Little Caesars | Belfor Training Center, Detroit, MI
@@ -34,6 +34,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 2026-12-04 | Central Ontario Wolves 1, Waterloo Wolves 1
 2026-12-04 | Brantford 99ers 4, Upper Canada Cyclones 2
 2026-12-04 | Toronto Nationals 2, London Jr Knights 1
+2026-12-04 | Markham Majors 3, Credit River Capitals 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -41,7 +42,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 2. Little Caesars (USA #2) 99.58
 3. Boston Advantage (Elite) (USA #3) 99.05
 4. Huron-Perth Lakers (Canada #1) 98.99
-5. Toronto Marlboros (Canada #2) 98.79
+5. Toronto Marlboros (Canada #2) 98.80
 6. Toronto Jr Canadiens (Canada #3) 98.54
 7. Florida Alliance (USA #4) 98.30
 8. Boston Jr Eagles (Elite) (USA #5) 97.84
@@ -61,7 +62,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 22. Vaughan Kings (Canada #8) 95.99
 23. Toronto Nationals (Canada #9) 95.94
 24. Upper Canada Cyclones (Canada #10) 95.94
-25. Sun County Panthers (Canada #11) 95.90
+25. Sun County Panthers (Canada #11) 95.91
 26. South Fraser Alliance U13 AA (Canada #12) 95.85
 27. Florida Surf (USA #15) 95.77
 28. Vegas Jr Golden Knights (USA #16) 95.75
@@ -108,11 +109,11 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 69. Chicago Phantoms (USA #41) 93.25
 70. Mississauga Senators (Canada #29) 93.16
 71. Philadelphia Little Flyers (USA #42) 93.14
-72. Niagara North Stars (Canada #30) 93.12
-73. Burlington Eagles (Canada #31) 93.12
-74. Colorado Extreme (Black) 12U AA (USA #43) 93.12
-75. NY Dynamo (USA #44) 93.07
-76. Markham Majors (Canada #32) 93.07
+72. Burlington Eagles (Canada #30) 93.12
+73. Colorado Extreme (Black) 12U AA (USA #43) 93.12
+74. Niagara North Stars (Canada #31) 93.12
+75. Markham Majors (Canada #32) 93.08
+76. NY Dynamo (USA #44) 93.07
 77. CarShield (USA #45) 92.98
 78. Oakville Rangers (Canada #33) 92.89
 79. Kitchener Jr Rangers (Canada #34) 92.88
@@ -131,7 +132,7 @@ Sun 1:15 PM | #7 Florida Alliance v #16 St Louis Blues |
 92. Mid-Fairfield Hockey Club (T1) (USA #54) 92.62
 93. New Jersey Colonials (USA #55) 92.60
 94. Peterborough Jr Petes (Canada #39) 92.56
-95. Credit River Capitals (Canada #40) 92.48
+95. Credit River Capitals (Canada #40) 92.47
 96. Halton Hurricanes (Canada #41) 92.41
 97. Pittsburgh Penguins Elite (Snyder) (USA #56) 92.40
 98. Tri-Valley Blue Devils (#1) 12U AA (USA #57) 92.32
