@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 12:38 AM CT
+Updated: Sat Dec 5, 2:18 AM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -33,9 +33,9 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
-1. Toronto Jr Canadiens (Canada #1) 95.25
+1. Toronto Jr Canadiens (Canada #1) 95.24
 2. Little Caesars (USA #1) 95.12
-3. Don Mills Flyers (Canada #2) 94.57
+3. Don Mills Flyers (Canada #2) 94.56
 4. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.22
 5. Worcester Shamrocks (USA #3) 94.14
 6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.73
@@ -78,11 +78,11 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 43. Rochester Saints (USA #29) 90.32
 44. Mid-Fairfield Hockey Club (T1) (USA #30) 90.32
 45. Indiana Elite (USA #31) 90.17
-46. Niagara North Stars (Canada #15) 90.11
+46. Niagara North Stars (Canada #15) 90.10
 47. Burlington Eagles (Canada #16) 90.06
-48. Central Ontario Wolves (Canada #17) 89.97
+48. Central Ontario Wolves (Canada #17) 89.96
 49. Boston Jr Terriers (Elite) (USA #32) 89.95
-50. Mississauga Senators (Canada #18) 89.90
+50. Mississauga Senators (Canada #18) 89.89
 51. Oakville Rangers (Canada #19) 89.88
 52. Washington Little Capitals (USA #33) 89.86
 53. Kingston Jr Gaels (Canada #20) 89.84
@@ -90,17 +90,17 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 55. Ohio Blue Jackets (USA #34) 89.78
 56. Philadelphia Flyers Elite (USA #35) 89.65
 57. Anaheim Jr Ducks (#2) 11U AA (USA #36) 89.61
-58. Peterborough Jr Petes (Canada #22) 89.61
+58. Peterborough Jr Petes (Canada #22) 89.60
 59. Quinte Red Devils (Canada #23) 89.59
 60. Southern Tier Admirals (Canada #24) 89.54
 61. Madison Capitols (USA #37) 89.46
 62. Connecticut Jr Rangers (USA #38) 89.36
 63. Middlesex Islanders East (Elite) (USA #39) 89.35
-64. Upper Canada Cyclones (Canada #25) 89.28
+64. Upper Canada Cyclones (Canada #25) 89.27
 65. Valley Jr Warriors (Elite) (USA #40) 89.27
 66. Soo Jr Greyhounds (Canada #26) 89.24
 67. Eastern Ontario Wild (Canada #27) 89.17
-68. West Seneca Wings (Gold) 11U AA (USA #41) 89.16
+68. West Seneca Wings (Gold) 11U AA (USA #41) 89.15
 69. York Simcoe Express (Canada #28) 89.11
 70. Toronto Red Wings (Canada #29) 89.11
 71. Battle Creek Bombers 11U A (USA #42) 89.02
