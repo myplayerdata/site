@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 8:01 AM CT
+Updated: Sat Dec 5, 8:11 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -55,6 +55,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Markham Majors 5, Mississauga Senators 3
 2026-12-03 | Gloucester Rangers AA 8, Kanata Blazers AA 4
 2026-12-04 | Kanata Blazers AA 6, Upper Ottawa Valley Aces AA 4
+2026-12-05 | Elgin Middlesex Canucks 4, Florida Surf 7
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -68,9 +69,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 8. Top Gun (Elite) (USA #5) 97.60
 9. Vaughan Kings (Canada #4) 97.32
 10. Middlesex Islanders East (Elite) (USA #6) 97.10
-11. Florida Surf (USA #7) 96.79
+11. Florida Surf (USA #7) 96.87
 12. St Louis Blues (USA #8) 96.70
-13. Elgin Middlesex Canucks (Canada #5) 96.42
+13. Elgin Middlesex Canucks (Canada #5) 96.35
 14. Ottawa Valley Silver Seven AA (Canada #6) 96.30
 15. Bay State Breakers (Elite) (USA #9) 96.20
 16. Chicago Fury (USA #10) 96.12
