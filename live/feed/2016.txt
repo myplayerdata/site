@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 3:28 PM CT
+Updated: Sat Dec 5, 3:42 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -74,6 +74,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | Mississauga Rebels 2, North York Rangers 1
 2026-12-05 | Waterloo Wolves 1, Amherst Knights 3
 2026-12-05 | Markham Waxers 3, Hamilton Steel 10
+2026-12-05 | Niagara North Stars 7, Oakland Jr Grizzlies 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -103,7 +104,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 24. Oakville Rangers (Canada #10) 95.44
 25. Chicago Reapers (USA #15) 95.40
 26. Don Mills Flyers (Canada #11) 95.40
-27. Niagara North Stars (Canada #12) 95.17
+27. Niagara North Stars (Canada #12) 95.28
 28. London Jr Knights (Canada #13) 95.11
 29. LA Jr Kings (Voulelikas) 10U A (USA #16) 95.00
 30. Philadelphia Little Flyers (USA #17) 95.00
@@ -145,9 +146,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 66. Kingston Jr Gaels (Canada #33) 92.90
 67. Peterborough Jr Petes (Canada #34) 92.74
 68. St Louis Knights 10U AA (USA #34) 92.70
-69. Oakland Jr Grizzlies (USA #35) 92.68
-70. Littleton Hawks (Black) 10U AA (USA #36) 92.60
-71. Rideau St Lawrence Kings AA (Canada #35) 92.60
+69. Littleton Hawks (Black) 10U AA (USA #35) 92.60
+70. Rideau St Lawrence Kings AA (Canada #35) 92.60
+71. Oakland Jr Grizzlies (USA #36) 92.59
 72. Tampa Bay Crunch 10U AA (USA #37) 92.50
 73. Vegas Jr Golden Knights (USA #38) 92.50
 74. Phoenix Jr Coyotes (USA #39) 92.50
