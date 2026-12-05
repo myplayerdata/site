@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Dec 5, 4:24 PM CT
+Updated: Sat Dec 5, 4:30 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #2 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -87,6 +87,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 2026-12-05 | Dallas Stars 4, Cleveland Barons 5
 2026-12-05 | Toronto Nationals 4, Vaughan Kings 8
 2026-12-05 | Guelph Gryphons 3, Kingston Jr Gaels 4
+2026-12-05 | Nashville Jr. Predators 1, North Jersey Avalanche 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -109,7 +110,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 17. MN Moose (USA #10) 91.26
 18. Nor'easters (USA #11) 91.21
 19. Dallas Stars (USA #12) 91.14
-20. MN Grey Ducks (USA #13) 91.11
+20. MN Grey Ducks (USA #13) 91.12
 21. Middlesex Islanders (USA #14) 90.98
 22. Boston Jr Eagles (USA #15) 90.92
 23. Pittsburgh Penguins Elite (USA #16) 90.85
@@ -173,7 +174,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 81. Minuteman Flames (USA #47) 87.51
 82. Vegas Jr Golden Knights (USA #48) 87.46
 83. Florida Surf (USA #49) 87.43
-84. Providence Capitals (USA #50) 87.42
+84. Providence Capitals (USA #50) 87.43
 85. Team Illinois (USA #51) 87.41
 86. Pittsburgh Predators (USA #52) 87.39
 87. Kingston Jr Gaels (Canada #35) 87.35
@@ -209,7 +210,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 117. Omaha Mastery (USA #74) 85.86
 118. Boston Ice Dogs (Selects) (USA #75) 85.86
 119. Mississauga Rebels (Canada #44) 85.80
-120. North Jersey Avalanche (USA #76) 85.75
+120. North Jersey Avalanche (USA #76) 85.76
 121. Valley Forge Minutemen (USA #77) 85.72
 122. Westchester Express (Elite) (USA #78) 85.66
 123. Chicago Phantoms (USA #79) 85.63
@@ -240,5 +241,5 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 148. Greater Boston Jr Bruins (USA #97) 84.38
 149. Philadelphia Revolution (USA #98) 84.25
 150. Chatham-Kent Cyclones (Canada #52) 84.22
-151. Nashville Jr. Predators (USA #99) 84.12
-152. Yale Junior Bulldogs (USA #100) 84.11
+151. Yale Junior Bulldogs (USA #99) 84.11
+152. Nashville Jr. Predators (USA #100) 84.11
