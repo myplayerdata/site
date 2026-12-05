@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 6:37 PM CT
+Updated: Fri Dec 4, 6:51 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -26,6 +26,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Belle Tire 3, Fox Motors 5
 2026-12-04 | Biggby Coffee 1, Victory Honda 6
 2026-12-04 | HB Detroit 5, Compuware 2
+2026-12-04 | Little Caesars 2, Oakland Jr Grizzlies 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -38,9 +39,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 7. Toronto Marlboros (Canada #3) 94.60
 8. Halton Hurricanes (Canada #4) 94.44
 9. Hamilton Steel (Canada #5) 94.35
-10. Little Caesars (USA #5) 94.31
+10. Little Caesars (USA #5) 94.33
 11. Chicago Reapers (USA #6) 94.29
-12. Oakland Jr Grizzlies (USA #7) 94.15
+12. Oakland Jr Grizzlies (USA #7) 94.12
 13. Chicago Mission (USA #8) 94.00
 14. York Simcoe Express (Canada #6) 93.44
 15. Mississauga Rebels (Canada #7) 93.42
