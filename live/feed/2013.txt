@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Dec 5, 7:49 AM CT
+Updated: Sat Dec 5, 7:55 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -67,6 +67,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 2026-12-04 | Kuper Academy (Releve) (M15 D1) 2, Oakville Rangers 2
 2026-12-04 | Kuper Academy (Releve) (M15 D1) 2, Kingston Jr Gaels 1
 2026-12-05 | North Jersey Avalanche 1, Westchester Express (Elite) 0
+2026-12-05 | Colorado Rampage 1, Washington Little Capitals 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -112,7 +113,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 40. Ottawa Valley Titans (Canada #13) 89.61
 41. York Simcoe Express (Canada #14) 89.47
 42. Windsor Jr Spitfires (Canada #15) 89.46
-43. Music City Marauders (USA #28) 89.40
+43. Music City Marauders (USA #28) 89.41
 44. Toronto Reps (Canada #16) 89.24
 45. MN Green Giants (USA #29) 89.23
 46. Markham Majors (Canada #17) 89.16
@@ -122,7 +123,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 50. North Shore Whitecaps (Canada #20) 89.03
 51. Sarnia-Lambton Jr Sting (Canada #21) 89.03
 52. Buffalo Jr Sabres (USA #31) 88.95
-53. Long Island Royals (USA #32) 88.78
+53. Long Island Royals (USA #32) 88.77
 54. Upper Canada Cyclones (Canada #22) 88.73
 55. Halton Hurricanes (Canada #23) 88.67
 56. Phoenix Jr Coyotes (USA #33) 88.63
@@ -207,8 +208,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 135. Central Ontario Wolves (Canada #48) 84.92
 136. Boston Americans (USA #88) 84.91
 137. Boston Advantage (Elite) (USA #89) 84.90
-138. Washington Little Capitals (USA #90) 84.83
-139. Detroit Bulldogs (Gold) (USA #91) 84.82
+138. Detroit Bulldogs (Gold) (USA #90) 84.82
+139. Washington Little Capitals (USA #91) 84.82
 140. Whitby Wildcats (Canada #49) 84.77
 141. Toledo Cherokee (USA #92) 84.69
 142. Cambridge Hawks (Canada #50) 84.60
