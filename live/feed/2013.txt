@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Dec 5, 4:30 PM CT
+Updated: Sat Dec 5, 4:42 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #2 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -94,7 +94,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 1. MN Lakers (USA #1) 94.82
 2. Anaheim Jr Ducks (USA #2) 94.31
 3. Chicago Reapers (USA #3) 94.28
-4. Toronto Marlboros (Canada #1) 94.03
+4. Toronto Marlboros (Canada #1) 94.04
 5. Mid-Fairfield (USA #4) 93.44
 6. Little Caesars (USA #5) 93.18
 7. Woodbridge Wolfpack (USA #6) 93.06
@@ -122,9 +122,9 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 29. Ohio Jr Bluejackets (USA #19) 90.28
 30. Milwaukee Jr Admirals (USA #20) 90.06
 31. MN Loons (USA #21) 90.03
-32. HB Detroit (USA #22) 89.88
+32. HB Detroit (USA #22) 89.89
 33. Philadelphia Hockey Club (USA #23) 89.88
-34. Team North Dakota (USA #24) 89.87
+34. Team North Dakota (USA #24) 89.88
 35. Toronto Titans (Canada #11) 89.85
 36. Elgin Middlesex Canucks (Canada #12) 89.78
 37. Philadelphia Jr Flyers (USA #25) 89.71
@@ -143,7 +143,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 50. North Shore Whitecaps (Canada #20) 89.04
 51. Sarnia-Lambton Jr Sting (Canada #21) 89.03
 52. Buffalo Jr Sabres (USA #31) 88.88
-53. Long Island Royals (USA #32) 88.78
+53. Long Island Royals (USA #32) 88.79
 54. Upper Canada Cyclones (Canada #22) 88.74
 55. Phoenix Jr Coyotes (USA #33) 88.62
 56. Halton Hurricanes (Canada #23) 88.62
@@ -168,11 +168,11 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 75. Team Alaska (USA #43) 87.84
 76. Grey Bruce Highlanders (Canada #33) 87.82
 77. MN Blue Ox (USA #44) 87.79
-78. Rochester Saints (USA #45) 87.74
+78. Rochester Saints (USA #45) 87.75
 79. London Jr Knights (Canada #34) 87.70
-80. Springfield Jr Thunderbirds (Elite #1) (USA #46) 87.52
-81. Minuteman Flames (USA #47) 87.51
-82. Vegas Jr Golden Knights (USA #48) 87.46
+80. Springfield Jr Thunderbirds (Elite #1) (USA #46) 87.53
+81. Minuteman Flames (USA #47) 87.52
+82. Vegas Jr Golden Knights (USA #48) 87.47
 83. Florida Surf (USA #49) 87.43
 84. Providence Capitals (USA #50) 87.43
 85. Team Illinois (USA #51) 87.41
@@ -187,23 +187,23 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 94. Southeast Blades (USA #57) 87.09
 95. Mercer Chiefs (USA #58) 87.08
 96. CarShield (USA #59) 87.08
-97. Victory Honda (USA #60) 87.06
+97. Victory Honda (USA #60) 87.07
 98. Soo Jr Greyhounds (Canada #38) 86.94
 99. Team Wisconsin (USA #61) 86.77
 100. Oakland Jr Grizzlies (USA #62) 86.73
 101. North Bay Trappers (Canada #39) 86.57
 102. Carolina Junior Canes (USA #63) 86.55
 103. Cleveland Barons AA (USA #64) 86.40
-104. Ajax Pickering Raiders (Canada #40) 86.38
+104. Ajax Pickering Raiders (Canada #40) 86.39
 105. Middlesex Icemen (Elite) (USA #65) 86.34
 106. Florida Jr Panthers (USA #66) 86.33
 107. Wilkes Barre Scranton Knights (USA #67) 86.21
 108. New Jersey Jr Titans (USA #68) 86.21
 109. North Central Predators (Canada #41) 86.16
-110. MN Polars (USA #69) 86.13
+110. MN Polars (USA #69) 86.14
 111. Indiana Elite (USA #70) 86.09
 112. Madison Capitols (USA #71) 86.03
-113. Rocky Mountain RoughRiders (USA #72) 85.97
+113. Rocky Mountain RoughRiders (USA #72) 85.98
 114. Philadelphia Little Flyers (USA #73) 85.93
 115. Brantford 99ers (Canada #42) 85.92
 116. North York Rangers (Canada #43) 85.89
@@ -213,8 +213,8 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 120. North Jersey Avalanche (USA #76) 85.76
 121. Valley Forge Minutemen (USA #77) 85.72
 122. Westchester Express (Elite) (USA #78) 85.66
-123. Chicago Phantoms (USA #79) 85.63
-124. Okanagan (USA #80) 85.58
+123. Chicago Phantoms (USA #79) 85.64
+124. Okanagan (USA #80) 85.59
 125. Markham Waxers (Canada #45) 85.53
 126. Mississauga Senators (Canada #46) 85.29
 127. Pittsburgh Stars (USA #81) 85.20
@@ -241,5 +241,5 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 148. Greater Boston Jr Bruins (USA #97) 84.38
 149. Philadelphia Revolution (USA #98) 84.25
 150. Chatham-Kent Cyclones (Canada #52) 84.22
-151. Yale Junior Bulldogs (USA #99) 84.11
+151. Yale Junior Bulldogs (USA #99) 84.12
 152. Nashville Jr. Predators (USA #100) 84.11
