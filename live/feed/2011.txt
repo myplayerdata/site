@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 6:05 PM CT
+Updated: Fri Dec 4, 6:09 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -23,6 +23,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Buffalo Jr Sabres 5, Mid-Fairfield Hockey Club (National) 0
 2026-12-04 | North Jersey Avalanche 2, Masters Academy 6
 2026-12-04 | Tampa Bay Jr Lightning 3, Philadelphia Hockey Club 2
+2026-12-04 | Belle Tire 3, Fox Motors 5
+2026-12-04 | Biggby Coffee 1, Victory Honda 6
+2026-12-04 | HB Detroit 5, Compuware 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -66,10 +69,10 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 38. London Jr Knights (Canada #19) 91.94
 39. Buffalo Jr Sabres (USA #20) 91.88
 40. North Jersey Avalanche (USA #21) 91.49
-41. Victory Honda (USA #22) 91.36
+41. Victory Honda (USA #22) 91.34
 42. Cape Cod Whalers (USA #23) 91.30
 43. Ottawa Valley Titans (Canada #20) 91.24
-44. HB Detroit (USA #24) 91.22
+44. HB Detroit (USA #24) 91.21
 45. Northeast Generals (USA #25) 91.08
 46. Neponset Valley River Rats (USA #26) 91.01
 47. Indiana Elite (USA #27) 90.99
@@ -84,9 +87,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 56. Upper Canada Cyclones (Canada #24) 90.56
 57. Milwaukee Jr Admirals (USA #33) 90.56
 58. Sioux Falls Power (USA #34) 90.56
-59. Fox Motors (USA #35) 90.48
-60. Markham Waxers (Canada #25) 90.48
-61. Windsor Jr Spitfires (Canada #26) 90.47
+59. Markham Waxers (Canada #25) 90.48
+60. Windsor Jr Spitfires (Canada #26) 90.47
+61. Fox Motors (USA #35) 90.47
 62. Soo Jr Greyhounds (Canada #27) 90.46
 63. Eastern Ontario Wild (Canada #28) 90.38
 64. CarShield (USA #36) 90.26
@@ -134,11 +137,11 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 106. New Jersey Devils (USA #63) 88.25
 107. Kitchener Jr Rangers (Canada #44) 88.21
 108. Ajax Pickering Raiders (Canada #45) 88.17
-109. Belle Tire (USA #64) 88.04
+109. Belle Tire (USA #64) 88.05
 110. MN Polars (USA #65) 87.98
 111. Nashville Jr Predators (USA #66) 87.87
-112. Red Bank Generals (USA #67) 87.85
-113. Compuware (USA #68) 87.85
+112. Compuware (USA #67) 87.86
+113. Red Bank Generals (USA #68) 87.85
 114. Madison Capitols (USA #69) 87.74
 115. Sudbury Wolves (Canada #46) 87.70
 116. Yale Junior Bulldogs (National) (USA #70) 87.53
@@ -168,7 +171,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 140. Colorado Rampage (USA #91) 86.04
 141. Philadelphia Little Flyers (USA #92) 85.98
 142. Boston Jr Terriers (USA #93) 85.82
-143. Biggby Coffee (USA #94) 85.77
+143. Biggby Coffee (USA #94) 85.79
 144. Midwest Warriors (USA #95) 85.58
 145. Florida Surf (USA #96) 85.49
 146. Syracuse Nationals (USA #97) 85.38
