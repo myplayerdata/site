@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sat Dec 5, 3:18 PM CT
+Updated: Sat Dec 5, 3:28 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -68,6 +68,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 2026-12-05 | St. Louis Blues 3, Chicago Reapers 3
 2026-12-05 | Belle Tire 1, Victory Honda 4
 2026-12-05 | North Bay Trappers 1, Buffalo Regals 0
+2026-12-05 | West Seneca Wings (14U AA) 0, Kitchener Jr Rangers 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -116,7 +117,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 43. Halton Hurricanes (Canada #20) 94.16
 44. Soo Jr Greyhounds (Canada #21) 94.05
 45. Dallas Stars Elite (USA #24) 93.95
-46. Ottawa Jr 67's (Canada #22) 93.93
+46. Ottawa Jr 67's (Canada #22) 93.94
 47. Barrie Colts (Canada #23) 93.93
 48. Neponset Valley River Rats (USA #25) 93.91
 49. MN Grey Ducks (USA #26) 93.88
@@ -125,7 +126,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 52. Burnaby Winter Club Academy (Canada #25) 93.80
 53. Team North Dakota (USA #28) 93.80
 54. Masters Academy (USA #29) 93.68
-55. Kitchener Jr Rangers (Canada #26) 93.64
+55. Kitchener Jr Rangers (Canada #26) 93.65
 56. Thunder Bay Kings (Canada #27) 93.64
 57. St. Louis Blues (USA #30) 93.63
 58. North Shore Whitecaps (Canada #28) 93.58
@@ -186,7 +187,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 113. Grey Bruce Highlanders (Canada #50) 91.27
 114. Tampa Bay Jr Lightning (USA #64) 91.24
 115. Oakland Jr Grizzlies (USA #65) 91.20
-116. Sun County Panthers (Canada #51) 91.19
+116. Sun County Panthers (Canada #51) 91.20
 117. Quinte Red Devils (Canada #52) 91.05
 118. Team Dallas (USA #66) 91.04
 119. Boston Advantage (Elite) (USA #67) 91.00
