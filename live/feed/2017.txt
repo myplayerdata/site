@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 1:46 PM CT
+Updated: Sat Dec 5, 1:52 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -33,6 +33,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-05 | Compuware 9U A 2, Macomb Mavericks 9U A 1
 2026-12-05 | Mississauga Rebels 0, Vaughan Kings 2
 2026-12-05 | Mississauga Senators 0, Toronto Marlboros 2
+2026-12-05 | Huron-Perth Lakers 2, Toronto Titans 5
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -95,8 +96,8 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 57. Boston Jr Eagles (Elite) (USA #32) 87.10
 58. Jersey Hitmen (USA #33) 86.90
 59. Florida Surf (USA #34) 86.60
-60. St Louis Blues (USA #35) 86.50
-61. Toronto Titans (Canada #26) 86.49
+60. Toronto Titans (Canada #26) 86.51
+61. St Louis Blues (USA #35) 86.50
 62. Markham Waxers (Canada #27) 86.40
 63. Hamilton Steel (Canada #28) 86.29
 64. Peterborough Jr Petes (Canada #29) 86.23
@@ -135,7 +136,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 97. East Coast Wizards (Elite) (USA #56) 84.30
 98. Kingston Jr Gaels (Canada #42) 84.30
 99. Rideau St Lawrence Kings U10 A (Canada #43) 84.30
-100. Huron-Perth Lakers (Canada #44) 84.23
+100. Huron-Perth Lakers (Canada #44) 84.20
 101. Northern Express (CSDHL) 9U AA (USA #57) 84.20
 102. Philadelphia Little Flyers (USA #58) 84.10
 103. Halton Hurricanes (Canada #45) 84.10
