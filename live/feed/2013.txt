@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Dec 5, 11:59 AM CT
+Updated: Sat Dec 5, 12:03 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -79,6 +79,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 2026-12-05 | Hamilton Steel 4, North Central Predators 1
 2026-12-05 | Team Dallas 3, Indiana Elite 4
 2026-12-05 | Vegas Jr Golden Knights 1, Chicago Fury 2
+2026-12-05 | Southeast Blades 1, Phoenix Jr Coyotes 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -97,7 +98,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 13. Waterloo Wolves (Canada #5) 91.80
 14. Quinte Red Devils (Canada #6) 91.54
 15. Huron-Perth Lakers (Canada #7) 91.46
-16. Chicago Mission (USA #9) 91.35
+16. Chicago Mission (USA #9) 91.34
 17. MN Moose (USA #10) 91.26
 18. Nor'easters (USA #11) 91.21
 19. Dallas Stars (USA #12) 91.13
@@ -137,7 +138,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 53. Long Island Royals (USA #32) 88.78
 54. Upper Canada Cyclones (Canada #22) 88.74
 55. Halton Hurricanes (Canada #23) 88.67
-56. Phoenix Jr Coyotes (USA #33) 88.64
+56. Phoenix Jr Coyotes (USA #33) 88.62
 57. Compuware (USA #34) 88.57
 58. NJ Rockets (USA #35) 88.56
 59. Peterborough Jr Petes (Canada #24) 88.54
@@ -146,7 +147,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 62. New Jersey Colonials (USA #37) 88.44
 63. San Jose Jr Sharks (USA #38) 88.44
 64. Credit River Capitals (Canada #26) 88.39
-65. LA Jr Kings (USA #39) 88.31
+65. LA Jr Kings (USA #39) 88.30
 66. Burlington Eagles (Canada #27) 88.25
 67. Fox Motors (USA #40) 88.14
 68. Tampa Bay Jr Lightning (USA #41) 88.06
@@ -175,9 +176,9 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 91. Seacoast Performance Academy (USA #55) 87.21
 92. South Shore Kings (Elite) (USA #56) 87.18
 93. Guelph Gryphons (Canada #37) 87.17
-94. Mercer Chiefs (USA #57) 87.08
-95. CarShield (USA #58) 87.07
-96. Southeast Blades (USA #59) 87.07
+94. Southeast Blades (USA #57) 87.09
+95. Mercer Chiefs (USA #58) 87.08
+96. CarShield (USA #59) 87.07
 97. Victory Honda (USA #60) 87.06
 98. Soo Jr Greyhounds (Canada #38) 86.93
 99. Team Wisconsin (USA #61) 86.77

@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 11:59 AM CT
+Updated: Sat Dec 5, 12:03 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -36,8 +36,8 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Toronto Jr Canadiens (Canada #1) 95.25
-2. Little Caesars (USA #1) 95.13
-3. Don Mills Flyers (Canada #2) 94.57
+2. Little Caesars (USA #1) 95.12
+3. Don Mills Flyers (Canada #2) 94.56
 4. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.21
 5. Worcester Shamrocks (USA #3) 94.14
 6. Mid-Fairfield Hockey Club (Elite) (USA #4) 93.73
@@ -74,8 +74,8 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 37. Buffalo Jr Sabres (USA #27) 90.53
 38. Barrie Colts (Canada #11) 90.48
 39. Guelph Gryphons (Canada #12) 90.45
-40. Toronto Reps (Canada #13) 90.39
-41. Phoenix Jr Coyotes (USA #28) 90.38
+40. Phoenix Jr Coyotes (USA #28) 90.39
+41. Toronto Reps (Canada #13) 90.39
 42. Toronto Nationals (Canada #14) 90.36
 43. Rochester Saints (USA #29) 90.32
 44. Mid-Fairfield Hockey Club (T1) (USA #30) 90.31
@@ -129,7 +129,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 92. Buffalo Regals (USA #49) 87.90
 93. North York Rangers (Canada #44) 87.81
 94. Utica Jr Comets (USA #50) 87.71
-95. Markham Majors (Canada #45) 87.71
+95. Markham Majors (Canada #45) 87.70
 96. Windy City Storm (USA #51) 87.70
 97. Texas Tigers 11U AA (USA #52) 87.58
 98. NY Dynamo (USA #53) 87.41
@@ -175,7 +175,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 138. Minuteman Flames (T1-Platinum) (USA #89) 85.37
 139. Milwaukee Jr Admirals (USA #90) 85.35
 140. Boston Jr Eagles (T1) (USA #91) 85.14
-141. Greater Boston Jr Bruins (USA #92) 85.09
+141. Greater Boston Jr Bruins (USA #92) 85.08
 142. Palmyra Black Knights (USA #93) 85.03
 143. Sun County Panthers (Canada #50) 85.00
 144. Top Gun (McGuirk) (USA #94) 84.66

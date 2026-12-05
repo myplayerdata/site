@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 11:59 AM CT
+Updated: Sat Dec 5, 12:03 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -61,6 +61,8 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | Toronto Marlboros 5, Biggby Coffee 0
 2026-12-05 | Bay State Breakers (Elite) 11, South Shore Kings (Elite) 1
 2026-12-05 | Chicago Fury 3, Whitby Wildcats 6
+2026-12-05 | Kitchener Jr Rangers 3, Team Illinois 4
+2026-12-05 | Little Caesars 3, Oakville Rangers 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -70,7 +72,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 4. Toronto Marlboros (Canada #3) 98.24
 5. Buffalo Jr Sabres (USA #2) 98.15
 6. Mid-Fairfield Hockey Club (Elite) (USA #3) 97.90
-7. Team Illinois (USA #4) 97.84
+7. Team Illinois (USA #4) 97.80
 8. Top Gun (Elite) (USA #5) 97.60
 9. Vaughan Kings (Canada #4) 97.31
 10. Middlesex Islanders East (Elite) (USA #6) 97.10
@@ -85,11 +87,11 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 19. HB Detroit (USA #12) 95.78
 20. Boston Jr Eagles (Elite) (USA #13) 95.60
 21. Windsor Jr Spitfires (Canada #8) 95.54
-22. North Jersey Avalanche (USA #14) 95.50
-23. Kitchener Jr Rangers (Canada #9) 95.50
-24. Chicago Reapers (USA #15) 95.40
-25. Don Mills Flyers (Canada #10) 95.40
-26. Oakville Rangers (Canada #11) 95.35
+22. Kitchener Jr Rangers (Canada #9) 95.53
+23. North Jersey Avalanche (USA #14) 95.50
+24. Oakville Rangers (Canada #10) 95.44
+25. Chicago Reapers (USA #15) 95.40
+26. Don Mills Flyers (Canada #11) 95.40
 27. Niagara North Stars (Canada #12) 95.17
 28. London Jr Knights (Canada #13) 95.12
 29. LA Jr Kings (Voulelikas) 10U A (USA #16) 95.00
