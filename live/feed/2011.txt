@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Dec 5, 2:02 PM CT
+Updated: Sat Dec 5, 2:08 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -42,6 +42,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-05 | Philadelphia Hockey Club 5, Pittsburgh Predators 4
 2026-12-05 | Black Bear Academy 3, Yale Junior Bulldogs (National) 0
 2026-12-05 | Washington Little Capitals 3, PAL Jr Islanders 6
+2026-12-05 | Fox Motors 6, Biggby Coffee 1
+2026-12-05 | Little Caesars 7, Compuware 0
+2026-12-05 | Belle Tire 2, HB Detroit 8
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -54,7 +57,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 7. Toronto Marlboros (Canada #3) 94.58
 8. Halton Hurricanes (Canada #4) 94.44
 9. Hamilton Steel (Canada #5) 94.35
-10. Little Caesars (USA #5) 94.33
+10. Little Caesars (USA #5) 94.34
 11. Chicago Reapers (USA #6) 94.22
 12. Oakland Jr Grizzlies (USA #7) 94.12
 13. Chicago Mission (USA #8) 94.05
@@ -87,8 +90,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 40. North Jersey Avalanche (USA #21) 91.49
 41. Victory Honda (USA #22) 91.34
 42. Cape Cod Whalers (USA #23) 91.30
-43. Ottawa Valley Titans (Canada #20) 91.24
-44. HB Detroit (USA #24) 91.21
+43. HB Detroit (USA #24) 91.27
+44. Ottawa Valley Titans (Canada #20) 91.24
 45. Northeast Generals (USA #25) 91.08
 46. Neponset Valley River Rats (USA #26) 91.01
 47. New Jersey Rockets (Premier) (USA #27) 90.98
@@ -153,11 +156,11 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 106. New Jersey Devils (USA #63) 88.25
 107. Kitchener Jr Rangers (Canada #44) 88.21
 108. Ajax Pickering Raiders (Canada #45) 88.17
-109. Belle Tire (USA #64) 88.05
-110. MN Polars (USA #65) 87.98
+109. MN Polars (USA #64) 87.98
+110. Belle Tire (USA #65) 87.98
 111. Nashville Jr Predators (USA #66) 87.87
-112. Compuware (USA #67) 87.86
-113. Red Bank Generals (USA #68) 87.85
+112. Red Bank Generals (USA #67) 87.85
+113. Compuware (USA #68) 87.85
 114. Madison Capitols (USA #69) 87.74
 115. Sudbury Wolves (Canada #46) 87.70
 116. Washington Little Capitals (USA #70) 87.46
@@ -187,7 +190,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 140. Philadelphia Little Flyers (USA #91) 85.98
 141. Colorado Rampage (USA #92) 85.94
 142. Boston Jr Terriers (USA #93) 85.82
-143. Biggby Coffee (USA #94) 85.79
+143. Biggby Coffee (USA #94) 85.78
 144. Midwest Warriors (USA #95) 85.58
 145. Florida Surf (USA #96) 85.49
 146. Syracuse Nationals (USA #97) 85.38
