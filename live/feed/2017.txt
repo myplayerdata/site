@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 2:39 PM CT
+Updated: Sat Dec 5, 2:56 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -35,6 +35,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-05 | Mississauga Senators 0, Toronto Marlboros 2
 2026-12-05 | Huron-Perth Lakers 2, Toronto Titans 5
 2026-12-05 | Credit River Capitals 3, Central Ontario Wolves 4
+2026-12-05 | Amherst Knights 2, Hamilton Steel 15
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -100,7 +101,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 60. Toronto Titans (Canada #26) 86.51
 61. St Louis Blues (USA #35) 86.50
 62. Markham Waxers (Canada #27) 86.40
-63. Hamilton Steel (Canada #28) 86.29
+63. Hamilton Steel (Canada #28) 86.36
 64. Credit River Capitals (Canada #29) 86.26
 65. Peterborough Jr Petes (Canada #30) 86.23
 66. Grey Bruce Highlanders (Canada #31) 86.20
@@ -181,8 +182,8 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 141. Ann Arbor Bombers 9U A (USA #89) 81.74
 142. Rochester Rattlers (Purple) 9U A (USA #90) 81.70
 143. New England Bulldogs (USA #91) 81.70
-144. Amherst Knights (USA #92) 81.64
-145. Cleveland Barons 9U AA (USA #93) 81.60
+144. Cleveland Barons 9U AA (USA #92) 81.60
+145. Amherst Knights (USA #93) 81.57
 146. Cape Cod TA Seahawks (USA #94) 81.50
 147. Phoenix Jr Coyotes (USA #95) 81.40
 148. Chicago Jets (CSDHL) 9U AA (USA #96) 81.40
