@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Dec 5, 9:03 AM CT
+Updated: Sat Dec 5, 9:10 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -34,6 +34,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | Toronto Marlboros 3, North York Rangers 1
 2026-12-04 | Indiana Elite 2, Chicago Mission 7
 2026-12-04 | Colorado Thunderbirds 9, Colorado Rampage 0
+2026-12-05 | Pittsburgh Vengeance 9, Mid-Fairfield Hockey Club (National) 6
+2026-12-05 | Seacoast Performance Academy 3, Bishop Kearney Selects 4
+2026-12-05 | Ohio Blue Jackets 1, Tampa Bay Jr Lightning 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -41,7 +44,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2. Vaughan Kings (Canada #1) 95.95
 3. Mount St Charles Hockey Academy (USA #2) 95.65
 4. Toronto Jr Canadiens (Canada #2) 95.61
-5. Bishop Kearney Selects (USA #3) 95.61
+5. Bishop Kearney Selects (USA #3) 95.54
 6. Shattuck St Mary's (USA #4) 95.18
 7. Toronto Marlboros (Canada #3) 94.58
 8. Halton Hurricanes (Canada #4) 94.44
@@ -64,17 +67,17 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 25. Ottawa Jr 67's (Canada #13) 92.51
 26. Philadelphia Jr Flyers (USA #13) 92.49
 27. Boston Jr Eagles (USA #14) 92.36
-28. Palmyra Black Knights (USA #15) 92.29
-29. Seacoast Performance Academy (USA #16) 92.23
-30. Elgin Middlesex Canucks (Canada #14) 92.16
-31. Ottawa Myers Automotive (Canada #15) 92.15
-32. Team Wisconsin (USA #17) 92.12
-33. Pittsburgh Vengeance (USA #18) 92.11
+28. Seacoast Performance Academy (USA #15) 92.32
+29. Palmyra Black Knights (USA #16) 92.29
+30. Pittsburgh Vengeance (USA #17) 92.16
+31. Elgin Middlesex Canucks (Canada #14) 92.16
+32. Ottawa Myers Automotive (Canada #15) 92.15
+33. Team Wisconsin (USA #18) 92.12
 34. North York Rangers (Canada #16) 92.03
 35. Kingston Jr Gaels (Canada #17) 91.96
 36. Mississauga Senators (Canada #18) 91.96
 37. Notre Dame Hockey Academy (USA #19) 91.94
-38. Buffalo Jr Sabres (USA #20) 91.90
+38. Buffalo Jr Sabres (USA #20) 91.89
 39. London Jr Knights (Canada #19) 91.84
 40. North Jersey Avalanche (USA #21) 91.49
 41. Victory Honda (USA #22) 91.34
@@ -88,7 +91,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 49. Okanagan Hockey Colorado (USA #29) 90.90
 50. Southern Tier Admirals (Canada #21) 90.85
 51. Omaha Mastery (USA #30) 90.79
-52. Mid-Fairfield Hockey Club (National) (USA #31) 90.74
+52. Mid-Fairfield Hockey Club (National) (USA #31) 90.70
 53. Oakville Rangers (Canada #22) 90.64
 54. MN Blue Ox (USA #32) 90.60
 55. Chatham-Kent Cyclones (Canada #23) 90.57
@@ -120,15 +123,15 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 81. Guelph Gryphons (Canada #36) 89.37
 82. Whitby Wildcats (Canada #37) 89.34
 83. San Jose Jr Sharks (USA #46) 89.33
-84. Ohio Blue Jackets (USA #47) 89.27
-85. Brantford 99ers (Canada #38) 89.27
-86. Philadelphia Hockey Club (USA #48) 89.25
-87. Anaheim Jr Ducks (USA #49) 89.24
-88. PAL Jr Islanders (USA #50) 89.20
-89. Toronto Reps (Canada #39) 89.19
-90. LA Jr Kings (USA #51) 89.16
-91. MN Lakers (USA #52) 89.13
-92. Tampa Bay Jr Lightning (USA #53) 89.13
+84. Brantford 99ers (Canada #38) 89.27
+85. Philadelphia Hockey Club (USA #47) 89.25
+86. Anaheim Jr Ducks (USA #48) 89.24
+87. PAL Jr Islanders (USA #49) 89.20
+88. Tampa Bay Jr Lightning (USA #50) 89.20
+89. Ohio Blue Jackets (USA #51) 89.19
+90. Toronto Reps (Canada #39) 89.19
+91. LA Jr Kings (USA #52) 89.16
+92. MN Lakers (USA #53) 89.13
 93. MN Moose (USA #54) 89.02
 94. North Bay Trappers (Canada #40) 89.01
 95. Toronto Titans (Canada #41) 88.95

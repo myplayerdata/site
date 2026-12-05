@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sat Dec 5, 9:03 AM CT
+Updated: Sat Dec 5, 9:10 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -51,6 +51,8 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 2026-12-04 | St. Louis Blues 0, Chicago Reapers 3
 2026-12-04 | Florida Surf 7, St Louis Knights (14U AA) 4
 2026-12-04 | Markham Majors 3, Toronto Red Wings 0
+2026-12-05 | Buffalo Regals 0, Grey Bruce Highlanders 1
+2026-12-05 | Kitchener Jr Rangers 8, Cambridge Hawks 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -108,9 +110,9 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 52. Burnaby Winter Club Academy (Canada #24) 93.79
 53. Eastern Ontario Wild (Canada #25) 93.79
 54. Masters Academy (USA #29) 93.67
-55. Thunder Bay Kings (Canada #26) 93.63
-56. St. Louis Blues (USA #30) 93.57
-57. Kitchener Jr Rangers (Canada #27) 93.56
+55. Kitchener Jr Rangers (Canada #26) 93.64
+56. Thunder Bay Kings (Canada #27) 93.63
+57. St. Louis Blues (USA #30) 93.57
 58. North Shore Whitecaps (Canada #28) 93.56
 59. Peterborough Jr Petes (Canada #29) 93.54
 60. MN Moose (USA #31) 93.54
@@ -146,10 +148,10 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 90. MN Polars (USA #47) 92.26
 91. CDA Hockey Academy (Canada #44) 92.25
 92. MN Voyageurs (USA #48) 92.23
-93. North Bay Trappers (Canada #45) 92.20
+93. North Bay Trappers (Canada #45) 92.21
 94. Buffalo Jr Sabres (USA #49) 92.20
 95. Don Mills Flyers (Canada #46) 92.14
-96. Sarnia-Lambton Jr Sting (Canada #47) 92.11
+96. Sarnia-Lambton Jr Sting (Canada #47) 92.10
 97. Markham Waxers (Canada #48) 92.08
 98. Team Wisconsin (USA #50) 92.08
 99. Sylvania North Stars (USA #51) 92.03
@@ -165,13 +167,13 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 109. Florida Surf (USA #60) 91.55
 110. Team Maryland (USA #61) 91.43
 111. Syracuse Nationals (USA #62) 91.39
-112. Grey Bruce Highlanders (Canada #50) 91.33
+112. Grey Bruce Highlanders (Canada #50) 91.34
 113. Tri-Valley Bulls (14U AA) (USA #63) 91.31
 114. Tampa Bay Jr Lightning (USA #64) 91.23
-115. Sun County Panthers (Canada #51) 91.22
+115. Sun County Panthers (Canada #51) 91.21
 116. Oakland Jr Grizzlies (USA #65) 91.16
 117. Team Dallas (USA #66) 91.03
-118. Quinte Red Devils (Canada #52) 91.01
+118. Quinte Red Devils (Canada #52) 91.00
 119. Boston Advantage (Elite) (USA #67) 90.99
 120. Yale Jr Bulldogs (USA #68) 90.95
 121. Toronto Reps (Canada #53) 90.88
@@ -183,7 +185,7 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 127. Pittsburgh Predators (USA #73) 90.69
 128. CarShield (USA #74) 90.67
 129. Cleveland Barons (USA #75) 90.64
-130. Buffalo Regals (USA #76) 90.64
+130. Buffalo Regals (USA #76) 90.63
 131. Southern Tier Admirals (Canada #55) 90.62
 132. Midwest Warriors (USA #77) 90.57
 133. Rochester Coalition (USA #78) 90.48
@@ -204,9 +206,9 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 148. Anaheim Jr Ducks (USA #91) 89.18
 149. Central Ontario Wolves (Canada #58) 89.16
 150. Rocky Mountain RoughRiders (USA #92) 89.13
-151. Seattle Jr Kraken (USA #93) 88.96
-152. Providence Capitals (Elite) (USA #94) 88.96
-153. Cambridge Hawks (Canada #59) 88.91
+151. Providence Capitals (Elite) (USA #93) 88.96
+152. Seattle Jr Kraken (USA #94) 88.96
+153. Cambridge Hawks (Canada #59) 88.83
 154. Springfield Jr Thunderbirds (Elite #1) (USA #95) 88.82
 155. Middlesex Islanders East (Half) (USA #96) 88.78
 156. Timmins Jr Rock (Canada #60) 88.70
@@ -220,10 +222,10 @@ Sun 8:00 AM | #19 Nashville Jr. Predators v #1 Shattuck St Mary's |
 164. Long Island Royals (USA #104) 88.46
 165. New Hampshire Mountain Kings (USA #105) 88.30
 166. NY Dynamo (USA #106) 88.25
-167. New York Saints (USA #107) 88.24
+167. New York Saints (USA #107) 88.25
 168. California Bears (USA #108) 88.20
 169. Chicago Phantoms (USA #109) 88.07
-170. Sudbury Wolves (Canada #61) 88.04
+170. Sudbury Wolves (Canada #61) 88.05
 171. Ohio Prospects (USA #110) 88.00
 172. Carolina Jr Canes (USA #111) 87.66
 173. Mid-Fairfield (T1) (USA #112) 87.61

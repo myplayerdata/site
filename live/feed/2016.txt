@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 9:03 AM CT
+Updated: Sat Dec 5, 9:10 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -59,6 +59,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | HB Detroit 2, Sarnia-Lambton Jr Sting 5
 2026-12-05 | Toronto Jr Canadiens 8, Oakland Jr Grizzlies 1
 2026-12-05 | Toronto Marlboros 5, Biggby Coffee 0
+2026-12-05 | Bay State Breakers (Elite) 11, South Shore Kings (Elite) 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -76,7 +77,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 12. St Louis Blues (USA #8) 96.70
 13. Elgin Middlesex Canucks (Canada #5) 96.35
 14. Ottawa Valley Silver Seven AA (Canada #6) 96.30
-15. Bay State Breakers (Elite) (USA #9) 96.20
+15. Bay State Breakers (Elite) (USA #9) 96.23
 16. Chicago Fury (USA #10) 96.12
 17. Pittsburgh Penguins Elite (MacKinnon) (USA #11) 96.10
 18. Toronto Nationals (Canada #7) 95.82
@@ -186,7 +187,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 122. St Clair Shores Saints (Red) 10U AA (USA #73) 90.10
 123. San Diego Jr Gulls 10U A (USA #74) 90.00
 124. Kansas City Scouts 10U AA (USA #75) 90.00
-125. South Shore Kings (Elite) (USA #76) 90.00
+125. South Shore Kings (Elite) (USA #76) 89.97
 126. Saginaw Jr Spirit 10U AA (USA #77) 89.90
 127. Fox Motors (USA #78) 89.90
 128. Palm Beach Hawks 10U AA (USA #79) 89.90

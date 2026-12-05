@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 9:03 AM CT
+Updated: Sat Dec 5, 9:10 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -27,6 +27,8 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-03 | Belle Tire (Lesko) 9U A 4, St Clair Shores Saints 9U A 2
 2026-12-04 | St Clair Shores Saints 9U A 2, Macomb Mavericks 9U A 5
 2026-12-04 | Ann Arbor Bombers 9U A 2, Naperville Sabres (CSDHL) 9U AA 7
+2026-12-05 | Toronto Titans 2, Credit River Capitals 2
+2026-12-05 | Kitchener Jr Rangers 9, Amherst Knights 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -89,13 +91,13 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 57. Boston Jr Eagles (Elite) (USA #32) 87.10
 58. Jersey Hitmen (USA #33) 86.90
 59. Florida Surf (USA #34) 86.60
-60. Toronto Titans (Canada #26) 86.50
-61. St Louis Blues (USA #35) 86.50
+60. St Louis Blues (USA #35) 86.50
+61. Toronto Titans (Canada #26) 86.49
 62. Markham Waxers (Canada #27) 86.40
-63. Hamilton Steel (Canada #28) 86.27
+63. Hamilton Steel (Canada #28) 86.28
 64. Peterborough Jr Petes (Canada #29) 86.23
 65. Grey Bruce Highlanders (Canada #30) 86.20
-66. Credit River Capitals (Canada #31) 86.15
+66. Credit River Capitals (Canada #31) 86.16
 67. Wilmette Jr Trevians (CSDHL) 9U AA (USA #36) 86.10
 68. Providence Capitals (Elite) (USA #37) 86.10
 69. Battery Elite (USA #38) 85.90
@@ -103,9 +105,9 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 71. Orchard Lake 9U A (USA #39) 85.81
 72. Winnetka Warriors (CSDHL) 9U AA (USA #40) 85.80
 73. Pittsburgh Penguins Elite (Plocki) (USA #41) 85.80
-74. Pittsburgh Predators (#2) 9U AA (USA #42) 85.60
-75. Gloucester Rangers U10 A (Canada #33) 85.60
-76. Kitchener Jr Rangers (Canada #34) 85.58
+74. Kitchener Jr Rangers (Canada #33) 85.68
+75. Pittsburgh Predators (#2) 9U AA (USA #42) 85.60
+76. Gloucester Rangers U10 A (Canada #34) 85.60
 77. Great Lakes HC 9U AA (USA #43) 85.50
 78. Rochester Saints (USA #44) 85.50
 79. Chicago Stallions (CSDHL) 9U AA (USA #45) 85.30
@@ -171,9 +173,9 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 139. West Seneca Wings (Gold) 9U AA (USA #87) 82.00
 140. NY Dynamo (USA #88) 81.80
 141. Ann Arbor Bombers 9U A (USA #89) 81.74
-142. Amherst Knights (USA #90) 81.74
-143. Rochester Rattlers (Purple) 9U A (USA #91) 81.70
-144. New England Bulldogs (USA #92) 81.70
+142. Rochester Rattlers (Purple) 9U A (USA #90) 81.70
+143. New England Bulldogs (USA #91) 81.70
+144. Amherst Knights (USA #92) 81.64
 145. Cleveland Barons 9U AA (USA #93) 81.60
 146. Cape Cod TA Seahawks (USA #94) 81.50
 147. Phoenix Jr Coyotes (USA #95) 81.40
