@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Fri Dec 4, 9:27 PM CT
+Updated: Fri Dec 4, 9:49 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -28,6 +28,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-04 | HB Detroit 5, Compuware 2
 2026-12-04 | Little Caesars 2, Oakland Jr Grizzlies 1
 2026-12-04 | Buffalo Jr Sabres 3, Philadelphia Hockey Club 0
+2026-12-04 | Waterloo Wolves 7, Cambridge Hawks 0
+2026-12-04 | Windsor Jr Spitfires 3, London Jr Knights 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -68,8 +70,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 35. Kingston Jr Gaels (Canada #17) 91.96
 36. Mississauga Senators (Canada #18) 91.96
 37. Notre Dame Hockey Academy (USA #19) 91.94
-38. London Jr Knights (Canada #19) 91.94
-39. Buffalo Jr Sabres (USA #20) 91.90
+38. Buffalo Jr Sabres (USA #20) 91.90
+39. London Jr Knights (Canada #19) 91.84
 40. North Jersey Avalanche (USA #21) 91.49
 41. Victory Honda (USA #22) 91.34
 42. Cape Cod Whalers (USA #23) 91.30
@@ -89,8 +91,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 56. Upper Canada Cyclones (Canada #24) 90.56
 57. Milwaukee Jr Admirals (USA #33) 90.56
 58. Sioux Falls Power (USA #34) 90.56
-59. Markham Waxers (Canada #25) 90.48
-60. Windsor Jr Spitfires (Canada #26) 90.47
+59. Windsor Jr Spitfires (Canada #25) 90.56
+60. Markham Waxers (Canada #26) 90.48
 61. Fox Motors (USA #35) 90.47
 62. Soo Jr Greyhounds (Canada #27) 90.46
 63. Eastern Ontario Wild (Canada #28) 90.38

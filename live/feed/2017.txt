@@ -1,38 +1,50 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Fri Dec 4, 9:27 PM CT
+Updated: Fri Dec 4, 9:49 PM CT
 
 == GAMES THIS WEEKEND ==
-Fri 5:40 PM | #16 Toronto Nationals v #18 Toronto Red Wings | 
+Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
 Sun 9:40 AM | #28 HB Detroit v #26 Chicago Mission | 
-Sun 2:45 PM | #18 Toronto Red Wings v #22 Toronto Jr Canadiens | 
-Mon 5:55 PM | #22 Toronto Jr Canadiens v #16 Toronto Nationals | 
+Sun 2:45 PM | #22 Toronto Red Wings v #21 Toronto Jr Canadiens | 
+Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals | 
 
 == FINAL SCORES, LAST 4 DAYS ==
+2026-12-04 | Peterborough Jr Petes 7, North Shore Whitecaps 6
+2026-12-04 | Barrie Colts 10, York Simcoe Express 1
+2026-12-04 | Sun County Panthers 11, Windsor Jr Spitfires 3
+2026-12-04 | Toronto Marlboros 3, Toronto Reps 0
+2026-12-04 | Toronto Nationals 6, Toronto Red Wings 1
+2026-12-04 | St Clair Shores Saints 9U A 2, Compuware 9U A 7
+2026-12-03 | Orchard Lake 9U A 0, Macomb Mavericks 9U A 0
+2026-12-04 | Central Ontario Wolves 8, Toronto Titans 2
+2026-12-04 | Kitchener Jr Rangers 3, Hamilton Steel 3
+2026-12-04 | Amherst Knights 1, Cambridge Hawks 4
+2026-12-04 | Cambridge Hawks 1, Kitchener Jr Rangers 5
+2026-12-03 | Niagara North Stars 8, Southern Tier Admirals 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Little Caesars (USA #1) 94.40
 2. Whitby Wildcats (Canada #1) 93.30
-3. Toronto Marlboros (Canada #2) 93.20
+3. Toronto Marlboros (Canada #2) 93.14
 4. Mid-Fairfield Hockey Club (Elite) (USA #2) 92.50
 5. Middlesex Islanders East (Elite) (USA #3) 92.30
 6. Cleveland Barons (USA #4) 91.60
-7. Dallas Stars Elite (USA #5) 91.50
-8. Chicago Reapers (USA #6) 91.50
-9. Sun County Panthers (Canada #3) 91.50
+7. Sun County Panthers (Canada #3) 91.52
+8. Dallas Stars Elite (USA #5) 91.50
+9. Chicago Reapers (USA #6) 91.50
 10. Florida Alliance (USA #7) 90.40
-11. Boston Jr Terriers (Elite) (USA #8) 90.10
-12. Waterloo Wolves (Canada #4) 90.10
-13. Central Ontario Wolves (Canada #5) 90.10
-14. Pittsburgh Penguins Elite (Karbler) (USA #9) 89.90
-15. Quinte Red Devils (Canada #6) 89.90
-16. Toronto Nationals (Canada #7) 89.80
+11. Central Ontario Wolves (Canada #4) 90.18
+12. Boston Jr Terriers (Elite) (USA #8) 90.10
+13. Waterloo Wolves (Canada #5) 90.10
+14. Toronto Nationals (Canada #6) 89.97
+15. Pittsburgh Penguins Elite (Karbler) (USA #9) 89.90
+16. Quinte Red Devils (Canada #7) 89.90
 17. Elgin Middlesex Canucks (Canada #8) 89.70
-18. Toronto Red Wings (Canada #9) 89.70
-19. Don Mills Flyers (Canada #10) 89.60
-20. Bay State Breakers (Elite) (USA #10) 89.50
-21. Sarnia-Lambton Jr Sting (Canada #11) 89.50
-22. Toronto Jr Canadiens (Canada #12) 89.50
+18. Don Mills Flyers (Canada #9) 89.60
+19. Bay State Breakers (Elite) (USA #10) 89.50
+20. Sarnia-Lambton Jr Sting (Canada #10) 89.50
+21. Toronto Jr Canadiens (Canada #11) 89.50
+22. Toronto Red Wings (Canada #12) 89.49
 23. Chicago Fury (USA #11) 89.40
 24. Oakland Jr Grizzlies (USA #12) 89.30
 25. Ajax Pickering Raiders (Canada #13) 89.30
@@ -47,11 +59,11 @@ Mon 5:55 PM | #22 Toronto Jr Canadiens v #16 Toronto Nationals |
 34. Team Illinois (USA #18) 88.50
 35. Carshield (USA #19) 88.40
 36. Fox Motors (USA #20) 88.30
-37. New Jersey Rockets (USA #21) 88.20
-38. Toronto Reps (Canada #17) 88.20
-39. Niagara North Stars (Canada #18) 88.20
-40. North Jersey Avalanche (USA #22) 88.10
-41. Barrie Colts (Canada #19) 88.10
+37. Toronto Reps (Canada #17) 88.26
+38. Niagara North Stars (Canada #18) 88.25
+39. Barrie Colts (Canada #19) 88.21
+40. New Jersey Rockets (USA #21) 88.20
+41. North Jersey Avalanche (USA #22) 88.10
 42. Belle Tire (USA #23) 87.70
 43. Philadelphia Hockey Club (USA #24) 87.70
 44. Piney Pirates 9U AA (USA #25) 87.70
@@ -70,40 +82,40 @@ Mon 5:55 PM | #22 Toronto Jr Canadiens v #16 Toronto Nationals |
 57. Boston Jr Eagles (Elite) (USA #32) 87.10
 58. Jersey Hitmen (USA #33) 86.90
 59. Florida Surf (USA #34) 86.60
-60. Toronto Titans (Canada #26) 86.60
-61. St Louis Blues (USA #35) 86.50
+60. St Louis Blues (USA #35) 86.50
+61. Toronto Titans (Canada #26) 86.50
 62. Markham Waxers (Canada #27) 86.40
 63. Credit River Capitals (Canada #28) 86.30
-64. Hamilton Steel (Canada #29) 86.30
-65. Grey Bruce Highlanders (Canada #30) 86.20
-66. Peterborough Jr Petes (Canada #31) 86.20
+64. Hamilton Steel (Canada #29) 86.27
+65. Peterborough Jr Petes (Canada #30) 86.23
+66. Grey Bruce Highlanders (Canada #31) 86.20
 67. Wilmette Jr Trevians (CSDHL) 9U AA (USA #36) 86.10
 68. Providence Capitals (Elite) (USA #37) 86.10
 69. Battery Elite (USA #38) 85.90
-70. North Shore Whitecaps (Canada #32) 85.90
+70. North Shore Whitecaps (Canada #32) 85.87
 71. Winnetka Warriors (CSDHL) 9U AA (USA #39) 85.80
-72. Orchard Lake 9U A (USA #40) 85.80
-73. Pittsburgh Penguins Elite (Plocki) (USA #41) 85.80
+72. Pittsburgh Penguins Elite (Plocki) (USA #40) 85.80
+73. Orchard Lake 9U A (USA #41) 85.75
 74. Pittsburgh Predators (#2) 9U AA (USA #42) 85.60
 75. Gloucester Rangers U10 A (Canada #33) 85.60
-76. Great Lakes HC 9U AA (USA #43) 85.50
-77. Rochester Saints (USA #44) 85.50
-78. Kitchener Jr Rangers (Canada #34) 85.50
+76. Kitchener Jr Rangers (Canada #34) 85.58
+77. Great Lakes HC 9U AA (USA #43) 85.50
+78. Rochester Saints (USA #44) 85.50
 79. Chicago Stallions (CSDHL) 9U AA (USA #45) 85.30
-80. Windsor Jr Spitfires (Canada #35) 85.20
+80. Windsor Jr Spitfires (Canada #35) 85.17
 81. Cumberland Jr Grads U10 A (Canada #36) 85.10
 82. North Central Predators (Canada #37) 85.10
 83. Ottawa Sting U10 A (Canada #38) 85.00
-84. York Simcoe Express (Canada #39) 85.00
-85. Upper Ottawa Valley Aces U10 A (Canada #40) 85.00
-86. Top Gun (T1-Platinum) (USA #46) 84.90
+84. Upper Ottawa Valley Aces U10 A (Canada #39) 85.00
+85. Top Gun (T1-Platinum) (USA #46) 84.90
+86. York Simcoe Express (Canada #40) 84.83
 87. Lake County Vipers (CSDHL) 9U AA (USA #47) 84.80
 88. Tampa Bay Jr Lightning (USA #48) 84.80
 89. Saginaw Jr Spirit 9U A (USA #49) 84.70
 90. PAL Jr Islanders (USA #50) 84.70
 91. Mid-Fairfield Hockey Club (T1) (USA #51) 84.60
 92. Ottawa Valley Silver Seven (Black) U10 A (Canada #41) 84.60
-93. Macomb Mavericks 9U A (USA #52) 84.50
+93. Macomb Mavericks 9U A (USA #52) 84.54
 94. St Louis Eagles 9U AA (USA #53) 84.40
 95. Glenview Stars (CSDHL) 9U AA (USA #54) 84.40
 96. Long Island Royals (USA #55) 84.30
@@ -126,15 +138,15 @@ Mon 5:55 PM | #22 Toronto Jr Canadiens v #16 Toronto Nationals |
 113. Chicago Phantoms (USA #65) 83.40
 114. MassConn United (Elite) (USA #66) 83.40
 115. Boston Jr Eagles (T1) (USA #67) 83.40
-116. Compuware 9U A (USA #68) 83.20
+116. Compuware 9U A (USA #68) 83.25
 117. Lehigh Valley Phantoms (USA #69) 83.10
 118. Philadelphia Revolution (USA #70) 83.10
 119. Eastern Ontario Cobras U10 A (Canada #49) 83.10
 120. Naperville Sabres (CSDHL) 9U AA (USA #71) 83.00
-121. Rochester Jr Americans (USA #72) 82.90
-122. New York City Hockey Club (USA #73) 82.90
-123. Cambridge Hawks (Canada #50) 82.90
-124. Southern Tier Admirals (Canada #51) 82.90
+121. Cambridge Hawks (Canada #50) 82.92
+122. Rochester Jr Americans (USA #72) 82.90
+123. New York City Hockey Club (USA #73) 82.90
+124. Southern Tier Admirals (Canada #51) 82.83
 125. Northern CT Nor'Easter (USA #74) 82.70
 126. Palmyra Black Knights (USA #75) 82.70
 127. South Shore Kings (T1) (USA #76) 82.70
@@ -151,8 +163,8 @@ Mon 5:55 PM | #22 Toronto Jr Canadiens v #16 Toronto Nationals |
 138. Ashburn Xtreme 9U A (USA #86) 82.00
 139. West Seneca Wings (Gold) 9U AA (USA #87) 82.00
 140. Ann Arbor Bombers 9U A (USA #88) 81.90
-141. Amherst Knights (USA #89) 81.80
-142. NY Dynamo (USA #90) 81.80
+141. NY Dynamo (USA #89) 81.80
+142. Amherst Knights (USA #90) 81.74
 143. Rochester Rattlers (Purple) 9U A (USA #91) 81.70
 144. New England Bulldogs (USA #92) 81.70
 145. Cleveland Barons 9U AA (USA #93) 81.60
@@ -196,9 +208,9 @@ Mon 5:55 PM | #22 Toronto Jr Canadiens v #16 Toronto Nationals |
 183. Long Island Arrows (USA #130) 79.60
 184. Chicago Hawks (CSDHL) 9U AA (USA #131) 79.60
 185. Utica Jr Comets (USA #132) 79.50
-186. St Clair Shores Saints 9U A (USA #133) 79.50
-187. Milwaukee Jr Admirals (USA #134) 79.50
-188. Seaway Valley Rapids U10 A (Canada #54) 79.50
+186. Milwaukee Jr Admirals (USA #133) 79.50
+187. Seaway Valley Rapids U10 A (Canada #54) 79.50
+188. St Clair Shores Saints 9U A (USA #134) 79.45
 189. Northwest Chargers (CSDHL) 9U AA (USA #135) 79.40
 190. New Jersey Colonials (USA #136) 79.30
 191. HB Detroit 9U A (USA #137) 79.30

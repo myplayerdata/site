@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Fri Dec 4, 9:27 PM CT
+Updated: Fri Dec 4, 9:49 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -52,6 +52,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-04 | Nepean Raiders AA 3, Halton Hurricanes 9
 2026-12-04 | Huron-Perth Lakers 9, Buffalo Regals (Lines) 0
 2026-12-04 | Markham Waxers 1, Peterborough Jr Petes 9
+2026-12-04 | Markham Majors 5, Mississauga Senators 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -116,9 +117,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 59. Sarnia-Lambton Jr Sting (Canada #27) 93.47
 60. Central Ontario Wolves (Canada #28) 93.43
 61. Halton Hurricanes (Canada #29) 93.39
-62. Mississauga Senators (Canada #30) 93.30
-63. North York Rangers (Canada #31) 93.20
-64. Gloucester Rangers AA (Canada #32) 93.20
+62. North York Rangers (Canada #30) 93.20
+63. Gloucester Rangers AA (Canada #31) 93.20
+64. Mississauga Senators (Canada #32) 93.20
 65. Philadelphia Hockey Club (USA #33) 92.90
 66. Kingston Jr Gaels (Canada #33) 92.90
 67. Peterborough Jr Petes (Canada #34) 92.82
@@ -129,9 +130,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 72. Tampa Bay Crunch 10U AA (USA #37) 92.50
 73. Vegas Jr Golden Knights (USA #38) 92.50
 74. Phoenix Jr Coyotes (USA #39) 92.50
-75. Long Island Royals (USA #40) 92.40
-76. Casco Bay Mariners (USA #41) 92.30
-77. Markham Majors (Canada #36) 92.30
+75. Markham Majors (Canada #36) 92.41
+76. Long Island Royals (USA #40) 92.40
+77. Casco Bay Mariners (USA #41) 92.30
 78. Southern Tier Admirals (Canada #37) 92.21
 79. Victory Honda (USA #42) 92.20
 80. Amherst Knights (USA #43) 92.20
