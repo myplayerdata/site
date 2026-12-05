@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 12:03 PM CT
+Updated: Sat Dec 5, 1:36 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -63,6 +63,14 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | Chicago Fury 3, Whitby Wildcats 6
 2026-12-05 | Kitchener Jr Rangers 3, Team Illinois 4
 2026-12-05 | Little Caesars 3, Oakville Rangers 1
+2026-12-05 | Toronto Nationals 1, Buffalo Jr Sabres 1
+2026-12-05 | Cambridge Hawks 3, Nepean Raiders AA 3
+2026-12-05 | Halton Hurricanes 2, Quinte Red Devils 4
+2026-12-05 | Central Ontario Wolves 3, Huron-Perth Lakers 7
+2026-12-05 | Pittsburgh Penguins Elite (Laschon) 3, Peterborough Jr Petes 2
+2026-12-05 | London Jr Knights 2, Biggby Coffee 2
+2026-12-05 | Vaughan Kings 3, Sarnia-Lambton Jr Sting 0
+2026-12-05 | Toronto Red Wings 3, Florida Surf 8
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -70,20 +78,20 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2. Whitby Wildcats (Canada #1) 98.96
 3. Toronto Jr Canadiens (Canada #2) 98.32
 4. Toronto Marlboros (Canada #3) 98.24
-5. Buffalo Jr Sabres (USA #2) 98.15
+5. Buffalo Jr Sabres (USA #2) 98.07
 6. Mid-Fairfield Hockey Club (Elite) (USA #3) 97.90
 7. Team Illinois (USA #4) 97.80
 8. Top Gun (Elite) (USA #5) 97.60
-9. Vaughan Kings (Canada #4) 97.31
+9. Vaughan Kings (Canada #4) 97.29
 10. Middlesex Islanders East (Elite) (USA #6) 97.10
-11. Florida Surf (USA #7) 96.87
+11. Florida Surf (USA #7) 96.95
 12. St Louis Blues (USA #8) 96.70
 13. Elgin Middlesex Canucks (Canada #5) 96.35
 14. Ottawa Valley Silver Seven AA (Canada #6) 96.30
 15. Bay State Breakers (Elite) (USA #9) 96.23
 16. Chicago Fury (USA #10) 96.11
 17. Pittsburgh Penguins Elite (MacKinnon) (USA #11) 96.10
-18. Toronto Nationals (Canada #7) 95.82
+18. Toronto Nationals (Canada #7) 95.89
 19. HB Detroit (USA #12) 95.78
 20. Boston Jr Eagles (Elite) (USA #13) 95.60
 21. Windsor Jr Spitfires (Canada #8) 95.54
@@ -93,31 +101,31 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 25. Chicago Reapers (USA #15) 95.40
 26. Don Mills Flyers (Canada #11) 95.40
 27. Niagara North Stars (Canada #12) 95.17
-28. London Jr Knights (Canada #13) 95.12
+28. London Jr Knights (Canada #13) 95.11
 29. LA Jr Kings (Voulelikas) 10U A (USA #16) 95.00
 30. Philadelphia Little Flyers (USA #17) 95.00
 31. Toronto Titans (Canada #14) 94.90
 32. Chicago Mission (USA #18) 94.90
-33. Burlington Eagles (Canada #15) 94.80
-34. Huron-Perth Lakers (Canada #16) 94.80
+33. Huron-Perth Lakers (Canada #15) 94.88
+34. Burlington Eagles (Canada #16) 94.80
 35. Minuteman Flames (Elite) (USA #19) 94.70
-36. Biggby Coffee (USA #20) 94.66
+36. Biggby Coffee (USA #20) 94.67
 37. Woodbridge Wolfpack (USA #21) 94.60
 38. Long Island Gulls (USA #22) 94.60
 39. York Simcoe Express (Canada #17) 94.60
-40. Toronto Red Wings (Canada #18) 94.57
-41. New Jersey Rockets (USA #23) 94.50
+40. New Jersey Rockets (USA #23) 94.50
+41. Toronto Red Wings (Canada #18) 94.45
 42. Ohio Blue Jackets (USA #24) 94.30
 43. Waterloo Wolves (Canada #19) 94.29
-44. Boston Advantage (Elite) (USA #25) 94.20
-45. Tampa Bay Jr Lightning (USA #26) 94.20
-46. Quinte Red Devils (Canada #20) 94.18
+44. Quinte Red Devils (Canada #20) 94.22
+45. Boston Advantage (Elite) (USA #25) 94.20
+46. Tampa Bay Jr Lightning (USA #26) 94.20
 47. Ajax Pickering Raiders (Canada #21) 94.00
 48. Carshield (USA #27) 93.90
 49. Mississauga Rebels (Canada #22) 93.81
 50. Washington Little Capitals (USA #28) 93.80
 51. Cleveland Barons (USA #29) 93.70
-52. Sarnia-Lambton Jr Sting (Canada #23) 93.64
+52. Sarnia-Lambton Jr Sting (Canada #23) 93.66
 53. Boston Jr Terriers (Elite) (USA #30) 93.60
 54. Barrie Colts (Canada #24) 93.60
 55. Toronto Reps (Canada #25) 93.60
@@ -125,14 +133,14 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 57. Providence Capitals (Elite) (USA #31) 93.50
 58. Florida Alliance (USA #32) 93.50
 59. Chatham-Kent Cyclones (Canada #27) 93.50
-60. Central Ontario Wolves (Canada #28) 93.43
-61. Halton Hurricanes (Canada #29) 93.39
+60. Halton Hurricanes (Canada #28) 93.36
+61. Central Ontario Wolves (Canada #29) 93.33
 62. Gloucester Rangers AA (Canada #30) 93.28
 63. North York Rangers (Canada #31) 93.20
 64. Mississauga Senators (Canada #32) 93.20
 65. Philadelphia Hockey Club (USA #33) 92.90
 66. Kingston Jr Gaels (Canada #33) 92.90
-67. Peterborough Jr Petes (Canada #34) 92.82
+67. Peterborough Jr Petes (Canada #34) 92.74
 68. St Louis Knights 10U AA (USA #34) 92.70
 69. Oakland Jr Grizzlies (USA #35) 92.68
 70. Littleton Hawks (Black) 10U AA (USA #36) 92.60
@@ -147,9 +155,9 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 79. Victory Honda (USA #42) 92.20
 80. Amherst Knights (USA #43) 92.20
 81. Madison Capitols (USA #44) 92.10
-82. Cambridge Hawks (Canada #38) 92.07
-83. Nashville Warriors 10U AA (USA #45) 92.00
-84. Pittsburgh Penguins Elite (Laschon) (USA #46) 91.96
+82. Cambridge Hawks (Canada #38) 92.05
+83. Pittsburgh Penguins Elite (Laschon) (USA #45) 92.03
+84. Nashville Warriors 10U AA (USA #46) 92.00
 85. Boston Americans (USA #47) 91.80
 86. Chicago Jets (CSDHL) 10U AA (USA #48) 91.80
 87. Rochester Saints (USA #49) 91.70
@@ -160,7 +168,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 92. Northern CT Nor'Easter (USA #54) 91.60
 93. Belle Tire (USA #55) 91.50
 94. Dallas Stars Elite (USA #56) 91.50
-95. Nepean Raiders AA (Canada #39) 91.42
+95. Nepean Raiders AA (Canada #39) 91.45
 96. Compuware (USA #57) 91.40
 97. Hartland Huskies (Black) 10U AA (USA #58) 91.40
 98. Brantford 99ers (Canada #40) 91.40

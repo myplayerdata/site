@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Dec 5, 12:03 PM CT
+Updated: Sat Dec 5, 1:36 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -40,6 +40,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-05 | Guelph Gryphons 3, North Central Predators 3
 2026-12-05 | Masters Academy 3, Woodbridge Wolfpack 2
 2026-12-05 | Philadelphia Hockey Club 5, Pittsburgh Predators 4
+2026-12-05 | Black Bear Academy 3, Yale Junior Bulldogs (National) 0
+2026-12-05 | Washington Little Capitals 3, PAL Jr Islanders 6
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -129,7 +131,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 84. Philadelphia Hockey Club (USA #47) 89.29
 85. Brantford 99ers (Canada #38) 89.27
 86. Anaheim Jr Ducks (USA #48) 89.24
-87. PAL Jr Islanders (USA #49) 89.20
+87. PAL Jr Islanders (USA #49) 89.24
 88. Tampa Bay Jr Lightning (USA #50) 89.20
 89. Ohio Blue Jackets (USA #51) 89.19
 90. Toronto Reps (Canada #39) 89.19
@@ -158,13 +160,13 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 113. Red Bank Generals (USA #68) 87.85
 114. Madison Capitols (USA #69) 87.74
 115. Sudbury Wolves (Canada #46) 87.70
-116. Yale Junior Bulldogs (National) (USA #70) 87.53
-117. Washington Little Capitals (USA #71) 87.50
-118. Long Island Gulls (USA #72) 87.44
+116. Washington Little Capitals (USA #70) 87.46
+117. Long Island Gulls (USA #71) 87.44
+118. Yale Junior Bulldogs (National) (USA #72) 87.42
 119. NY Dynamo (USA #73) 87.31
-120. East Coast Wizards (USA #74) 87.27
-121. Providence Capitals (USA #75) 87.18
-122. Black Bear Academy (USA #76) 87.18
+120. Black Bear Academy (USA #74) 87.29
+121. East Coast Wizards (USA #75) 87.27
+122. Providence Capitals (USA #76) 87.18
 123. MN Loons (USA #77) 87.03
 124. Greater Boston Jr Bruins (USA #78) 87.02
 125. MN Green Giants (USA #79) 86.94
