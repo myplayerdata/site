@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2017 birth year ()
-Updated: Sat Dec 5, 10:01 AM CT
+Updated: Sat Dec 5, 10:16 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:40 PM | #14 Toronto Nationals v #22 Toronto Red Wings | 
@@ -30,6 +30,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 2026-12-05 | Toronto Titans 2, Credit River Capitals 2
 2026-12-05 | Kitchener Jr Rangers 9, Amherst Knights 2
 2026-12-05 | Hamilton Steel 6, Cambridge Hawks 2
+2026-12-05 | Compuware 9U A 2, Macomb Mavericks 9U A 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -103,7 +104,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 68. Providence Capitals (Elite) (USA #37) 86.10
 69. Battery Elite (USA #38) 85.90
 70. North Shore Whitecaps (Canada #32) 85.87
-71. Orchard Lake 9U A (USA #39) 85.81
+71. Orchard Lake 9U A (USA #39) 85.80
 72. Winnetka Warriors (CSDHL) 9U AA (USA #40) 85.80
 73. Pittsburgh Penguins Elite (Plocki) (USA #41) 85.80
 74. Kitchener Jr Rangers (Canada #33) 85.68
@@ -125,7 +126,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 90. PAL Jr Islanders (USA #50) 84.70
 91. Mid-Fairfield Hockey Club (T1) (USA #51) 84.60
 92. Ottawa Valley Silver Seven (Black) U10 A (Canada #41) 84.60
-93. Macomb Mavericks 9U A (USA #52) 84.48
+93. Macomb Mavericks 9U A (USA #52) 84.42
 94. St Louis Eagles 9U AA (USA #53) 84.40
 95. Glenview Stars (CSDHL) 9U AA (USA #54) 84.40
 96. Long Island Royals (USA #55) 84.30
@@ -148,7 +149,7 @@ Mon 5:55 PM | #21 Toronto Jr Canadiens v #14 Toronto Nationals |
 113. Chicago Phantoms (USA #65) 83.40
 114. MassConn United (Elite) (USA #66) 83.40
 115. Boston Jr Eagles (T1) (USA #67) 83.40
-116. Compuware 9U A (USA #68) 83.25
+116. Compuware 9U A (USA #68) 83.33
 117. Lehigh Valley Phantoms (USA #69) 83.10
 118. Philadelphia Revolution (USA #70) 83.10
 119. Eastern Ontario Cobras U10 A (Canada #49) 83.10

@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Dec 5, 10:01 AM CT
+Updated: Sat Dec 5, 10:16 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -39,6 +39,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-05 | Ohio Blue Jackets 1, Tampa Bay Jr Lightning 3
 2026-12-05 | Guelph Gryphons 3, North Central Predators 3
 2026-12-05 | Masters Academy 3, Woodbridge Wolfpack 2
+2026-12-05 | Philadelphia Hockey Club 5, Pittsburgh Predators 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -79,7 +80,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 35. Kingston Jr Gaels (Canada #17) 91.96
 36. Mississauga Senators (Canada #18) 91.96
 37. Notre Dame Hockey Academy (USA #19) 91.94
-38. Buffalo Jr Sabres (USA #20) 91.89
+38. Buffalo Jr Sabres (USA #20) 91.90
 39. London Jr Knights (Canada #19) 91.84
 40. North Jersey Avalanche (USA #21) 91.49
 41. Victory Honda (USA #22) 91.34
@@ -121,12 +122,12 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 77. Niagara North Stars (Canada #33) 89.50
 78. Toronto Red Wings (Canada #34) 89.44
 79. Huron-Perth Lakers (Canada #35) 89.40
-80. Pittsburgh Predators (USA #45) 89.37
-81. Whitby Wildcats (Canada #36) 89.34
+80. Whitby Wildcats (Canada #36) 89.34
+81. Pittsburgh Predators (USA #45) 89.34
 82. Guelph Gryphons (Canada #37) 89.33
 83. San Jose Jr Sharks (USA #46) 89.33
-84. Brantford 99ers (Canada #38) 89.27
-85. Philadelphia Hockey Club (USA #47) 89.25
+84. Philadelphia Hockey Club (USA #47) 89.29
+85. Brantford 99ers (Canada #38) 89.27
 86. Anaheim Jr Ducks (USA #48) 89.24
 87. PAL Jr Islanders (USA #49) 89.20
 88. Tampa Bay Jr Lightning (USA #50) 89.20

@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 10:01 AM CT
+Updated: Sat Dec 5, 10:16 AM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -31,6 +31,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 2026-12-04 | Toronto Marlboros 7, Toronto Nationals 2
 2026-12-04 | CarShield 1, Madison Capitols 6
 2026-12-05 | Soo Jr Greyhounds 4, Connecticut Jr Rangers 3
+2026-12-05 | Hamilton Steel 4, Ajax Pickering Raiders 1
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -50,7 +51,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 14. South Shore Kings (Elite) (USA #11) 92.64
 15. Biggby Coffee (USA #12) 92.41
 16. Providence Capitals (Elite) (USA #13) 92.33
-17. Whitby Wildcats (Canada #4) 92.32
+17. Whitby Wildcats (Canada #4) 92.31
 18. Florida Surf (USA #14) 92.18
 19. Cleveland Barons (USA #15) 91.98
 20. Elgin Middlesex Canucks (Canada #5) 91.96
@@ -119,7 +120,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 83. Huron-Perth Lakers (Canada #38) 88.51
 84. HB Detroit (USA #46) 88.44
 85. Ottawa Valley Titans (Canada #39) 88.44
-86. Hamilton Steel (Canada #40) 88.34
+86. Hamilton Steel (Canada #40) 88.40
 87. Sudbury Wolves (Canada #41) 88.23
 88. London Jr Knights (Green) U12 AA (Canada #42) 88.20
 89. Woodbridge Wolfpack (USA #47) 88.11
@@ -140,9 +141,9 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 104. North Central Predators (Canada #47) 87.07
 105. Brantford 99ers (Canada #48) 87.05
 106. Minuteman Flames (Elite) (USA #58) 87.05
-107. Ajax Pickering Raiders (Canada #49) 87.05
-108. New England Bulldogs (USA #59) 87.03
-109. Philadelphia Jr Flyers (USA #60) 87.01
+107. New England Bulldogs (USA #59) 87.03
+108. Philadelphia Jr Flyers (USA #60) 87.01
+109. Ajax Pickering Raiders (Canada #49) 86.99
 110. New York City Hockey Club (USA #61) 86.97
 111. New Jersey Devils (USA #62) 86.91
 112. Bay State Breakers (T1-Platinum) (USA #63) 86.89
