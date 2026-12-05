@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Fri Dec 4, 6:24 PM CT
+Updated: Fri Dec 4, 6:37 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #3 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -62,7 +62,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 4. Toronto Marlboros (Canada #1) 94.05
 5. Mid-Fairfield (USA #4) 93.44
 6. Little Caesars (USA #5) 93.21
-7. Woodbridge Wolfpack (USA #6) 93.05
+7. Woodbridge Wolfpack (USA #6) 93.06
 8. Toronto Jr Canadiens (Canada #2) 92.93
 9. Vaughan Kings (Canada #3) 92.74
 10. Syracuse Nationals (USA #7) 92.49
@@ -71,15 +71,15 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 13. Waterloo Wolves (Canada #5) 91.81
 14. Quinte Red Devils (Canada #6) 91.54
 15. Huron-Perth Lakers (Canada #7) 91.46
-16. Chicago Mission (USA #9) 91.33
+16. Chicago Mission (USA #9) 91.34
 17. Nor'easters (USA #10) 91.21
 18. MN Moose (USA #11) 91.20
-19. Dallas Stars (USA #12) 91.14
+19. Dallas Stars (USA #12) 91.15
 20. MN Grey Ducks (USA #13) 91.04
 21. Middlesex Islanders (USA #14) 90.98
-22. Boston Jr Eagles (USA #15) 90.91
+22. Boston Jr Eagles (USA #15) 90.92
 23. Pittsburgh Penguins Elite (USA #16) 90.86
-24. Niagara North Stars (Canada #8) 90.72
+24. Niagara North Stars (Canada #8) 90.73
 25. Toronto Red Wings (Canada #9) 90.70
 26. Colorado Thunderbirds (USA #17) 90.62
 27. MN Walleye (USA #18) 90.42
@@ -88,7 +88,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 30. Milwaukee Jr Admirals (USA #20) 90.04
 31. MN Loons (USA #21) 89.97
 32. Toronto Titans (Canada #11) 89.95
-33. HB Detroit (USA #22) 89.92
+33. HB Detroit (USA #22) 89.93
 34. Philadelphia Hockey Club (USA #23) 89.87
 35. Team North Dakota (USA #24) 89.80
 36. Elgin Middlesex Canucks (Canada #12) 89.78
@@ -114,7 +114,7 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 56. Halton Hurricanes (Canada #23) 88.66
 57. Phoenix Jr Coyotes (USA #34) 88.63
 58. Compuware (USA #35) 88.59
-59. NJ Rockets (USA #36) 88.56
+59. NJ Rockets (USA #36) 88.57
 60. Peterborough Jr Petes (Canada #24) 88.54
 61. Team Maryland (USA #37) 88.49
 62. Oakville Rangers (Canada #25) 88.46
@@ -142,8 +142,8 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 84. Florida Surf (USA #50) 87.43
 85. Team Illinois (USA #51) 87.42
 86. Boston Jr Terriers (Elite) (USA #52) 87.32
-87. Kingston Jr Gaels (Canada #35) 87.29
-88. Chicago Fury (USA #53) 87.29
+87. Chicago Fury (USA #53) 87.29
+88. Kingston Jr Gaels (Canada #35) 87.29
 89. Sudbury Wolves (Canada #36) 87.28
 90. Pittsburgh Predators (USA #54) 87.26
 91. Seacoast Performance Academy (USA #55) 87.21
@@ -177,14 +177,14 @@ Sat 1:00 PM | #12 Cleveland Barons v #19 Dallas Stars |
 119. Mississauga Rebels (Canada #44) 85.79
 120. North Jersey Avalanche (USA #76) 85.70
 121. Valley Forge Minutemen (USA #77) 85.69
-122. Westchester Express (Elite) (USA #78) 85.68
+122. Westchester Express (Elite) (USA #78) 85.67
 123. Chicago Phantoms (USA #79) 85.62
 124. Okanagan (USA #80) 85.58
 125. Markham Waxers (Canada #45) 85.51
-126. Mississauga Senators (Canada #46) 85.28
+126. Mississauga Senators (Canada #46) 85.29
 127. Pittsburgh Stars (USA #81) 85.19
 128. Cheektowaga Warriors (Red) (USA #82) 85.18
-129. Florida Alliance (USA #83) 85.16
+129. Florida Alliance (USA #83) 85.15
 130. Kitchener Jr Rangers (Canada #47) 85.09
 131. Saginaw Jr Spirit (USA #84) 85.07
 132. Buffalo Regals (Elliott) (USA #85) 85.04
