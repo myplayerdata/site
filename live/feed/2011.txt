@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Dec 5, 9:48 AM CT
+Updated: Sat Dec 5, 10:01 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -37,6 +37,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-05 | Pittsburgh Vengeance 9, Mid-Fairfield Hockey Club (National) 6
 2026-12-05 | Seacoast Performance Academy 3, Bishop Kearney Selects 4
 2026-12-05 | Ohio Blue Jackets 1, Tampa Bay Jr Lightning 3
+2026-12-05 | Guelph Gryphons 3, North Central Predators 3
+2026-12-05 | Masters Academy 3, Woodbridge Wolfpack 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -55,10 +57,10 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 13. Chicago Mission (USA #8) 94.05
 14. York Simcoe Express (Canada #6) 93.44
 15. Mississauga Rebels (Canada #7) 93.42
-16. Woodbridge Wolfpack (USA #9) 93.42
+16. Woodbridge Wolfpack (USA #9) 93.39
 17. Waterloo Wolves (Canada #8) 93.36
 18. Toronto Nationals (Canada #9) 93.34
-19. Masters Academy (USA #10) 93.25
+19. Masters Academy (USA #10) 93.29
 20. North Shore Whitecaps (Canada #10) 93.24
 21. Central Ontario Wolves (Canada #11) 93.24
 22. Middlesex Islanders East (Prep) (USA #11) 93.04
@@ -120,8 +122,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 78. Toronto Red Wings (Canada #34) 89.44
 79. Huron-Perth Lakers (Canada #35) 89.40
 80. Pittsburgh Predators (USA #45) 89.37
-81. Guelph Gryphons (Canada #36) 89.37
-82. Whitby Wildcats (Canada #37) 89.34
+81. Whitby Wildcats (Canada #36) 89.34
+82. Guelph Gryphons (Canada #37) 89.33
 83. San Jose Jr Sharks (USA #46) 89.33
 84. Brantford 99ers (Canada #38) 89.27
 85. Philadelphia Hockey Club (USA #47) 89.25
@@ -143,7 +145,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 101. Phoenix Jr Coyotes (USA #60) 88.57
 102. Queen City Royals (USA #61) 88.43
 103. Credit River Capitals (Canada #42) 88.39
-104. North Central Predators (Canada #43) 88.35
+104. North Central Predators (Canada #43) 88.39
 105. Rocky Mountain RoughRiders (USA #62) 88.26
 106. New Jersey Devils (USA #63) 88.25
 107. Kitchener Jr Rangers (Canada #44) 88.21
