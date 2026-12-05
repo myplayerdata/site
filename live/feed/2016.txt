@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 5:37 PM CT
+Updated: Sat Dec 5, 5:52 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -79,6 +79,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | Team Illinois 0, Little Caesars 10
 2026-12-05 | Florida Surf 2, Toronto Jr Canadiens 8
 2026-12-05 | Toronto Marlboros 4, Buffalo Jr Sabres 5
+2026-12-05 | Toronto Nationals 0, Whitby Wildcats 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -99,7 +100,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 15. Bay State Breakers (Elite) (USA #9) 96.23
 16. Chicago Fury (USA #10) 96.11
 17. Pittsburgh Penguins Elite (MacKinnon) (USA #11) 96.10
-18. Toronto Nationals (Canada #7) 95.89
+18. Toronto Nationals (Canada #7) 95.90
 19. HB Detroit (USA #12) 95.78
 20. Boston Jr Eagles (Elite) (USA #13) 95.60
 21. Windsor Jr Spitfires (Canada #8) 95.54
