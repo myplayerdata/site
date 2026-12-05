@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 7:09 AM CT
+Updated: Sat Dec 5, 7:21 AM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -34,7 +34,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
 1. Toronto Jr Canadiens (Canada #1) 95.24
-2. Little Caesars (USA #1) 95.12
+2. Little Caesars (USA #1) 95.13
 3. Don Mills Flyers (Canada #2) 94.56
 4. Pittsburgh Penguins Elite (Mueller) (USA #2) 94.22
 5. Worcester Shamrocks (USA #3) 94.14
@@ -78,7 +78,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 43. Rochester Saints (USA #29) 90.32
 44. Mid-Fairfield Hockey Club (T1) (USA #30) 90.32
 45. Indiana Elite (USA #31) 90.17
-46. Niagara North Stars (Canada #15) 90.10
+46. Niagara North Stars (Canada #15) 90.11
 47. Burlington Eagles (Canada #16) 90.06
 48. Central Ontario Wolves (Canada #17) 89.96
 49. Boston Jr Terriers (Elite) (USA #32) 89.95
@@ -100,7 +100,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 65. Valley Jr Warriors (Elite) (USA #40) 89.27
 66. Soo Jr Greyhounds (Canada #26) 89.24
 67. Eastern Ontario Wild (Canada #27) 89.17
-68. West Seneca Wings (Gold) 11U AA (USA #41) 89.15
+68. West Seneca Wings (Gold) 11U AA (USA #41) 89.16
 69. York Simcoe Express (Canada #28) 89.11
 70. Toronto Red Wings (Canada #29) 89.11
 71. Battle Creek Bombers 11U A (USA #42) 89.02
@@ -116,7 +116,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 81. Ottawa Jr 67's (Canada #37) 88.66
 82. Mount St Charles Jr Mounties (USA #45) 88.55
 83. Huron-Perth Lakers (Canada #38) 88.51
-84. HB Detroit (USA #46) 88.44
+84. HB Detroit (USA #46) 88.45
 85. Ottawa Valley Titans (Canada #39) 88.44
 86. Hamilton Steel (Canada #40) 88.34
 87. Sudbury Wolves (Canada #41) 88.23
@@ -137,7 +137,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 102. Long Island Royals (USA #56) 87.15
 103. Valley Forge Minutemen (USA #57) 87.10
 104. North Central Predators (Canada #47) 87.07
-105. Minuteman Flames (Elite) (USA #58) 87.05
+105. Minuteman Flames (Elite) (USA #58) 87.06
 106. Brantford 99ers (Canada #48) 87.05
 107. Ajax Pickering Raiders (Canada #49) 87.05
 108. New England Bulldogs (USA #59) 87.04
