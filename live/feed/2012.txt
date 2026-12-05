@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sat Dec 5, 5:15 PM CT
+Updated: Sat Dec 5, 5:20 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -72,6 +72,8 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 2026-12-05 | Nashville Jr. Predators 5, Shattuck St Mary's 1
 2026-12-05 | London Jr Knights 2, Pittsburgh Predators 1
 2026-12-05 | Thunder Bay Kings 3, Syracuse Nationals 2
+2026-12-05 | Fox Motors 3, Compuware 1
+2026-12-05 | North Central Predators 4, Timmins Jr Rock 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -123,9 +125,9 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 46. Ottawa Jr 67's (Canada #22) 93.94
 47. Barrie Colts (Canada #23) 93.93
 48. Neponset Valley River Rats (USA #25) 93.91
-49. Fox Motors (USA #26) 93.81
-50. Burnaby Winter Club Academy (Canada #24) 93.81
-51. Eastern Ontario Wild (Canada #25) 93.81
+49. Burnaby Winter Club Academy (Canada #24) 93.81
+50. Eastern Ontario Wild (Canada #25) 93.81
+51. Fox Motors (USA #26) 93.79
 52. MN Grey Ducks (USA #27) 93.76
 53. Masters Academy (USA #28) 93.69
 54. Team North Dakota (USA #29) 93.69
@@ -144,8 +146,8 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 67. Whitby Wildcats (Canada #33) 93.33
 68. Victory Honda (USA #35) 93.30
 69. Windy City Storm (USA #36) 93.28
-70. Upper Canada College (Canada #34) 93.27
-71. Ajax Pickering Raiders (Canada #35) 93.27
+70. Ajax Pickering Raiders (Canada #34) 93.27
+71. Upper Canada College (Canada #35) 93.27
 72. Okanagan (USA #37) 93.25
 73. Huron Perth Lakers (Canada #36) 93.25
 74. North Jersey Avalanche (USA #38) 93.23
@@ -153,7 +155,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 76. Washington Little Capitals (USA #39) 93.19
 77. Upper Canada Cyclones (Canada #38) 93.10
 78. London Jr Knights (Canada #39) 93.07
-79. Burlington Eagles (Canada #40) 93.04
+79. Burlington Eagles (Canada #40) 93.05
 80. Credit River Capitals (Canada #41) 93.00
 81. Guelph Gryphons (Canada #42) 92.91
 82. MN Blue Ox (USA #40) 92.89
@@ -161,7 +163,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 84. Pacific Coast Academy (Canada #43) 92.85
 85. Chicago Fury (USA #42) 92.83
 86. South Shore Kings Elite (USA #43) 92.76
-87. Pittsburgh Stars (USA #44) 92.59
+87. Pittsburgh Stars (USA #44) 92.60
 88. Milwaukee Jr Admirals (USA #45) 92.52
 89. Phoenix Jr Coyotes (USA #46) 92.34
 90. CDA Hockey Academy (Canada #44) 92.26
@@ -174,7 +176,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 97. Markham Waxers (Canada #48) 92.10
 98. Sylvania North Stars (USA #50) 92.05
 99. Team Wisconsin (USA #51) 92.05
-100. Florida Alliance (USA #52) 92.05
+100. Florida Alliance (USA #52) 92.04
 101. Jersey Hitmen (USA #53) 92.00
 102. Indiana Elite (USA #54) 91.87
 103. MN Loons (USA #55) 91.85
@@ -189,7 +191,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 112. Tri-Valley Bulls (14U AA) (USA #63) 91.32
 113. Grey Bruce Highlanders (Canada #50) 91.27
 114. Tampa Bay Jr Lightning (USA #64) 91.26
-115. Oakland Jr Grizzlies (USA #65) 91.21
+115. Oakland Jr Grizzlies (USA #65) 91.20
 116. Sun County Panthers (Canada #51) 91.20
 117. Quinte Red Devils (Canada #52) 91.05
 118. Team Dallas (USA #66) 91.04
@@ -199,13 +201,13 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 122. Belle Tire (USA #69) 90.88
 123. North Central Predators (Canada #54) 90.84
 124. Team Alaska (USA #70) 90.79
-125. Pittsburgh Predators (USA #71) 90.75
-126. Compuware (USA #72) 90.74
+125. Compuware (USA #71) 90.78
+126. Pittsburgh Predators (USA #72) 90.75
 127. Fairmont Prep (Green) (USA #73) 90.72
 128. CarShield (USA #74) 90.67
 129. Cleveland Barons (USA #75) 90.67
 130. Buffalo Regals (USA #76) 90.66
-131. Southern Tier Admirals (Canada #55) 90.62
+131. Southern Tier Admirals (Canada #55) 90.63
 132. Midwest Warriors (USA #77) 90.56
 133. Rochester Coalition (USA #78) 90.51
 134. New York City Hockey Club (USA #79) 90.29

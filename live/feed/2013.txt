@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sat Dec 5, 5:15 PM CT
+Updated: Sat Dec 5, 5:20 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #2 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -89,6 +89,8 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 2026-12-05 | Guelph Gryphons 3, Kingston Jr Gaels 4
 2026-12-05 | Nashville Jr. Predators 1, North Jersey Avalanche 3
 2026-12-05 | North York Rangers 6, Southern Tier Admirals 3
+2026-12-05 | North Central Predators 3, North Bay Trappers 1
+2026-12-05 | Cambridge Hawks 1, Halton Hurricanes 5
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -99,7 +101,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 5. Mid-Fairfield (USA #4) 93.44
 6. Little Caesars (USA #5) 93.18
 7. Woodbridge Wolfpack (USA #6) 93.06
-8. Toronto Jr Canadiens (Canada #2) 92.94
+8. Toronto Jr Canadiens (Canada #2) 92.95
 9. Vaughan Kings (Canada #3) 92.86
 10. Syracuse Nationals (USA #7) 92.50
 11. Cleveland Barons (USA #8) 92.17
@@ -138,7 +140,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 44. MN Green Giants (USA #29) 89.29
 45. Toronto Reps (Canada #16) 89.25
 46. Markham Majors (Canada #17) 89.17
-47. Eastern Ontario Wild (Canada #18) 89.15
+47. Eastern Ontario Wild (Canada #18) 89.14
 48. Sun County Panthers (Canada #19) 89.12
 49. Bay State Breakers (USA #30) 89.08
 50. North Shore Whitecaps (Canada #20) 89.04
@@ -147,7 +149,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 53. Long Island Royals (USA #32) 88.79
 54. Upper Canada Cyclones (Canada #22) 88.74
 55. Phoenix Jr Coyotes (USA #33) 88.62
-56. Halton Hurricanes (Canada #23) 88.62
+56. Halton Hurricanes (Canada #23) 88.61
 57. Compuware (USA #34) 88.57
 58. NJ Rockets (USA #35) 88.57
 59. Peterborough Jr Petes (Canada #24) 88.55
@@ -163,7 +165,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 69. PAL Islanders (USA #42) 88.03
 70. Thunder Bay Kings (Canada #28) 87.99
 71. Don Mills Flyers (Canada #29) 87.95
-72. Barrie Colts (Canada #30) 87.92
+72. Barrie Colts (Canada #30) 87.93
 73. Hamilton Steel (Canada #31) 87.92
 74. Ottawa Jr 67's (Canada #32) 87.88
 75. Team Alaska (USA #43) 87.84
@@ -178,7 +180,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 84. Providence Capitals (USA #50) 87.43
 85. Team Illinois (USA #51) 87.41
 86. Pittsburgh Predators (USA #52) 87.39
-87. Kingston Jr Gaels (Canada #35) 87.34
+87. Kingston Jr Gaels (Canada #35) 87.35
 88. Boston Jr Terriers (Elite) (USA #53) 87.32
 89. Chicago Fury (USA #54) 87.31
 90. Sudbury Wolves (Canada #36) 87.28
@@ -192,15 +194,15 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 98. Soo Jr Greyhounds (Canada #38) 86.94
 99. Team Wisconsin (USA #61) 86.77
 100. Oakland Jr Grizzlies (USA #62) 86.73
-101. North Bay Trappers (Canada #39) 86.57
-102. Carolina Junior Canes (USA #63) 86.55
+101. Carolina Junior Canes (USA #63) 86.55
+102. North Bay Trappers (Canada #39) 86.48
 103. Cleveland Barons AA (USA #64) 86.40
 104. Ajax Pickering Raiders (Canada #40) 86.39
 105. Middlesex Icemen (Elite) (USA #65) 86.34
 106. Florida Jr Panthers (USA #66) 86.33
-107. Wilkes Barre Scranton Knights (USA #67) 86.21
-108. New Jersey Jr Titans (USA #68) 86.21
-109. North Central Predators (Canada #41) 86.16
+107. North Central Predators (Canada #41) 86.22
+108. Wilkes Barre Scranton Knights (USA #67) 86.21
+109. New Jersey Jr Titans (USA #68) 86.21
 110. MN Polars (USA #69) 86.14
 111. Indiana Elite (USA #70) 86.09
 112. Madison Capitols (USA #71) 86.03

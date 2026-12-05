@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 5:15 PM CT
+Updated: Sat Dec 5, 5:20 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #14 South Shore Kings (Elite) | 
@@ -38,6 +38,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 2026-12-05 | Connecticut Jr Rangers 0, Southern Tier Admirals 4
 2026-12-05 | Ajax Pickering Raiders 1, Soo Jr Greyhounds 1
 2026-12-05 | Brantford 99ers 0, Niagara North Stars 4
+2026-12-05 | Kingston Jr Gaels 5, Sarnia-Lambton Jr Sting 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -76,7 +77,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 33. Philadelphia Hockey Club (USA #23) 90.64
 34. Vegas Jr Golden Knights (USA #24) 90.62
 35. Oakland Jr Grizzlies (USA #25) 90.56
-36. Buffalo Jr Sabres (USA #26) 90.54
+36. Buffalo Jr Sabres (USA #26) 90.55
 37. Florida Alliance (USA #27) 90.54
 38. Guelph Gryphons (Canada #11) 90.51
 39. Barrie Colts (Canada #12) 90.49
@@ -84,7 +85,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 41. Toronto Reps (Canada #13) 90.39
 42. Toronto Nationals (Canada #14) 90.37
 43. Rochester Saints (USA #29) 90.31
-44. Mid-Fairfield Hockey Club (T1) (USA #30) 90.30
+44. Mid-Fairfield Hockey Club (T1) (USA #30) 90.31
 45. Indiana Elite (USA #31) 90.17
 46. Niagara North Stars (Canada #15) 90.14
 47. Burlington Eagles (Canada #16) 90.07
@@ -93,11 +94,11 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 50. Boston Jr Terriers (Elite) (USA #32) 89.93
 51. Oakville Rangers (Canada #19) 89.90
 52. Washington Little Capitals (USA #33) 89.85
-53. Halton Hurricanes (Canada #20) 89.82
-54. Ohio Blue Jackets (USA #34) 89.78
-55. Kingston Jr Gaels (Canada #21) 89.76
+53. Kingston Jr Gaels (Canada #20) 89.82
+54. Halton Hurricanes (Canada #21) 89.82
+55. Ohio Blue Jackets (USA #34) 89.78
 56. Southern Tier Admirals (Canada #22) 89.67
-57. Philadelphia Flyers Elite (USA #35) 89.63
+57. Philadelphia Flyers Elite (USA #35) 89.64
 58. Peterborough Jr Petes (Canada #23) 89.61
 59. Anaheim Jr Ducks (#2) 11U AA (USA #36) 89.61
 60. Quinte Red Devils (Canada #24) 89.60
@@ -106,7 +107,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 63. Upper Canada Cyclones (Canada #25) 89.29
 64. Valley Jr Warriors (Elite) (USA #39) 89.24
 65. Soo Jr Greyhounds (Canada #26) 89.22
-66. Connecticut Jr Rangers (USA #40) 89.19
+66. Connecticut Jr Rangers (USA #40) 89.20
 67. Eastern Ontario Wild (Canada #27) 89.18
 68. Toronto Red Wings (Canada #28) 89.13
 69. York Simcoe Express (Canada #29) 89.12
@@ -116,14 +117,14 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 73. Waterloo Wolves (Canada #30) 89.00
 74. Windsor Jr Spitfires (Canada #31) 88.96
 75. Mississauga Rebels (Canada #32) 88.91
-76. Sarnia-Lambton Jr Sting (Canada #33) 88.90
-77. North Shore Whitecaps (Canada #34) 88.90
-78. Ottawa Myers Automotive (Canada #35) 88.88
-79. Markham Waxers (Canada #36) 88.79
+76. North Shore Whitecaps (Canada #33) 88.91
+77. Ottawa Myers Automotive (Canada #34) 88.88
+78. Sarnia-Lambton Jr Sting (Canada #35) 88.83
+79. Markham Waxers (Canada #36) 88.80
 80. East Coast Wizards (Elite) (USA #44) 88.78
 81. Ottawa Jr 67's (Canada #37) 88.67
 82. Mount St Charles Jr Mounties (USA #45) 88.53
-83. Huron-Perth Lakers (Canada #38) 88.52
+83. Huron-Perth Lakers (Canada #38) 88.51
 84. Ottawa Valley Titans (Canada #39) 88.45
 85. HB Detroit (USA #46) 88.45
 86. Hamilton Steel (Canada #40) 88.41
@@ -141,7 +142,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 98. NY Dynamo (USA #53) 87.39
 99. Credit River Capitals (Canada #46) 87.33
 100. Jersey Hitmen (USA #54) 87.28
-101. Syracuse Nationals (USA #55) 87.27
+101. Syracuse Nationals (USA #55) 87.28
 102. Long Island Royals (USA #56) 87.14
 103. Valley Forge Minutemen (USA #57) 87.08
 104. North Central Predators (Canada #47) 87.08
@@ -184,7 +185,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 141. Greater Boston Jr Bruins (USA #92) 85.07
 142. Palmyra Black Knights (USA #93) 85.02
 143. Sun County Panthers (Canada #50) 85.01
-144. Top Gun (McGuirk) (USA #94) 84.65
+144. Top Gun (McGuirk) (USA #94) 84.66
 145. Fox Motors (USA #95) 84.50
 146. Nepean Raiders U12 AA (Canada #51) 84.37
 147. Northern CT Nor'Easter (USA #96) 84.31
