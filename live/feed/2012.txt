@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sat Dec 5, 9:14 PM CT
+Updated: Sat Dec 5, 9:31 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -101,7 +101,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 16. Toronto Titans (Canada #7) 96.29
 17. Ottawa Valley Titans (Canada #8) 96.26
 18. MN Lakers (USA #10) 96.24
-19. Mount St Charles (USA #11) 96.22
+19. Mount St Charles (USA #11) 96.23
 20. Top Gun (Elite) (USA #12) 96.06
 21. HB Detroit (USA #13) 96.00
 22. Oakville Rangers (Canada #9) 95.96
@@ -174,12 +174,12 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 89. Phoenix Jr Coyotes (USA #46) 92.34
 90. CDA Hockey Academy (Canada #44) 92.26
 91. Sarnia-Lambton Jr Sting (Canada #45) 92.22
-92. Buffalo Jr Sabres (USA #47) 92.20
+92. Buffalo Jr Sabres (USA #47) 92.21
 93. North Bay Trappers (Canada #46) 92.16
 94. MN Polars (USA #48) 92.15
 95. Don Mills Flyers (Canada #47) 92.15
 96. MN Voyageurs (USA #49) 92.12
-97. Markham Waxers (Canada #48) 92.09
+97. Markham Waxers (Canada #48) 92.10
 98. Sylvania North Stars (USA #50) 92.06
 99. Team Wisconsin (USA #51) 92.05
 100. Florida Alliance (USA #52) 92.04
@@ -193,7 +193,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 108. Syracuse Nationals (USA #59) 91.57
 109. Florida Surf (USA #60) 91.57
 110. MN Walleye (USA #61) 91.46
-111. Team Maryland (USA #62) 91.44
+111. Team Maryland (USA #62) 91.45
 112. Tri-Valley Bulls (14U AA) (USA #63) 91.33
 113. Grey Bruce Highlanders (Canada #50) 91.27
 114. Tampa Bay Jr Lightning (USA #64) 91.26
