@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sun Dec 6, 8:03 AM CT
+Updated: Sun Dec 6, 8:07 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -82,6 +82,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 2026-12-05 | Sudbury Wolves 2, Credit River Capitals 5
 2026-12-05 | Atlantic Coast Academy 7, Yale Jr Bulldogs 0
 2026-12-05 | Seacoast Performance Academy 2, Philadelphia Hockey Club 3
+2026-12-05 | Windy City Storm 2, Team Illinois 6
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -91,7 +92,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 4. North York Rangers (Canada #2) 98.04
 5. Toronto Jr Canadiens (Canada #3) 97.87
 6. Chicago Mission (USA #3) 97.02
-7. Team Illinois (USA #4) 96.98
+7. Team Illinois (USA #4) 96.99
 8. Little Caesars (USA #5) 96.96
 9. Yale Hockey Academy (Canada #4) 96.80
 10. Delta Hockey Academy (Canada #5) 96.64
@@ -130,8 +131,8 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 43. Halton Hurricanes (Canada #20) 94.15
 44. Soo Jr Greyhounds (Canada #21) 94.06
 45. Dallas Stars Elite (USA #24) 93.95
-46. Neponset Valley River Rats (USA #25) 93.93
-47. Barrie Colts (Canada #22) 93.93
+46. Barrie Colts (Canada #22) 93.93
+47. Neponset Valley River Rats (USA #25) 93.93
 48. Ottawa Jr 67's (Canada #23) 93.84
 49. Burnaby Winter Club Academy (Canada #24) 93.81
 50. Eastern Ontario Wild (Canada #25) 93.80
@@ -180,7 +181,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 93. North Bay Trappers (Canada #46) 92.16
 94. MN Polars (USA #48) 92.16
 95. Don Mills Flyers (Canada #47) 92.15
-96. MN Voyageurs (USA #49) 92.12
+96. MN Voyageurs (USA #49) 92.13
 97. Markham Waxers (Canada #48) 92.09
 98. Sylvania North Stars (USA #50) 92.06
 99. Team Wisconsin (USA #51) 92.05
