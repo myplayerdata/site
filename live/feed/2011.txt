@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Dec 6, 11:10 AM CT
+Updated: Sun Dec 6, 11:13 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -56,7 +56,6 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-06 | PAL Jr Islanders 4, Buffalo Jr Sabres 1
 2026-12-06 | Masters Academy 1, Bishop Kearney Selects 3
 2026-12-06 | Mid-Fairfield Hockey Club (National) 5, Notre Dame Hockey Academy 2
-2026-12-04 | Team Illinois 1, PAL Jr Islanders 8
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -132,12 +131,12 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 70. Windy City Storm (USA #38) 89.77
 71. Northern CT Nor'Easter (USA #39) 89.72
 72. New Jersey Colonials (USA #40) 89.67
-73. PAL Jr Islanders (USA #41) 89.65
-74. Colorado Thunderbirds (USA #42) 89.64
-75. Team North Dakota (USA #43) 89.53
-76. Long Island Arrows (USA #44) 89.51
-77. Pittsburgh Stars (USA #45) 89.51
-78. Niagara North Stars (Canada #33) 89.50
+73. Colorado Thunderbirds (USA #41) 89.64
+74. Team North Dakota (USA #42) 89.53
+75. Long Island Arrows (USA #43) 89.51
+76. Pittsburgh Stars (USA #44) 89.51
+77. Niagara North Stars (Canada #33) 89.50
+78. PAL Jr Islanders (USA #45) 89.49
 79. Pittsburgh Predators (USA #46) 89.47
 80. Toronto Red Wings (Canada #34) 89.44
 81. Huron-Perth Lakers (Canada #35) 89.40
@@ -146,18 +145,18 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 84. San Jose Jr Sharks (USA #47) 89.33
 85. Brantford 99ers (Canada #38) 89.27
 86. Anaheim Jr Ducks (USA #48) 89.24
-87. Philadelphia Hockey Club (USA #49) 89.20
+87. Philadelphia Hockey Club (USA #49) 89.21
 88. Toronto Reps (Canada #39) 89.19
 89. LA Jr Kings (USA #50) 89.16
 90. MN Lakers (USA #51) 89.13
 91. Ohio Blue Jackets (USA #52) 89.09
-92. Tampa Bay Jr Lightning (USA #53) 89.08
+92. Tampa Bay Jr Lightning (USA #53) 89.07
 93. MN Moose (USA #54) 89.02
 94. North Bay Trappers (Canada #40) 89.01
-95. Toronto Titans (Canada #41) 88.95
-96. East Coast Militia (National) (USA #55) 88.92
-97. Boston Americans (USA #56) 88.89
-98. Team Illinois (USA #57) 88.83
+95. Team Illinois (USA #55) 89.00
+96. Toronto Titans (Canada #41) 88.95
+97. East Coast Militia (National) (USA #56) 88.92
+98. Boston Americans (USA #57) 88.89
 99. MN Walleye (USA #58) 88.76
 100. Rochester Coalition (USA #59) 88.64
 101. Phoenix Jr Coyotes (USA #60) 88.57
@@ -175,7 +174,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 113. Compuware (USA #68) 87.85
 114. Madison Capitols (USA #69) 87.74
 115. Sudbury Wolves (Canada #46) 87.70
-116. Washington Little Capitals (USA #70) 87.47
+116. Washington Little Capitals (USA #70) 87.46
 117. Long Island Gulls (USA #71) 87.44
 118. Black Bear Academy (USA #72) 87.39
 119. NY Dynamo (USA #73) 87.31
