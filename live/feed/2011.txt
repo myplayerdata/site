@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sat Dec 5, 7:29 PM CT
+Updated: Sat Dec 5, 7:34 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -48,6 +48,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-05 | Oakland Jr Grizzlies 3, Victory Honda 0
 2026-12-05 | Tampa Bay Jr Lightning 4, PAL Jr Islanders 8
 2026-12-05 | Ohio Blue Jackets 4, Black Bear Academy 5
+2026-12-05 | Yale Junior Bulldogs (National) 1, Pittsburgh Predators 7
+2026-12-05 | North Jersey Avalanche 3, Bishop Kearney Selects 8
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -55,7 +57,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2. Vaughan Kings (Canada #1) 95.95
 3. Mount St Charles Hockey Academy (USA #2) 95.65
 4. Toronto Jr Canadiens (Canada #2) 95.61
-5. Bishop Kearney Selects (USA #3) 95.54
+5. Bishop Kearney Selects (USA #3) 95.57
 6. Shattuck St Mary's (USA #4) 95.18
 7. Toronto Marlboros (Canada #3) 94.58
 8. Halton Hurricanes (Canada #4) 94.44
@@ -80,7 +82,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 27. Boston Jr Eagles (USA #14) 92.36
 28. Seacoast Performance Academy (USA #15) 92.32
 29. Palmyra Black Knights (USA #16) 92.29
-30. Pittsburgh Vengeance (USA #17) 92.16
+30. Pittsburgh Vengeance (USA #17) 92.17
 31. Elgin Middlesex Canucks (Canada #14) 92.16
 32. Ottawa Myers Automotive (Canada #15) 92.15
 33. Team Wisconsin (USA #18) 92.12
@@ -90,7 +92,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 37. Notre Dame Hockey Academy (USA #19) 91.94
 38. Buffalo Jr Sabres (USA #20) 91.90
 39. London Jr Knights (Canada #19) 91.84
-40. North Jersey Avalanche (USA #21) 91.49
+40. North Jersey Avalanche (USA #21) 91.46
 41. Victory Honda (USA #22) 91.34
 42. Cape Cod Whalers (USA #23) 91.30
 43. HB Detroit (USA #24) 91.27
@@ -128,14 +130,14 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 75. Long Island Arrows (USA #43) 89.51
 76. Pittsburgh Stars (USA #44) 89.51
 77. Niagara North Stars (Canada #33) 89.50
-78. Toronto Red Wings (Canada #34) 89.44
-79. Huron-Perth Lakers (Canada #35) 89.40
-80. PAL Jr Islanders (USA #45) 89.34
-81. Pittsburgh Predators (USA #46) 89.34
+78. Pittsburgh Predators (USA #45) 89.47
+79. Toronto Red Wings (Canada #34) 89.44
+80. Huron-Perth Lakers (Canada #35) 89.40
+81. PAL Jr Islanders (USA #46) 89.34
 82. Whitby Wildcats (Canada #36) 89.34
 83. Guelph Gryphons (Canada #37) 89.33
 84. San Jose Jr Sharks (USA #47) 89.33
-85. Philadelphia Hockey Club (USA #48) 89.28
+85. Philadelphia Hockey Club (USA #48) 89.29
 86. Brantford 99ers (Canada #38) 89.27
 87. Anaheim Jr Ducks (USA #49) 89.24
 88. Toronto Reps (Canada #39) 89.19
@@ -168,9 +170,9 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 115. Sudbury Wolves (Canada #46) 87.70
 116. Washington Little Capitals (USA #70) 87.46
 117. Long Island Gulls (USA #71) 87.44
-118. Yale Junior Bulldogs (National) (USA #72) 87.42
-119. Black Bear Academy (USA #73) 87.39
-120. NY Dynamo (USA #74) 87.31
+118. Black Bear Academy (USA #72) 87.39
+119. NY Dynamo (USA #73) 87.31
+120. Yale Junior Bulldogs (National) (USA #74) 87.29
 121. East Coast Wizards (USA #75) 87.27
 122. Providence Capitals (USA #76) 87.18
 123. MN Loons (USA #77) 87.03

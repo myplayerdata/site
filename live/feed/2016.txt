@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2016 birth year (10U)
-Updated: Sat Dec 5, 7:29 PM CT
+Updated: Sat Dec 5, 7:34 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 3:00 PM | #3 Toronto Jr Canadiens v #7 Team Illinois | 
@@ -83,6 +83,7 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 2026-12-05 | Nepean Raiders AA 1, Central Ontario Wolves 5
 2026-12-05 | Huron-Perth Lakers 2, Cambridge Hawks 2
 2026-12-05 | Quinte Red Devils 3, Buffalo Regals (Lines) 2
+2026-12-05 | Amherst Knights 4, Pittsburgh Penguins Elite (Laschon) 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -162,13 +163,13 @@ Sun 12:00 PM | #8 Top Gun (Elite) v #6 Mid-Fairfield Hockey Club (Elite) |
 74. Phoenix Jr Coyotes (USA #39) 92.50
 75. Markham Majors (Canada #36) 92.41
 76. Long Island Royals (USA #40) 92.40
-77. Amherst Knights (USA #41) 92.31
+77. Amherst Knights (USA #41) 92.30
 78. Casco Bay Mariners (USA #42) 92.30
 79. Southern Tier Admirals (Canada #37) 92.21
 80. Victory Honda (USA #43) 92.20
 81. Cambridge Hawks (Canada #38) 92.15
 82. Madison Capitols (USA #44) 92.10
-83. Pittsburgh Penguins Elite (Laschon) (USA #45) 92.03
+83. Pittsburgh Penguins Elite (Laschon) (USA #45) 92.04
 84. Nashville Warriors 10U AA (USA #46) 92.00
 85. Boston Americans (USA #47) 91.80
 86. Chicago Jets (CSDHL) 10U AA (USA #48) 91.80
