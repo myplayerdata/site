@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2015 birth year (11U)
-Updated: Sat Dec 5, 8:22 PM CT
+Updated: Sat Dec 5, 8:26 PM CT
 
 == GAMES THIS WEEKEND ==
 Sat 11:05 AM | #8 Boston Jr Eagles (Elite) v #13 South Shore Kings (Elite) | 
@@ -93,7 +93,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 47. Burlington Eagles (Canada #16) 90.07
 48. Central Ontario Wolves (Canada #17) 89.97
 49. Mississauga Senators (Canada #18) 89.97
-50. Boston Jr Terriers (Elite) (USA #32) 89.93
+50. Boston Jr Terriers (Elite) (USA #32) 89.94
 51. Oakville Rangers (Canada #19) 89.90
 52. Washington Little Capitals (USA #33) 89.86
 53. Kingston Jr Gaels (Canada #20) 89.82
@@ -104,7 +104,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 58. Peterborough Jr Petes (Canada #23) 89.61
 59. Anaheim Jr Ducks (#2) 11U AA (USA #36) 89.61
 60. Quinte Red Devils (Canada #24) 89.59
-61. Madison Capitols (USA #37) 89.46
+61. Madison Capitols (USA #37) 89.47
 62. Middlesex Islanders East (Elite) (USA #38) 89.35
 63. Upper Canada Cyclones (Canada #25) 89.28
 64. Valley Jr Warriors (Elite) (USA #39) 89.24
@@ -141,7 +141,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 95. Windy City Storm (USA #50) 87.71
 96. Utica Jr Comets (USA #51) 87.70
 97. Texas Tigers 11U AA (USA #52) 87.59
-98. NY Dynamo (USA #53) 87.39
+98. NY Dynamo (USA #53) 87.40
 99. Credit River Capitals (Canada #46) 87.33
 100. Jersey Hitmen (USA #54) 87.28
 101. Syracuse Nationals (USA #55) 87.28
@@ -169,7 +169,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 123. Pittsburgh Penguins Elite (Anderson) (USA #74) 86.03
 124. Tampa Bay Jr Lightning (USA #75) 85.98
 125. Middlesex Islanders West (T1-Platinum) (USA #76) 85.75
-126. Seacoast Spartans (T1-Platinum) (USA #77) 85.70
+126. Seacoast Spartans (T1-Platinum) (USA #77) 85.71
 127. Nashville Jr Predators (USA #78) 85.69
 128. New Jersey Rockets (USA #79) 85.66
 129. Connecticut Elite Hockey Academy (USA #80) 85.66
@@ -184,7 +184,7 @@ Sun 11:15 AM | #25 London Jr Knights v #20 Elgin Middlesex Canucks |
 138. Milwaukee Jr Admirals (USA #89) 85.37
 139. Minuteman Flames (T1-Platinum) (USA #90) 85.37
 140. Boston Jr Eagles (T1) (USA #91) 85.14
-141. Greater Boston Jr Bruins (USA #92) 85.07
+141. Greater Boston Jr Bruins (USA #92) 85.08
 142. Palmyra Black Knights (USA #93) 85.02
 143. Sun County Panthers (Canada #50) 85.01
 144. Top Gun (McGuirk) (USA #94) 84.66
