@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Dec 6, 10:38 AM CT
+Updated: Sun Dec 6, 10:50 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -55,6 +55,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-06 | Seacoast Performance Academy 2, Pittsburgh Vengeance 3
 2026-12-06 | PAL Jr Islanders 4, Buffalo Jr Sabres 1
 2026-12-06 | Masters Academy 1, Bishop Kearney Selects 3
+2026-12-06 | Mid-Fairfield Hockey Club (National) 5, Notre Dame Hockey Academy 2
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -87,16 +88,16 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 27. Boston Jr Eagles (USA #14) 92.36
 28. Palmyra Black Knights (USA #15) 92.29
 29. Pittsburgh Vengeance (USA #16) 92.20
-30. Seacoast Performance Academy (USA #17) 92.17
+30. Seacoast Performance Academy (USA #17) 92.16
 31. Elgin Middlesex Canucks (Canada #14) 92.16
 32. Ottawa Myers Automotive (Canada #15) 92.15
 33. Team Wisconsin (USA #18) 92.12
-34. Notre Dame Hockey Academy (USA #19) 92.03
-35. North York Rangers (Canada #16) 92.03
-36. Kingston Jr Gaels (Canada #17) 91.96
-37. Mississauga Senators (Canada #18) 91.96
+34. North York Rangers (Canada #16) 92.03
+35. Kingston Jr Gaels (Canada #17) 91.96
+36. Mississauga Senators (Canada #18) 91.96
+37. Notre Dame Hockey Academy (USA #19) 91.91
 38. London Jr Knights (Canada #19) 91.84
-39. Buffalo Jr Sabres (USA #20) 91.71
+39. Buffalo Jr Sabres (USA #20) 91.72
 40. North Jersey Avalanche (USA #21) 91.46
 41. Victory Honda (USA #22) 91.34
 42. Cape Cod Whalers (USA #23) 91.30
@@ -108,8 +109,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 48. Indiana Elite (USA #28) 90.93
 49. Okanagan Hockey Colorado (USA #29) 90.90
 50. Southern Tier Admirals (Canada #21) 90.85
-51. Omaha Mastery (USA #30) 90.79
-52. Mid-Fairfield Hockey Club (National) (USA #31) 90.70
+51. Mid-Fairfield Hockey Club (National) (USA #30) 90.81
+52. Omaha Mastery (USA #31) 90.79
 53. Oakville Rangers (Canada #22) 90.64
 54. MN Blue Ox (USA #32) 90.60
 55. Chatham-Kent Cyclones (Canada #23) 90.57
