@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sat Dec 5, 6:02 PM CT
+Updated: Sat Dec 5, 6:10 PM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #29 Vaughan Kings v #3 Toronto Marlboros | 
@@ -136,7 +136,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 55. Kitchener Jr Rangers (Canada #26) 93.65
 56. St. Louis Blues (USA #30) 93.64
 57. Thunder Bay Kings (Canada #27) 93.60
-58. North Shore Whitecaps (Canada #28) 93.58
+58. North Shore Whitecaps (Canada #28) 93.57
 59. Peterborough Jr Petes (Canada #29) 93.55
 60. Ohio Blue Jackets (USA #31) 93.54
 61. Toronto Nationals (Canada #30) 93.52
@@ -174,13 +174,13 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 93. MN Polars (USA #48) 92.16
 94. Don Mills Flyers (Canada #46) 92.15
 95. Sarnia-Lambton Jr Sting (Canada #47) 92.14
-96. MN Voyageurs (USA #49) 92.13
-97. Markham Waxers (Canada #48) 92.10
+96. MN Voyageurs (USA #49) 92.12
+97. Markham Waxers (Canada #48) 92.09
 98. Sylvania North Stars (USA #50) 92.05
 99. Team Wisconsin (USA #51) 92.05
-100. Florida Alliance (USA #52) 92.05
+100. Florida Alliance (USA #52) 92.04
 101. Jersey Hitmen (USA #53) 92.00
-102. Indiana Elite (USA #54) 91.87
+102. Indiana Elite (USA #54) 91.86
 103. MN Loons (USA #55) 91.85
 104. East Coast Militia (National) (USA #56) 91.82
 105. Kingston Jr Gaels (Canada #49) 91.82
@@ -189,7 +189,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 108. Syracuse Nationals (USA #59) 91.57
 109. Florida Surf (USA #60) 91.57
 110. MN Walleye (USA #61) 91.46
-111. Team Maryland (USA #62) 91.45
+111. Team Maryland (USA #62) 91.44
 112. Tri-Valley Bulls (14U AA) (USA #63) 91.32
 113. Grey Bruce Highlanders (Canada #50) 91.27
 114. Tampa Bay Jr Lightning (USA #64) 91.26
@@ -227,7 +227,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 146. Vegas Jr Golden Knights (USA #89) 89.44
 147. Mercer Chiefs (USA #90) 89.40
 148. Anaheim Jr Ducks (USA #91) 89.19
-149. Central Ontario Wolves (Canada #58) 89.17
+149. Central Ontario Wolves (Canada #58) 89.16
 150. Rocky Mountain RoughRiders (USA #92) 89.13
 151. Providence Capitals (Elite) (USA #93) 88.97
 152. Seattle Jr Kraken (USA #94) 88.97
@@ -246,7 +246,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 165. New Hampshire Mountain Kings (USA #105) 88.31
 166. NY Dynamo (USA #106) 88.27
 167. New York Saints (USA #107) 88.26
-168. California Bears (USA #108) 88.22
+168. California Bears (USA #108) 88.21
 169. Chicago Phantoms (USA #109) 88.08
 170. Sudbury Wolves (Canada #61) 88.05
 171. Ohio Prospects (USA #110) 88.02
