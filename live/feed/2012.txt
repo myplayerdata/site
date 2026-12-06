@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2012 birth year (14U)
-Updated: Sun Dec 6, 9:45 AM CT
+Updated: Sun Dec 6, 9:58 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 6:40 PM | #28 Vaughan Kings v #3 Toronto Marlboros | 
@@ -113,8 +113,8 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 22. Oakville Rangers (Canada #9) 95.96
 23. LA Jr Kings (USA #14) 95.83
 24. Pittsburgh Penguins Elite (USA #15) 95.82
-25. Niagara North Stars (Canada #10) 95.78
-26. Chatham-Kent Cyclones (Canada #11) 95.73
+25. Niagara North Stars (Canada #10) 95.79
+26. Chatham-Kent Cyclones (Canada #11) 95.74
 27. Chicago Reapers (USA #16) 95.61
 28. Vaughan Kings (Canada #12) 95.59
 29. NJ Rockets (USA #17) 95.59
@@ -158,7 +158,7 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 67. Whitby Wildcats (Canada #33) 93.33
 68. Victory Honda (USA #35) 93.32
 69. Windy City Storm (USA #36) 93.28
-70. Upper Canada College (Canada #34) 93.26
+70. Upper Canada College (Canada #34) 93.27
 71. Ajax Pickering Raiders (Canada #35) 93.26
 72. Huron Perth Lakers (Canada #36) 93.26
 73. Okanagan (USA #37) 93.25
@@ -207,12 +207,12 @@ Sun 8:00 AM | #15 Nashville Jr. Predators v #2 Shattuck St Mary's |
 116. Oakland Jr Grizzlies (USA #65) 91.21
 117. Team Dallas (USA #66) 91.04
 118. Quinte Red Devils (Canada #52) 91.00
-119. Boston Advantage (Elite) (USA #67) 90.99
+119. Boston Advantage (Elite) (USA #67) 91.00
 120. Belle Tire (USA #68) 90.90
 121. Toronto Reps (Canada #53) 90.89
 122. Yale Jr Bulldogs (USA #69) 90.82
 123. North Central Predators (Canada #54) 90.82
-124. Compuware (USA #70) 90.79
+124. Compuware (USA #70) 90.80
 125. Team Alaska (USA #71) 90.79
 126. Pittsburgh Predators (USA #72) 90.76
 127. Fairmont Prep (Green) (USA #73) 90.72
