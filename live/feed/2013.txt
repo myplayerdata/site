@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2013 birth year (13U)
-Updated: Sun Dec 6, 7:07 AM CT
+Updated: Sun Dec 6, 7:20 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #2 Anaheim Jr Ducks v #30 Milwaukee Jr Admirals | 
@@ -113,6 +113,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 2026-12-05 | San Jose Jr Sharks 1, Chicago Fury 3
 2026-12-05 | Nor'easters 6, Boston Jr Eagles 0
 2026-12-05 | Nor'easters 4, Boston Jr Eagles 1
+2026-12-06 | Nashville Jr. Predators 3, Team Dallas 4
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -193,7 +194,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 75. Team Alaska (USA #43) 87.83
 76. Grey Bruce Highlanders (Canada #33) 87.82
 77. Rochester Saints (USA #44) 87.73
-78. MN Blue Ox (USA #45) 87.72
+78. MN Blue Ox (USA #45) 87.73
 79. London Jr Knights (Canada #34) 87.71
 80. Vegas Jr Golden Knights (USA #46) 87.54
 81. Minuteman Flames (USA #47) 87.52
@@ -252,7 +253,7 @@ Sat 1:00 PM | #11 Cleveland Barons v #19 Dallas Stars |
 134. Central Ontario Wolves (Canada #48) 84.93
 135. Boston Americans (USA #87) 84.92
 136. Boston Advantage (Elite) (USA #88) 84.91
-137. Team Dallas (USA #89) 84.88
+137. Team Dallas (USA #89) 84.89
 138. Detroit Bulldogs (Gold) (USA #90) 84.84
 139. Florida Alliance (USA #91) 84.82
 140. Whitby Wildcats (Canada #49) 84.78
