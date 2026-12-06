@@ -1,5 +1,5 @@
 MY PLAYER DATA: 2011 birth year (15U)
-Updated: Sun Dec 6, 8:53 AM CT
+Updated: Sun Dec 6, 9:06 AM CT
 
 == GAMES THIS WEEKEND ==
 Fri 5:00 PM | #10 Little Caesars v #12 Oakland Jr Grizzlies | 
@@ -52,6 +52,7 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 2026-12-05 | North Jersey Avalanche 3, Bishop Kearney Selects 8
 2026-12-05 | Philadelphia Hockey Club 2, Team Illinois 4
 2026-12-05 | Seacoast Performance Academy 2, Notre Dame Hockey Academy 5
+2026-12-06 | Seacoast Performance Academy 2, Pittsburgh Vengeance 3
 
 == GAME WRITE-UPS ==
 == NORTH AMERICAN RANK (rank. team (pool rank) rating) ==
@@ -83,8 +84,8 @@ Sun 11:30 AM | #21 Central Ontario Wolves v #8 Halton Hurricanes |
 26. Philadelphia Jr Flyers (USA #13) 92.49
 27. Boston Jr Eagles (USA #14) 92.36
 28. Palmyra Black Knights (USA #15) 92.29
-29. Seacoast Performance Academy (USA #16) 92.20
-30. Pittsburgh Vengeance (USA #17) 92.17
+29. Pittsburgh Vengeance (USA #16) 92.20
+30. Seacoast Performance Academy (USA #17) 92.17
 31. Elgin Middlesex Canucks (Canada #14) 92.16
 32. Ottawa Myers Automotive (Canada #15) 92.15
 33. Team Wisconsin (USA #18) 92.12
